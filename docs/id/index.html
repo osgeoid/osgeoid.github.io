@@ -292,31 +292,22 @@ ul.task-list li input[type="checkbox"] {
 <div class="section-subtitle">
 <p>Bergabunglah dalam lokakarya, pertemuan, dan konferensi di seluruh Indonesia.</p>
 </div>
-<div class="event-item">
+<div class="event-item" data-end="2026-10-27">
 <div class="event-date">
-<p><span class="month">APR</span> <span class="day">15</span></p>
+<p><span class="month">OKT</span> <span class="day">27</span></p>
 </div>
-<section id="lokakarya-qgis---jakarta" class="level4 event-info">
-<h4 class="anchored" data-anchor-id="lokakarya-qgis---jakarta">Lokakarya QGIS - Jakarta</h4>
-<p>Pengantar QGIS untuk analisis spasial. Lokakarya praktis untuk pengguna pemula dan menengah.</p>
+<section id="workshop-mergin-maps-oleh-osgeo.id" class="level4 event-info">
+<h4 class="anchored" data-anchor-id="workshop-mergin-maps-oleh-osgeo.id"><a href="../id/posts/2026-10-24-workshop-mergin-maps/index.html">Workshop: Mergin Maps oleh OSGeo.ID</a></h4>
+<p>Pemetaan lapangan kolaboratif dengan Mergin Maps, bagian dari FIT ISI &amp; GEODETA 2026 di Semarang. Gratis untuk peserta.</p>
 </section>
 </div>
-<div class="event-item">
+<div class="event-item" data-end="2026-11-21">
 <div class="event-date">
-<p><span class="month">MEI</span> <span class="day">20</span></p>
+<p><span class="month">NOV</span> <span class="day">21</span></p>
 </div>
-<section id="pertemuan-bulanan-osgeo-indonesia---bandung" class="level4 event-info">
-<h4 class="anchored" data-anchor-id="pertemuan-bulanan-osgeo-indonesia---bandung">Pertemuan Bulanan OSGeo Indonesia - Bandung</h4>
-<p>Pertemuan komunitas bulanan dengan presentasi tentang teknologi geospasial sumber terbuka.</p>
-</section>
-</div>
-<div class="event-item">
-<div class="event-date">
-<p><span class="month">JUN</span> <span class="day">10</span></p>
-</div>
-<section id="foss4g-asia-2026" class="level4 event-info">
-<h4 class="anchored" data-anchor-id="foss4g-asia-2026">FOSS4G Asia 2026</h4>
-<p>Konferensi geospasial sumber terbuka terbesar di Asia. Panggilan makalah dibuka!</p>
+<section id="lokakarya-qgis-semarang" class="level4 event-info">
+<h4 class="anchored" data-anchor-id="lokakarya-qgis-semarang">Lokakarya QGIS — Semarang</h4>
+<p>Lokakarya QGIS praktik langsung pada pekan PostGIS Day, untuk pemula dan siapa pun yang ingin beralih dari GIS berbayar ke sumber terbuka.</p>
 </section>
 </div>
 <p><a href="../id/events.html" class="btn-hero" style="background-color: #2E7D32; color: white; border-color: #2E7D32;">Lihat Semua Acara →</a></p>
@@ -351,8 +342,12 @@ ul.task-list li input[type="checkbox"] {
   if (isOnEnglish && !alreadyChecked) {
     sessionStorage.setItem("lang-checked", "true");
 
-    var page = path.split("/").pop();
-    if (page === "" || path === "/") page = "index.html";
+    // Posts live in subfolders as posts/<slug>/index.html, whose filename alone
+    // would match "index.html" above — so only top-level paths qualify.
+    var rel = path.replace(/^\/+/, "");
+    if (rel.indexOf("/") !== -1) return;
+
+    var page = rel || "index.html";
 
     if (translatable.indexOf(page) === -1) return;
 

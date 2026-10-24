@@ -205,6 +205,16 @@ ul.task-list li input[type="checkbox"] {
   To add an event, copy one block. Nothing needs to be removed when it passes;
   move it to Past Events at your leisure.
 -->
+<div class="event-item" data-end="2026-10-27">
+<div class="event-date">
+<p><span class="month">OCT</span> <span class="day">27</span></p>
+</div>
+<section id="workshop-mergin-maps-by-osgeo.id" class="level4 event-info">
+<h4 class="anchored" data-anchor-id="workshop-mergin-maps-by-osgeo.id"><a href="./posts/2026-10-24-mergin-maps-workshop/index.html">Workshop: Mergin Maps by OSGeo.ID</a></h4>
+<p><strong>Location:</strong> Semarang, Indonesia <strong>Date:</strong> Tuesday, 27 October 2026, 13:00 WIB onwards</p>
+<p>Hands-on collaborative field mapping with Mergin Maps and QGIS. Part of FIT ISI &amp; GEODETA 2026 — free for participants.</p>
+</section>
+</div>
 <div class="event-item" data-end="2026-11-21">
 <div class="event-date">
 <p><span class="month">NOV</span> <span class="day">21</span></p>
@@ -216,26 +226,6 @@ ul.task-list li input[type="checkbox"] {
 <p>Registration details will be announced on our <a href="https://lists.osgeo.org/mailman/listinfo/indonesia">mailing list</a> and <a href="https://t.me/osgeoid">Telegram group</a>.</p>
 </section>
 </div>
-<div class="event-item" data-end="2026-08-25">
-<div class="event-date">
-<p><span class="month">AUG</span> <span class="day">25</span></p>
-</div>
-<section id="openstreetmap-mapathon" class="level4 event-info">
-<h4 class="anchored" data-anchor-id="openstreetmap-mapathon">OpenStreetMap Mapathon</h4>
-<p><strong>Location:</strong> Online / Multiple Locations</p>
-<p>Collaborative mapping event to improve OpenStreetMap coverage in Indonesian regions. All skill levels welcome — we provide training!</p>
-</section>
-</div>
-<div class="event-item" data-end="2026-09-03">
-<div class="event-date">
-<p><span class="month">AUG</span> <span class="day">30</span></p>
-</div>
-<section id="foss4g-hiroshima-2026" class="level4 event-info">
-<h4 class="anchored" data-anchor-id="foss4g-hiroshima-2026">FOSS4G Hiroshima 2026</h4>
-<p><strong>Location:</strong> Hiroshima, Japan <strong>Date:</strong> 30 August – 3 September 2026</p>
-<p>The global open source geospatial conference comes to Hiroshima, Japan. Join the international geospatial community for talks, workshops, and networking. OSGeo Indonesia delegation welcome!</p>
-</section>
-</div>
 <div id="no-upcoming-events" class="no-events" style="display: none;">
 <p>No events are scheduled at the moment. New workshops and meetups are announced on our <a href="https://lists.osgeo.org/mailman/listinfo/indonesia">mailing list</a> and <a href="https://t.me/osgeoid">Telegram group</a> — and if you would like to host one, <a href="./contact.html">get in touch</a>.</p>
 </div>
@@ -243,7 +233,17 @@ ul.task-list li input[type="checkbox"] {
 <section id="past-events" class="level2">
 <h2 class="anchored" data-anchor-id="past-events">Past Events</h2>
 <section id="section" class="level3">
-<h3 class="anchored" data-anchor-id="section">2025</h3>
+<h3 class="anchored" data-anchor-id="section">2026</h3>
+<ul>
+<li><strong><a href="./posts/2026-10-24-foss4g-2026-hiroshima/index.html">FOSS4G Hiroshima 2026</a></strong> — Hiroshima, Japan, 30 August – 3 September (OSGeo Indonesia delegation)</li>
+<li><strong>OpenStreetMap Mapathon</strong> — Online / Multiple Locations, 25 August</li>
+<li><strong>FOSS4G Asia 2026</strong> — June</li>
+<li><strong>OSGeo Indonesia Meetup</strong> — Bandung, May</li>
+<li><strong>QGIS Workshop</strong> — Jakarta, April</li>
+</ul>
+</section>
+<section id="section-1" class="level3">
+<h3 class="anchored" data-anchor-id="section-1">2025</h3>
 <ul>
 <li><strong>FOSS4G 2025</strong> — Auckland, New Zealand (OSGeo Indonesia delegation)</li>
 <li><strong>QGIS Workshop Series</strong> — Jakarta, Bandung, Surabaya</li>
@@ -251,8 +251,8 @@ ul.task-list li input[type="checkbox"] {
 <li><strong>Humanitarian OpenStreetMap Mapathon</strong> — Online, nationwide participation</li>
 </ul>
 </section>
-<section id="section-1" class="level3">
-<h3 class="anchored" data-anchor-id="section-1">2024</h3>
+<section id="section-2" class="level3">
+<h3 class="anchored" data-anchor-id="section-2">2024</h3>
 <ul>
 <li><strong>FOSS4G Asia 2024</strong> — Community participation</li>
 <li><strong>GeoNode Training Workshop</strong> — Jakarta</li>
@@ -260,8 +260,8 @@ ul.task-list li input[type="checkbox"] {
 <li><strong>University GIS Day Celebrations</strong> — Partner universities across Indonesia</li>
 </ul>
 </section>
-<section id="section-2" class="level3">
-<h3 class="anchored" data-anchor-id="section-2">2019</h3>
+<section id="section-3" class="level3">
+<h3 class="anchored" data-anchor-id="section-3">2019</h3>
 <ul>
 <li><strong><a href="https://twitter.com/osgeoid/status/1180163569993650176">Meet up Perdana OSGeo ID</a></strong> — 4 October 2019, the chapter’s first community meetup</li>
 </ul>
@@ -304,8 +304,12 @@ ul.task-list li input[type="checkbox"] {
   if (isOnEnglish && !alreadyChecked) {
     sessionStorage.setItem("lang-checked", "true");
 
-    var page = path.split("/").pop();
-    if (page === "" || path === "/") page = "index.html";
+    // Posts live in subfolders as posts/<slug>/index.html, whose filename alone
+    // would match "index.html" above — so only top-level paths qualify.
+    var rel = path.replace(/^\/+/, "");
+    if (rel.indexOf("/") !== -1) return;
+
+    var page = rel || "index.html";
 
     if (translatable.indexOf(page) === -1) return;
 

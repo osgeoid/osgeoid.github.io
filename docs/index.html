@@ -292,31 +292,22 @@ ul.task-list li input[type="checkbox"] {
 <div class="section-subtitle">
 <p>Join us at workshops, meetups, and conferences across Indonesia.</p>
 </div>
-<div class="event-item">
+<div class="event-item" data-end="2026-10-27">
 <div class="event-date">
-<p><span class="month">APR</span> <span class="day">15</span></p>
+<p><span class="month">OCT</span> <span class="day">27</span></p>
 </div>
-<section id="qgis-workshop---jakarta" class="level4 event-info">
-<h4 class="anchored" data-anchor-id="qgis-workshop---jakarta">QGIS Workshop - Jakarta</h4>
-<p>Introduction to QGIS for spatial analysis. Hands-on workshop for beginners and intermediate users.</p>
+<section id="workshop-mergin-maps-by-osgeo.id" class="level4 event-info">
+<h4 class="anchored" data-anchor-id="workshop-mergin-maps-by-osgeo.id"><a href="./posts/2026-10-24-mergin-maps-workshop/index.html">Workshop: Mergin Maps by OSGeo.ID</a></h4>
+<p>Collaborative field mapping with Mergin Maps, part of FIT ISI &amp; GEODETA 2026 in Semarang. Free for participants.</p>
 </section>
 </div>
-<div class="event-item">
+<div class="event-item" data-end="2026-11-21">
 <div class="event-date">
-<p><span class="month">MAY</span> <span class="day">20</span></p>
+<p><span class="month">NOV</span> <span class="day">21</span></p>
 </div>
-<section id="osgeo-indonesia-meetup---bandung" class="level4 event-info">
-<h4 class="anchored" data-anchor-id="osgeo-indonesia-meetup---bandung">OSGeo Indonesia Meetup - Bandung</h4>
-<p>Monthly community meetup featuring talks on open source geospatial technologies.</p>
-</section>
-</div>
-<div class="event-item">
-<div class="event-date">
-<p><span class="month">JUN</span> <span class="day">10</span></p>
-</div>
-<section id="foss4g-asia-2026" class="level4 event-info">
-<h4 class="anchored" data-anchor-id="foss4g-asia-2026">FOSS4G Asia 2026</h4>
-<p>The premier open source geospatial conference in Asia. Call for papers open!</p>
+<section id="qgis-workshop-semarang" class="level4 event-info">
+<h4 class="anchored" data-anchor-id="qgis-workshop-semarang">QGIS Workshop — Semarang</h4>
+<p>A hands-on QGIS workshop during PostGIS Day week, for newcomers and anyone moving from proprietary GIS to open source.</p>
 </section>
 </div>
 <p><a href="./events.html" class="btn-hero" style="background-color: #2E7D32; color: white; border-color: #2E7D32;">View All Events →</a></p>
@@ -351,8 +342,12 @@ ul.task-list li input[type="checkbox"] {
   if (isOnEnglish && !alreadyChecked) {
     sessionStorage.setItem("lang-checked", "true");
 
-    var page = path.split("/").pop();
-    if (page === "" || path === "/") page = "index.html";
+    // Posts live in subfolders as posts/<slug>/index.html, whose filename alone
+    // would match "index.html" above — so only top-level paths qualify.
+    var rel = path.replace(/^\/+/, "");
+    if (rel.indexOf("/") !== -1) return;
+
+    var page = rel || "index.html";
 
     if (translatable.indexOf(page) === -1) return;
 

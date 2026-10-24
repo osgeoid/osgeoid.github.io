@@ -2,7 +2,9 @@
 title: "News"
 pagetitle: "News - OSGeo Indonesia"
 listing:
-  contents: posts
+  contents:
+    - posts
+    - "!id/**"
   type: default
   sort: "date desc"
   fields: [date, title, author, description, categories, reading-time]

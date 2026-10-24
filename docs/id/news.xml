@@ -10,7 +10,148 @@
 <atom:link href="https://osgeo.id/id/news.xml" rel="self" type="application/rss+xml"/>
 <description></description>
 <generator>quarto-1.9.38</generator>
-<lastBuildDate>Thu, 03 Sep 2026 15:00:00 GMT</lastBuildDate>
+<lastBuildDate>Fri, 23 Oct 2026 17:00:00 GMT</lastBuildDate>
+<item>
+  <title>OSGeo Indonesia di FOSS4G 2026 Hiroshima</title>
+  <dc:creator>Dr. Firman Hadi</dc:creator>
+  <link>https://osgeo.id/id/posts/2026-10-24-foss4g-2026-hiroshima/</link>
+  <description><![CDATA[ 
+
+
+
+
+
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="https://osgeo.id/id/posts/2026-10-24-foss4g-2026-hiroshima/foss4g-2026-osgeo-booth.jpg" class="img-fluid figure-img" alt="Dua peserta berdiri di samping booth OSGeo di FOSS4G 2026"></p>
+<figcaption>Di booth OSGeo, FOSS4G 2026</figcaption>
+</figure>
+</div>
+<p>FOSS4G 2026, konferensi global tahunan Open Source Geospatial Foundation (OSGeo), berlangsung di Hiroshima, Jepang, pada 30 Agustus – 3 September 2026. Workshop digelar di RCC Cultural Center, sedangkan konferensi utama diadakan di International Conference Center Hiroshima, di kawasan Hiroshima Peace Memorial Park.</p>
+<p>Dr.&nbsp;Firman Hadi dari Departemen Teknik Geodesi Universitas Diponegoro hadir mewakili komunitas Indonesia dengan dua tujuan: mempresentasikan penelitian di Academic Track, dan menyampaikan langsung usulan pembentukan chapter resmi OSGeo Indonesia kepada Dewan OSGeo.</p>
+<section id="menuju-chapter-resmi-osgeo-indonesia" class="level2">
+<h2 class="anchored" data-anchor-id="menuju-chapter-resmi-osgeo-indonesia">Menuju chapter resmi OSGeo Indonesia</h2>
+<p>Misi utama keberangkatan ini adalah membuka jalur resmi pembentukan chapter Indonesia. Firman berdiskusi langsung dengan dua anggota Dewan OSGeo, <strong>Vicky Vergara</strong> (pimpinan proyek pgRouting) dan <strong>Marco Bernasocchi</strong> (Chair QGIS.org, pencipta QField, dan CEO OPENGIS.ch), mengenai langkah-langkah pembentukannya. Vicky Vergara akan membawa usulan ini ke rapat Dewan OSGeo. Sambil menunggu keputusan Dewan, situs osgeo.id ini menjadi wadah komunitas.</p>
+<blockquote class="blockquote">
+<p>“Bertemu langsung dengan Dewan OSGeo adalah langkah penting agar komunitas geospasial open-source Indonesia memiliki wadah resmi di tingkat global.”</p>
+</blockquote>
+</section>
+<section id="makalah-academic-track" class="level2">
+<h2 class="anchored" data-anchor-id="makalah-academic-track">Makalah Academic Track</h2>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="https://osgeo.id/id/posts/2026-10-24-foss4g-2026-hiroshima/foss4g-2026-presentation.jpg" class="img-fluid figure-img" alt="Firman Hadi mempresentasikan makalah analisis kemacetan lalu lintas di Academic Track FOSS4G 2026"></p>
+<figcaption>Presentasi di Academic Track, 2 September 2026</figcaption>
+</figure>
+</div>
+<p>Pada 2 September, Firman mempresentasikan makalah <em>“Open-Source Spatiotemporal Traffic Congestion Analysis at City Scale: A Reproducible Python Pipeline Combining PySAL, OSMnx, and Multilevel Modeling”</em> karya Firman Hadi, Fauzan Abdullah, Yasser Wahyuddin, dan L.M. Sabri.</p>
+<p>Penelitian ini menghasilkan paket Python berlisensi MIT yang memadukan pengumpulan data lalu lintas dari beberapa penyedia, pencocokan segmen jalan berbasis OpenStreetMap dengan identitas segmen yang stabil, analisis modular, dan dekomposisi varians multilevel dalam satu alur kerja yang dapat direproduksi. Paket ini diuji pada <strong>316 juta observasi lalu lintas</strong> di Jakarta, Bandung, dan Semarang, dengan <strong>tingkat pencocokan segmen 99,8%</strong> dari lebih dari 50.000 snapshot, dan seluruh alur kerja berjalan sekitar lima belas menit pada perangkat keras konsumen.</p>
+<p>Makalah ini terbit di <em>The International Archives of the Photogrammetry, Remote Sensing and Spatial Information Sciences</em>, Vol. L-4/W1-2026, hlm. 49–56: <a href="https://doi.org/10.5194/isprs-archives-L-4-W1-2026-49-2026">doi:10.5194/isprs-archives-L-4-W1-2026-49-2026</a>.</p>
+</section>
+<section id="workshop-dan-keynote" class="level2">
+<h2 class="anchored" data-anchor-id="workshop-dan-keynote">Workshop dan keynote</h2>
+<ul>
+<li><strong>GeoAI dengan City2Graph</strong> — workshop oleh Yuta Sato (University of Liverpool) tentang mengubah data geospasial perkotaan menjadi graf dengan GeoPandas, NetworkX, OSMnx, dan City2Graph, lalu mengelompokkan lingkungan kota dengan Graph Neural Network di PyTorch Geometric.</li>
+<li><strong>How Our Community Was Born</strong> — Markus Neteler dan Prof.&nbsp;Venkatesh Raghavan menengok lebih dari 20 tahun sejarah FOSS4G, dilanjutkan paparan Dewan OSGeo tentang arah organisasi ke depan, termasuk peran chapter lokal.</li>
+<li><strong>Memory, Technology, and Peace</strong> — Prof.&nbsp;Hidenori Watanave (The University of Tokyo) memaparkan pemanfaatan peta, citra satelit, arsip digital, dan kecerdasan artifisial untuk mewariskan memori perang dan bencana, termasuk melalui Hiroshima Archive.</li>
+<li><strong>Sustaining Open Source</strong> — Lander Jiménez Ocio (Mondragon University) mengangkat model koperasi Mondragon yang dimiliki para pekerjanya sebagai inspirasi keberlanjutan proyek open-source.</li>
+<li><strong>Mapping for a Sustainable World</strong> — Dr.&nbsp;Britta Ricker (Utrecht University), dilanjutkan panel bersama UNHCR, UNDP, UN-SPIDER, UNITAR, dan IPA Jepang tentang teknologi geospasial untuk kemanusiaan dan pengurangan risiko bencana.</li>
+</ul>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="https://osgeo.id/id/posts/2026-10-24-foss4g-2026-hiroshima/foss4g-2026-opening.jpg" class="img-fluid figure-img" alt="Sesi pembukaan FOSS4G 2026 di Phoenix Hall, International Conference Center Hiroshima"></p>
+<figcaption>Pembukaan konferensi di Phoenix Hall</figcaption>
+</figure>
+</div>
+</section>
+<section id="jejaring-baru" class="level2">
+<h2 class="anchored" data-anchor-id="jejaring-baru">Jejaring baru</h2>
+<p>Diskusi di luar sesi resmi membuka sejumlah peluang kolaborasi:</p>
+<ul>
+<li><strong>MIERUNE Inc.</strong> dan <strong>Kartoza</strong> — konten pelatihan dan sertifikasi pelatihan QGIS</li>
+<li><strong>Asian Institute of Technology</strong> — penelitian mahasiswa doktoral bersama Prof.&nbsp;Sarawut Ninsawat</li>
+<li><strong>Nara Medical University</strong> — statistik spasial untuk epidemiologi</li>
+<li><strong>LocationMind Inc.</strong> — analisis mobilitas penduduk dari data perangkat bergerak</li>
+<li><strong>Nils Nolde</strong> (maintainer Valhalla) — mesin routing open-source untuk riset kemacetan</li>
+<li><strong>AzukiMap K.K.</strong> — model usaha berbasis FOSS4G</li>
+</ul>
+</section>
+<section id="langkah-selanjutnya" class="level2">
+<h2 class="anchored" data-anchor-id="langkah-selanjutnya">Langkah selanjutnya</h2>
+<ul>
+<li>Memantau keputusan Dewan OSGeo, menyiapkan dokumen pengajuan chapter, dan terus mengembangkan osgeo.id</li>
+<li>Menyusun materi pelatihan QGIS dan menjajaki sertifikasi bersama Kartoza</li>
+<li>Melanjutkan kolaborasi riset yang dimulai di Hiroshima</li>
+<li>Membawa ilmu yang diperoleh ke perkuliahan SIG, penginderaan jauh, dan analisis spasial</li>
+</ul>
+<p>Ingin ikut membangun OSGeo Indonesia? <a href="../../../id/community.html">Bergabunglah dengan komunitas</a>.</p>
+<p><em>Baca <a href="https://geodesi.undip.ac.id/dosen-teknik-geodesi-undip-foss4g-2026-hiroshima-osgeo-indonesia/">press release Universitas Diponegoro</a>.</em></p>
+
+
+</section>
+
+ ]]></description>
+  <category>laporan-acara</category>
+  <category>foss4g</category>
+  <category>komunitas</category>
+  <guid>https://osgeo.id/id/posts/2026-10-24-foss4g-2026-hiroshima/</guid>
+  <pubDate>Fri, 23 Oct 2026 17:00:00 GMT</pubDate>
+  <media:content url="https://osgeo.id/id/posts/2026-10-24-foss4g-2026-hiroshima/foss4g-2026-osgeo-booth.jpg" medium="image" type="image/jpeg"/>
+</item>
+<item>
+  <title>Workshop: Mergin Maps oleh OSGeo.ID di FIT ISI &amp; GEODETA 2026</title>
+  <dc:creator>OSGeo Indonesia</dc:creator>
+  <link>https://osgeo.id/id/posts/2026-10-24-workshop-mergin-maps/</link>
+  <description><![CDATA[ 
+
+
+
+
+
+<p><img src="https://osgeo.id/id/posts/2026-10-24-workshop-mergin-maps/poster.jpg" class="img-fluid" alt="Poster Workshop Mergin Maps oleh OSGeo.ID, bagian dari FIT ISI &amp; GEODETA 2026, Selasa 27 Oktober 2026 pukul 13.00 WIB"></p>
+<p>OSGeo Indonesia menyelenggarakan workshop praktis <strong>Mergin Maps</strong> sebagai bagian dari <strong>FIT ISI (Forum Ilmiah Tahunan Ikatan Surveyor Indonesia) &amp; GEODETA 2026</strong>, bersama Ikatan Surveyor Indonesia dan Universitas Diponegoro di Semarang.</p>
+<p>Workshop ini <strong>gratis untuk peserta terdaftar FIT ISI &amp; GEODETA 2026</strong>.</p>
+<section id="detail-acara" class="level2">
+<h2 class="anchored" data-anchor-id="detail-acara">Detail acara</h2>
+<ul>
+<li><strong>Tanggal:</strong> Selasa, 27 Oktober 2026</li>
+<li><strong>Waktu:</strong> Pukul 13.00 WIB – selesai</li>
+<li><strong>Lokasi:</strong> Semarang, Jawa Tengah (lokasi FIT ISI &amp; GEODETA 2026)</li>
+<li><strong>Biaya:</strong> Gratis untuk peserta FIT ISI &amp; GEODETA 2026</li>
+</ul>
+</section>
+<section id="tentang-mergin-maps" class="level2">
+<h2 class="anchored" data-anchor-id="tentang-mergin-maps">Tentang Mergin Maps</h2>
+<p><a href="https://merginmaps.com/">Mergin Maps</a> adalah platform pengumpulan data lapangan sumber terbuka yang dibangun di atas <a href="https://qgis.org/">QGIS</a>. Anda merancang proyek di QGIS, menyinkronkannya ke cloud, lalu mengumpulkan data di lapangan dengan aplikasi seluler Mergin Maps di Android atau iOS. Perubahan dari setiap anggota tim tersinkron otomatis, sehingga seluruh tim bekerja dengan peta yang sama dan selalu terkini.</p>
+</section>
+<section id="materi-workshop" class="level2">
+<h2 class="anchored" data-anchor-id="materi-workshop">Materi workshop</h2>
+<ul>
+<li>Menyiapkan proyek Mergin Maps dari QGIS</li>
+<li>Merancang formulir untuk pengumpulan data lapangan</li>
+<li>Mengumpulkan titik, garis, dan poligon dengan aplikasi seluler</li>
+<li>Sinkronisasi dan kolaborasi dengan anggota tim</li>
+<li>Membawa data lapangan kembali ke QGIS untuk dianalisis</li>
+</ul>
+</section>
+<section id="siapa-yang-sebaiknya-ikut" class="level2">
+<h2 class="anchored" data-anchor-id="siapa-yang-sebaiknya-ikut">Siapa yang sebaiknya ikut</h2>
+<p>Surveyor, mahasiswa geodesi dan geomatika, praktisi SIG, dan siapa saja yang mengumpulkan data spasial di lapangan. Bawa laptop dengan QGIS terpasang dan ponsel dengan aplikasi Mergin Maps.</p>
+</section>
+<section id="ada-pertanyaan" class="level2">
+<h2 class="anchored" data-anchor-id="ada-pertanyaan">Ada pertanyaan?</h2>
+<p>Bergabunglah di <a href="https://t.me/osgeoid">grup Telegram</a> kami atau <a href="../../../id/contact.html">hubungi kami</a>. Lihat semua acara mendatang di halaman <a href="../../../id/events.html">Acara</a>.</p>
+
+
+</section>
+
+ ]]></description>
+  <category>pengumuman</category>
+  <category>qgis</category>
+  <guid>https://osgeo.id/id/posts/2026-10-24-workshop-mergin-maps/</guid>
+  <pubDate>Fri, 23 Oct 2026 17:00:00 GMT</pubDate>
+  <media:content url="https://osgeo.id/id/posts/2026-10-24-workshop-mergin-maps/poster.jpg" medium="image" type="image/jpeg"/>
+</item>
 <item>
   <title>Menulis untuk osgeo.id: situs chapter kini terbuka bagi kontributor</title>
   <dc:creator>Firman Hadi</dc:creator>
@@ -69,7 +210,7 @@
   <category>pengumuman</category>
   <category>komunitas</category>
   <guid>https://osgeo.id/id/posts/2026-09-04-kontribusi-situs/</guid>
-  <pubDate>Thu, 03 Sep 2026 15:00:00 GMT</pubDate>
+  <pubDate>Thu, 03 Sep 2026 17:00:00 GMT</pubDate>
 </item>
 </channel>
 </rss>

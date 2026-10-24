@@ -28,6 +28,21 @@ Workshops, meetups, and conferences across Indonesia
   move it to Past Events at your leisure.
 -->
 
+::: {.event-item data-end="2026-10-27"}
+::: {.event-date}
+[OCT]{.month}
+[27]{.day}
+:::
+::: {.event-info}
+#### [Workshop: Mergin Maps by OSGeo.ID](posts/2026-10-24-mergin-maps-workshop/index.qmd)
+**Location:** Semarang, Indonesia
+**Date:** Tuesday, 27 October 2026, 13:00 WIB onwards
+
+Hands-on collaborative field mapping with Mergin Maps and QGIS. Part of
+FIT ISI & GEODETA 2026 — free for participants.
+:::
+:::
+
 ::: {.event-item data-end="2026-11-21"}
 ::: {.event-date}
 [NOV]{.month}
@@ -49,33 +64,6 @@ Registration details will be announced on our
 :::
 :::
 
-::: {.event-item data-end="2026-08-25"}
-::: {.event-date}
-[AUG]{.month}
-[25]{.day}
-:::
-::: {.event-info}
-#### OpenStreetMap Mapathon
-**Location:** Online / Multiple Locations
-
-Collaborative mapping event to improve OpenStreetMap coverage in Indonesian regions. All skill levels welcome — we provide training!
-:::
-:::
-
-::: {.event-item data-end="2026-09-03"}
-::: {.event-date}
-[AUG]{.month}
-[30]{.day}
-:::
-::: {.event-info}
-#### FOSS4G Hiroshima 2026
-**Location:** Hiroshima, Japan
-**Date:** 30 August – 3 September 2026
-
-The global open source geospatial conference comes to Hiroshima, Japan. Join the international geospatial community for talks, workshops, and networking. OSGeo Indonesia delegation welcome!
-:::
-:::
-
 ::: {#no-upcoming-events .no-events style="display: none;"}
 No events are scheduled at the moment. New workshops and meetups are announced
 on our [mailing list](https://lists.osgeo.org/mailman/listinfo/indonesia) and
@@ -84,6 +72,14 @@ on our [mailing list](https://lists.osgeo.org/mailman/listinfo/indonesia) and
 :::
 
 ## Past Events
+
+### 2026
+
+- **[FOSS4G Hiroshima 2026](posts/2026-10-24-foss4g-2026-hiroshima/index.qmd)** — Hiroshima, Japan, 30 August – 3 September (OSGeo Indonesia delegation)
+- **OpenStreetMap Mapathon** — Online / Multiple Locations, 25 August
+- **FOSS4G Asia 2026** — June
+- **OSGeo Indonesia Meetup** — Bandung, May
+- **QGIS Workshop** — Jakarta, April
 
 ### 2025
 

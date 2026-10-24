@@ -1,0 +1,56 @@
+---
+title: "Workshop: Mergin Maps oleh OSGeo.ID di FIT ISI & GEODETA 2026"
+description: |
+  Workshop praktis Mergin Maps, gratis untuk peserta FIT ISI & GEODETA 2026 —
+  Selasa, 27 Oktober 2026, pukul 13.00 WIB di Semarang.
+author:
+  - name: OSGeo Indonesia
+date: 2026-10-24
+categories: [pengumuman, qgis]
+image: poster.jpg
+---
+
+![](poster.jpg){fig-alt="Poster Workshop Mergin Maps oleh OSGeo.ID, bagian dari FIT ISI & GEODETA 2026, Selasa 27 Oktober 2026 pukul 13.00 WIB"}
+
+OSGeo Indonesia menyelenggarakan workshop praktis **Mergin Maps** sebagai
+bagian dari **FIT ISI (Forum Ilmiah Tahunan Ikatan Surveyor Indonesia) &
+GEODETA 2026**, bersama Ikatan Surveyor Indonesia dan Universitas Diponegoro di
+Semarang.
+
+Workshop ini **gratis untuk peserta terdaftar FIT ISI & GEODETA 2026**.
+
+## Detail acara
+
+- **Tanggal:** Selasa, 27 Oktober 2026
+- **Waktu:** Pukul 13.00 WIB – selesai
+- **Lokasi:** Semarang, Jawa Tengah (lokasi FIT ISI & GEODETA 2026)
+- **Biaya:** Gratis untuk peserta FIT ISI & GEODETA 2026
+
+## Tentang Mergin Maps
+
+[Mergin Maps](https://merginmaps.com/) adalah platform pengumpulan data
+lapangan sumber terbuka yang dibangun di atas [QGIS](https://qgis.org/). Anda
+merancang proyek di QGIS, menyinkronkannya ke cloud, lalu mengumpulkan data di
+lapangan dengan aplikasi seluler Mergin Maps di Android atau iOS. Perubahan dari
+setiap anggota tim tersinkron otomatis, sehingga seluruh tim bekerja dengan
+peta yang sama dan selalu terkini.
+
+## Materi workshop
+
+- Menyiapkan proyek Mergin Maps dari QGIS
+- Merancang formulir untuk pengumpulan data lapangan
+- Mengumpulkan titik, garis, dan poligon dengan aplikasi seluler
+- Sinkronisasi dan kolaborasi dengan anggota tim
+- Membawa data lapangan kembali ke QGIS untuk dianalisis
+
+## Siapa yang sebaiknya ikut
+
+Surveyor, mahasiswa geodesi dan geomatika, praktisi SIG, dan siapa saja yang
+mengumpulkan data spasial di lapangan. Bawa laptop dengan QGIS terpasang dan
+ponsel dengan aplikasi Mergin Maps.
+
+## Ada pertanyaan?
+
+Bergabunglah di [grup Telegram](https://t.me/osgeoid) kami atau
+[hubungi kami](../../contact.qmd). Lihat semua acara mendatang di halaman
+[Acara](../../events.qmd).

@@ -156,36 +156,25 @@ Acara Mendatang
 Bergabunglah dalam lokakarya, pertemuan, dan konferensi di seluruh Indonesia.
 :::
 
-::: {.event-item}
+::: {.event-item data-end="2026-10-27"}
 ::: {.event-date}
-[APR]{.month}
-[15]{.day}
+[OKT]{.month}
+[27]{.day}
 :::
 ::: {.event-info}
-#### Lokakarya QGIS - Jakarta
-Pengantar QGIS untuk analisis spasial. Lokakarya praktis untuk pengguna pemula dan menengah.
+#### [Workshop: Mergin Maps oleh OSGeo.ID](posts/2026-10-24-workshop-mergin-maps/index.qmd)
+Pemetaan lapangan kolaboratif dengan Mergin Maps, bagian dari FIT ISI & GEODETA 2026 di Semarang. Gratis untuk peserta.
 :::
 :::
 
-::: {.event-item}
+::: {.event-item data-end="2026-11-21"}
 ::: {.event-date}
-[MEI]{.month}
-[20]{.day}
+[NOV]{.month}
+[21]{.day}
 :::
 ::: {.event-info}
-#### Pertemuan Bulanan OSGeo Indonesia - Bandung
-Pertemuan komunitas bulanan dengan presentasi tentang teknologi geospasial sumber terbuka.
-:::
-:::
-
-::: {.event-item}
-::: {.event-date}
-[JUN]{.month}
-[10]{.day}
-:::
-::: {.event-info}
-#### FOSS4G Asia 2026
-Konferensi geospasial sumber terbuka terbesar di Asia. Panggilan makalah dibuka!
+#### Lokakarya QGIS — Semarang
+Lokakarya QGIS praktik langsung pada pekan PostGIS Day, untuk pemula dan siapa pun yang ingin beralih dari GIS berbayar ke sumber terbuka.
 :::
 :::
 

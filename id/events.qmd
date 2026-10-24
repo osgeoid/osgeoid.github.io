@@ -27,6 +27,21 @@ Lokakarya, pertemuan, dan konferensi di seluruh Indonesia
   saat acara lewat; pindahkan ke Acara Sebelumnya kapan pun sempat.
 -->
 
+::: {.event-item data-end="2026-10-27"}
+::: {.event-date}
+[OKT]{.month}
+[27]{.day}
+:::
+::: {.event-info}
+#### [Workshop: Mergin Maps oleh OSGeo.ID](posts/2026-10-24-workshop-mergin-maps/index.qmd)
+**Lokasi:** Semarang, Indonesia
+**Tanggal:** Selasa, 27 Oktober 2026, pukul 13.00 WIB – selesai
+
+Pemetaan lapangan kolaboratif dengan Mergin Maps dan QGIS. Bagian dari
+FIT ISI & GEODETA 2026 — gratis untuk peserta.
+:::
+:::
+
 ::: {.event-item data-end="2026-11-21"}
 ::: {.event-date}
 [NOV]{.month}
@@ -48,33 +63,6 @@ Informasi pendaftaran akan diumumkan melalui
 :::
 :::
 
-::: {.event-item data-end="2026-08-25"}
-::: {.event-date}
-[AGT]{.month}
-[25]{.day}
-:::
-::: {.event-info}
-#### Mapathon OpenStreetMap
-**Lokasi:** Daring / Berbagai Lokasi
-
-Acara pemetaan kolaboratif untuk meningkatkan cakupan OpenStreetMap di wilayah Indonesia. Semua tingkat keahlian dipersilakan — kami menyediakan pelatihan!
-:::
-:::
-
-::: {.event-item data-end="2026-09-03"}
-::: {.event-date}
-[AGT]{.month}
-[30]{.day}
-:::
-::: {.event-info}
-#### FOSS4G Hiroshima 2026
-**Lokasi:** Hiroshima, Jepang
-**Tanggal:** 30 Agustus – 3 September 2026
-
-Konferensi geospasial sumber terbuka global hadir di Hiroshima, Jepang. Bergabunglah dengan komunitas geospasial internasional untuk presentasi, lokakarya, dan jejaring. Delegasi OSGeo Indonesia dipersilakan!
-:::
-:::
-
 ::: {#no-upcoming-events .no-events style="display: none;"}
 Belum ada acara yang dijadwalkan saat ini. Lokakarya dan pertemuan baru
 diumumkan melalui [milis](https://lists.osgeo.org/mailman/listinfo/indonesia)
@@ -83,6 +71,14 @@ tuan rumah, [hubungi kami](contact.qmd).
 :::
 
 ## Acara Sebelumnya
+
+### 2026
+
+- **[FOSS4G Hiroshima 2026](posts/2026-10-24-foss4g-2026-hiroshima/index.qmd)** — Hiroshima, Jepang, 30 Agustus – 3 September (delegasi OSGeo Indonesia)
+- **Mapathon OpenStreetMap** — Daring / Berbagai Lokasi, 25 Agustus
+- **FOSS4G Asia 2026** — Juni
+- **Pertemuan OSGeo Indonesia** — Bandung, Mei
+- **Lokakarya QGIS** — Jakarta, April
 
 ### 2025
 

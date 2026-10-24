@@ -156,36 +156,25 @@ Upcoming Events
 Join us at workshops, meetups, and conferences across Indonesia.
 :::
 
-::: {.event-item}
+::: {.event-item data-end="2026-10-27"}
 ::: {.event-date}
-[APR]{.month}
-[15]{.day}
+[OCT]{.month}
+[27]{.day}
 :::
 ::: {.event-info}
-#### QGIS Workshop - Jakarta
-Introduction to QGIS for spatial analysis. Hands-on workshop for beginners and intermediate users.
+#### [Workshop: Mergin Maps by OSGeo.ID](posts/2026-10-24-mergin-maps-workshop/index.qmd)
+Collaborative field mapping with Mergin Maps, part of FIT ISI & GEODETA 2026 in Semarang. Free for participants.
 :::
 :::
 
-::: {.event-item}
+::: {.event-item data-end="2026-11-21"}
 ::: {.event-date}
-[MAY]{.month}
-[20]{.day}
+[NOV]{.month}
+[21]{.day}
 :::
 ::: {.event-info}
-#### OSGeo Indonesia Meetup - Bandung
-Monthly community meetup featuring talks on open source geospatial technologies.
-:::
-:::
-
-::: {.event-item}
-::: {.event-date}
-[JUN]{.month}
-[10]{.day}
-:::
-::: {.event-info}
-#### FOSS4G Asia 2026
-The premier open source geospatial conference in Asia. Call for papers open!
+#### QGIS Workshop — Semarang
+A hands-on QGIS workshop during PostGIS Day week, for newcomers and anyone moving from proprietary GIS to open source.
 :::
 :::
 

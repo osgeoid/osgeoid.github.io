@@ -311,8 +311,12 @@ background: #2E7D32;
   if (isOnEnglish && !alreadyChecked) {
     sessionStorage.setItem("lang-checked", "true");
 
-    var page = path.split("/").pop();
-    if (page === "" || path === "/") page = "index.html";
+    // Posts live in subfolders as posts/<slug>/index.html, whose filename alone
+    // would match "index.html" above — so only top-level paths qualify.
+    var rel = path.replace(/^\/+/, "");
+    if (rel.indexOf("/") !== -1) return;
+
+    var page = rel || "index.html";
 
     if (translatable.indexOf(page) === -1) return;
 

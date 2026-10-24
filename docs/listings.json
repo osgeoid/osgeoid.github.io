@@ -2,13 +2,16 @@
   {
     "listing": "/news.html",
     "items": [
-      "/id/posts/2026-09-04-kontribusi-situs/index.html",
+      "/posts/2026-10-24-foss4g-2026-hiroshima/index.html",
+      "/posts/2026-10-24-mergin-maps-workshop/index.html",
       "/posts/2026-09-04-website-contributions/index.html"
     ]
   },
   {
     "listing": "/id/news.html",
     "items": [
+      "/id/posts/2026-10-24-foss4g-2026-hiroshima/index.html",
+      "/id/posts/2026-10-24-workshop-mergin-maps/index.html",
       "/id/posts/2026-09-04-kontribusi-situs/index.html"
     ]
   }
