@@ -1,14 +1,38 @@
 [
   {
-    "listing": "/news.html",
+    "listing": "/id/learn/tutorials.html",
+    "items": []
+  },
+  {
+    "listing": "/id/blog.html",
     "items": [
-      "/posts/2026-10-24-foss4g-2026-hiroshima/index.html",
-      "/posts/2026-10-24-mergin-maps-workshop/index.html",
-      "/posts/2026-09-04-website-contributions/index.html"
+      "/id/posts/2026-10-24-foss4g-2026-hiroshima/index.html",
+      "/id/posts/2026-10-24-workshop-mergin-maps/index.html",
+      "/id/posts/2026-09-04-kontribusi-situs/index.html"
     ]
   },
   {
-    "listing": "/id/news.html",
+    "listing": "/en/learn/tutorials.html",
+    "items": []
+  },
+  {
+    "listing": "/en/blog.html",
+    "items": [
+      "/en/posts/2026-10-24-foss4g-2026-hiroshima/index.html",
+      "/en/posts/2026-10-24-mergin-maps-workshop/index.html",
+      "/en/posts/2026-09-04-website-contributions/index.html"
+    ]
+  },
+  {
+    "listing": "/en/index.html",
+    "items": [
+      "/en/posts/2026-10-24-foss4g-2026-hiroshima/index.html",
+      "/en/posts/2026-10-24-mergin-maps-workshop/index.html",
+      "/en/posts/2026-09-04-website-contributions/index.html"
+    ]
+  },
+  {
+    "listing": "/id/index.html",
     "items": [
       "/id/posts/2026-10-24-foss4g-2026-hiroshima/index.html",
       "/id/posts/2026-10-24-workshop-mergin-maps/index.html",

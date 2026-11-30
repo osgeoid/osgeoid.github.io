@@ -1,0 +1,64 @@
+---
+title: "Tutorial"
+pagetitle: "Tutorial"
+# The folder address learn/ redirects here.
+aliases:
+  - index.html
+description: "Tutorial mandiri tentang perangkat lunak geospasial sumber terbuka, ditulis dan dikelola anggota OSGeo Indonesia."
+listing:
+  id: tutorials
+  contents: tutorials-list.yml
+  template: ../../assets/listing/tutorial-card.ejs
+  filter-ui: true
+---
+
+::: {.page-header}
+# Tutorial
+Tutorial mandiri tentang perangkat lunak geospasial sumber terbuka, ditulis dan dikelola oleh anggota komunitas.
+:::
+
+::: {.section-block}
+::: {.content-container}
+
+## Tutorial
+
+Setiap tutorial adalah situs tersendiri dengan pengelolanya sendiri, diterbitkan dari repositori di [organisasi `osgeoid` di GitHub](https://github.com/osgeoid). Halaman ini memuat daftarnya; setiap kartu menjelaskan isi tutorial, perangkat yang dipakai, perkiraan waktu, dan siapa pengelolanya.
+
+::: {#tutorials}
+:::
+
+## Cara belajar lainnya
+
+::: {.card-grid}
+
+::: {.feature-card}
+::: {.card-icon}
+[]{.bi .bi-tools aria-hidden="true"}
+:::
+
+### Perangkat lunak
+Perangkat sumber terbuka yang diajarkan dalam tutorial dan lokakarya kami, lengkap dengan tautan ke setiap proyek. [Lihat perangkat lunak](software.qmd).
+:::
+
+::: {.feature-card}
+::: {.card-icon}
+[]{.bi .bi-calendar-event aria-hidden="true"}
+:::
+
+### Lokakarya
+Sesi praktik langsung yang diselenggarakan anggota di berbagai kota di Indonesia. [Lihat kegiatan](../events.qmd).
+:::
+
+::: {.feature-card}
+::: {.card-icon}
+[]{.bi .bi-pencil-square aria-hidden="true"}
+:::
+
+### Menulis tutorial
+Menguasai sebuah perangkat? Terbitkan tutorial di `osgeo.id/<nama>/` dan tetap kelola sebagai proyek Anda sendiri. [Cara menambahkan tutorial](contribute.qmd).
+:::
+
+:::
+
+:::
+:::

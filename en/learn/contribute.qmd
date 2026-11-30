@@ -1,0 +1,97 @@
+---
+title: "Add a tutorial"
+pagetitle: "Add a tutorial"
+description: "How a member publishes a tutorial as its own repository under the osgeoid organisation, served at osgeo.id/<repo>/."
+---
+
+::: {.page-header}
+# Add a tutorial
+Publish your tutorial as its own site at `osgeo.id/<name>/`, keep it as your project, and have it listed here.
+:::
+
+::: {.section-block}
+::: {.content-container}
+
+## How it works
+
+Every tutorial lives in **its own repository** in the [`osgeoid` organisation on GitHub](https://github.com/osgeoid) and is published with GitHub Pages. Because the organisation site (this site, from the repository `osgeoid.github.io`) uses the custom domain `osgeo.id`, GitHub serves every other Pages site of the organisation under that domain: a repository called `qgis-dasar` appears at `https://osgeo.id/qgis-dasar/`. GitHub's documentation says the organisation site's custom domain "will be used for all project sites owned by the same account" ([About custom domains and GitHub Pages](https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site/about-custom-domains-and-github-pages)).
+
+So a tutorial:
+
+- has its **own maintainer(s)**, issues and release pace;
+- needs **no change to this site's code** to go live, only a card on the [Learn page](tutorials.qmd);
+- can use any tool that produces a static website. We recommend [Quarto](https://quarto.org/), which this site also uses and which renders Jupyter notebooks directly.
+
+## What we look for
+
+- **Open source geospatial tools**: QGIS, GRASS, PostGIS, GDAL, GeoServer and the like, or the libraries around them.
+- **Useful in Indonesia**: Indonesian data, places or problems where possible.
+- **Reproducible**: a reader can follow it from a clean machine. Say which versions you used and where every dataset comes from.
+- **Open licence**: for example CC BY 4.0 for text and MIT or GPL for code. State it in a `LICENSE` file.
+- **A named maintainer** who answers issues, or hands the tutorial on when they step back.
+
+English, Bahasa Indonesia, or both are all welcome. A tutorial in one language is fine; a translation can come later.
+
+## Steps
+
+1. **Propose it.** Post a short outline (topic, tools, audience, language) on the [mailing list](https://lists.osgeo.org/mailman/listinfo/indonesia), in the [Telegram group](https://t.me/osgeoid), or as an [issue on this site's repository](https://github.com/osgeoid/osgeoid.github.io/issues). This avoids two people writing the same thing.
+2. **Get a repository.** An owner of the `osgeoid` organisation creates the repository and gives you write access, or you transfer an existing repository of yours into the organisation. The repository name becomes the address, so choose it with care (see [Naming](#naming)).
+3. **Write and publish.** Build the site and turn on GitHub Pages in the repository settings (from a branch folder such as `docs/`, or with a GitHub Actions workflow). For Quarto, set `site-url: https://osgeo.id/<repo>/` in `_quarto.yml`.
+4. **Ask for a review.** Another member works through the tutorial from scratch and reports where they got stuck. Fix what they found.
+5. **Add the card.** Open a pull request on [`osgeoid.github.io`](https://github.com/osgeoid/osgeoid.github.io) that adds an entry to `en/learn/tutorials-list.yml` and `id/learn/tutorials-list.yml` (see [The card](#the-card)). A maintainer renders the site and merges.
+
+A tutorial can be listed before it is finished: leave out `path` and set `status`, and the card shows it as in preparation.
+
+## Naming {#naming}
+
+- Lowercase words joined by hyphens, in the language of the tutorial: `qgis-dasar`, `pygrass-climate-analysis`.
+- Do not reuse a name that is already a folder or page of this site, such as `en`, `id`, `assets` or `site_libs`. GitHub's documentation does not say which wins when a project site and a folder of the organisation site share a path, so avoid the clash.
+
+## The card {#the-card}
+
+Each entry in `en/learn/tutorials-list.yml` (English) and `id/learn/tutorials-list.yml` (Bahasa Indonesia) becomes one card:
+
+```yaml
+- title: "Climate analysis with PyGRASS"
+  description: >
+    One or two sentences: what the reader will be able to do at the end.
+  tools: [GRASS, Python, pygrass]     # shown as tags
+  categories: [GRASS, Python]         # used by the filter box
+  level: Intermediate                 # Beginner, Intermediate or Advanced
+  languages: "English, Bahasa Indonesia"
+  time: "About 6 hours"
+  maintainer: "Your Name"
+  path: https://osgeo.id/your-repo/   # leave out until it is published
+  repo: https://github.com/osgeoid/your-repo
+  status: "In preparation"            # optional, shown as a badge
+  lang: en                            # en in en/learn/, id in id/learn/
+```
+
+| Field | Required | Notes |
+|---|---|---|
+| `title` | yes | Name of the tutorial. |
+| `description` | yes | What the reader will be able to do. |
+| `tools` | yes | Software and packages, written as their projects write them. |
+| `level` | yes | Beginner, Intermediate or Advanced (Pemula, Menengah, Mahir). |
+| `languages` | yes | Languages the tutorial is available in. |
+| `time` | recommended | Honest estimate for a first run through. |
+| `maintainer` | yes | Who answers issues. |
+| `path` | when live | Address of the tutorial site. |
+| `repo` | recommended | Source repository. |
+| `status` | optional | For example "In preparation" or "Being updated". |
+| `lang` | yes | `en` or `id`: sets the card's labels. |
+
+## Inside the tutorial repository
+
+A short checklist for the repository itself:
+
+- `README.md`: what the tutorial teaches, who it is for, how to run it, who maintains it.
+- `LICENSE`: the licence for text and code.
+- An environment file (`environment.yml`, `requirements.txt` or similar) with versions.
+- Data: where each dataset comes from, under which licence, and how to download it. Do not commit large data files.
+- A link back to [osgeo.id](https://osgeo.id/) so readers can find the rest of the community.
+
+Questions? Ask on the [mailing list](https://lists.osgeo.org/mailman/listinfo/indonesia) or in the [Telegram group](https://t.me/osgeoid).
+
+:::
+:::

@@ -1,0 +1,28 @@
+/* OSGeo brand typefaces, self-hosted (no third-party font requests).
+   Miriam Libre (headings) and Sintony (body), both SIL Open Font License 1.1:
+   see assets/fonts/OFL-MiriamLibre.txt and assets/fonts/OFL-Sintony.txt.
+   The files are the unmodified OSGeo web font build from osgeoid/branding. */
+@font-face {
+  font-family: "Miriam Libre";
+  src: url("../fonts/miriamlibre-regular-webfont.woff2") format("woff2"),
+       url("../fonts/miriamlibre-regular-webfont.woff") format("woff");
+  font-weight: 400; font-style: normal; font-display: swap;
+}
+@font-face {
+  font-family: "Miriam Libre";
+  src: url("../fonts/miriamlibre-bold-webfont.woff2") format("woff2"),
+       url("../fonts/miriamlibre-bold-webfont.woff") format("woff");
+  font-weight: 700; font-style: normal; font-display: swap;
+}
+@font-face {
+  font-family: "Sintony";
+  src: url("../fonts/sintony-regular-webfont.woff2") format("woff2"),
+       url("../fonts/sintony-regular-webfont.woff") format("woff");
+  font-weight: 400; font-style: normal; font-display: swap;
+}
+@font-face {
+  font-family: "Sintony";
+  src: url("../fonts/sintony-bold-webfont.woff2") format("woff2"),
+       url("../fonts/sintony-bold-webfont.woff") format("woff");
+  font-weight: 700; font-style: normal; font-display: swap;
+}

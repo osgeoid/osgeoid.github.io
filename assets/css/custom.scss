@@ -1,0 +1,1169 @@
+/*-- scss:defaults --*/
+
+// OSGeo brand (osgeoid/branding, style guide "Principles of Colors").
+// Contrast against WCAG 2.1 AA, measured with the relative-luminance formula:
+//   white   on $osgeo-dark      12.5:1  text OK
+//   $osgeo-dark on $osgeo-green  4.6:1  text OK: use this, not white, on green
+//   white   on $osgeo-green      2.7:1  FAILS: never put white text on green
+//   $osgeo-green on white        2.7:1  decoration only, never text or the sole cue
+//   $osgeo-green-3 on $osgeo-dark 8.4:1 links and accents in dark areas
+$osgeo-green:   #4DB05B;
+$osgeo-green-3: #87E991;
+$osgeo-green-tint: #EAF6EC;
+$osgeo-dark:    #003A40;
+$osgeo-dark-2:  #0B4A51;
+$osgeo-dark-3:  #27575C;
+$osgeo-grey:    #4E4D4C;
+$osgeo-grey-light: #F0F0F1;
+
+$primary: $osgeo-dark;
+$secondary: $osgeo-dark-3;
+$success: $osgeo-green;
+$body-color: #24292B;
+$link-color: $osgeo-dark;
+$link-hover-color: $osgeo-dark-3;
+
+// Brand fonts are self-hosted (assets/css/fonts.css); stop Cosmo importing
+// Source Sans Pro from Google Fonts, so pages make no third-party font request.
+$web-font-path: false;
+
+$font-family-sans-serif: "Sintony", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+$headings-font-family: "Miriam Libre", "Sintony", Georgia, serif;
+$headings-font-weight: 700;
+$headings-color: $osgeo-dark;
+
+// White header with the colour logo, like osgeo.org.
+$navbar-bg: #ffffff;
+$navbar-fg: $osgeo-dark;
+$navbar-hl: $osgeo-dark-3;
+$footer-bg: $osgeo-dark;
+$footer-fg: #ffffff;
+
+/*-- scss:rules --*/
+
+// Quarto resolves url() in the theme from the project root (not from this
+// file) and copies the file next to the compiled CSS.
+$compass-points: url("assets/brand/compass-points.svg");
+// Home hero photo (see assets/hero/README.md for its source and licence).
+$hero-photo: url("assets/hero/hero.jpg");
+
+/* ---------- One page gutter ----------
+   Banners, content and footer all start text at the same edge: the gutter
+   on narrow screens, the 1200px column (plus gutter) on wide ones. */
+:root {
+  --gutter: 2rem;
+}
+
+@media (max-width: 768px) {
+  :root {
+    --gutter: 1.5rem;
+  }
+}
+
+/* ---------- Bilingual labels ----------
+   The navbar and footer are shared by every page, so they carry both
+   languages. <html lang> (set from id/_metadata.yml) decides which shows. */
+html[lang="id"] .en-only,
+html[lang="id"] .t-en,
+html:not([lang="id"]) .id-only,
+html:not([lang="id"]) .t-id {
+  display: none !important;
+}
+/* Hide the whole menu entry, not just its label, so no empty gap is left. */
+html[lang="id"] .navbar li:has(> a .en-only),
+html:not([lang="id"]) .navbar li:has(> a .id-only) {
+  display: none !important;
+}
+
+/* ---------- Base ---------- */
+body {
+  font-size: 1.02rem;
+  line-height: 1.65;
+}
+
+a {
+  text-decoration-color: $osgeo-green;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 3px;
+}
+
+a:hover {
+  text-decoration-color: $osgeo-dark-3;
+}
+
+:focus-visible {
+  outline: 3px solid $osgeo-green;
+  outline-offset: 2px;
+}
+
+h1, h2, h3, h4, h5, h6,
+.navbar .nav-link,
+.btn-hero, .btn-hero-outline, .btn-brand, .btn-brand-outline {
+  font-family: $headings-font-family;
+}
+
+/* ---------- Navbar ---------- */
+.navbar {
+  padding-top: 0.6rem;
+  padding-bottom: 0.6rem;
+  border-bottom: 1px solid #dfe5e5;
+  box-shadow: 0 2px 8px rgba(0, 58, 64, 0.06);
+}
+
+/* Logo: 52px tall on wide screens (the "Local Chapter" line stays legible),
+   44px on laptops and phones, where the menu or the screen is tighter. */
+.navbar-logo {
+  max-height: none !important;
+  height: 52px;
+  width: auto;
+  max-width: none !important;
+}
+
+@media (max-width: 991.98px) {
+  .navbar-logo {
+    height: 44px;
+  }
+}
+
+/* Never let the menu squeeze the logo. */
+.navbar-brand-container,
+.navbar-brand {
+  flex-shrink: 0;
+}
+
+/* Between the collapse point and a wide screen, tighten the menu and leave
+   the social icons to the footer. */
+@media (min-width: 992px) and (max-width: 1279.98px) {
+  .navbar .nav-link {
+    font-size: 0.9rem;
+    padding-left: 0.45rem !important;
+    padding-right: 0.45rem !important;
+  }
+  .navbar .navbar-nav li:has(> a .bi-github),
+  .navbar .navbar-nav li:has(> a .bi-telegram),
+  .navbar .navbar-nav li:has(> a .bi-twitter-x) {
+    display: none;
+  }
+  .navbar-logo {
+    height: 44px;
+  }
+}
+
+.navbar .nav-link {
+  font-weight: 700;
+  font-size: 0.97rem;
+  padding-left: 0.7rem !important;
+  padding-right: 0.7rem !important;
+}
+
+/* Text stays dark (green text on white fails contrast, 2.7:1); the current
+   page and hover get a green underline instead. */
+.navbar .nav-link {
+  color: $osgeo-dark !important;
+}
+
+.navbar .nav-link:hover,
+.navbar .nav-link:focus {
+  color: $osgeo-dark-3 !important;
+}
+
+.navbar .nav-link.active .menu-text,
+.navbar .nav-link:hover .menu-text {
+  text-decoration: underline;
+  text-decoration-color: $osgeo-green;
+  text-decoration-thickness: 3px;
+  text-underline-offset: 8px;
+}
+
+.navbar .dropdown-menu {
+  border: 0;
+  border-top: 3px solid $osgeo-green;
+  border-radius: 0 0 6px 6px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+}
+
+.navbar .dropdown-item {
+  color: $osgeo-dark;
+}
+
+.navbar .dropdown-item:hover,
+.navbar .dropdown-item:focus,
+.navbar .dropdown-item.active {
+  background: $osgeo-green-tint;
+  color: $osgeo-dark;
+}
+
+/* Language toggle: a small outlined chip. */
+.navbar .lang-toggle {
+  display: inline-block;
+  border: 2px solid $osgeo-dark;
+  border-radius: 4px;
+  padding: 0 0.45rem;
+  font-size: 0.85rem;
+  line-height: 1.5;
+}
+
+/* ---------- Language hint banner (lang-switcher.html) ---------- */
+.lang-hint {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 0.25rem 1rem;
+  background: $osgeo-green-tint;
+  color: $osgeo-dark;
+  border-bottom: 1px solid #cfe7d3;
+  padding: 0.5rem 1rem;
+  font-size: 0.95rem;
+}
+
+.lang-hint-go {
+  font-weight: 700;
+}
+
+.lang-hint-close {
+  background: none;
+  border: 0;
+  color: $osgeo-dark;
+  font-size: 1.4rem;
+  line-height: 1;
+  padding: 0 0.4rem;
+  cursor: pointer;
+}
+
+/* Analytics consent banner (assets/html/consent.html). Allow and decline
+   are the same size and weight, so neither choice is pushed. */
+.consent-banner {
+  position: fixed;
+  right: 1rem;
+  bottom: 1rem;
+  z-index: 1080;
+  max-width: 26rem;
+  background: #ffffff;
+  color: $osgeo-dark;
+  border: 1px solid #cfe7d3;
+  border-top: 4px solid $osgeo-green;
+  border-radius: 6px;
+  box-shadow: 0 6px 24px rgba(0, 58, 64, 0.18);
+  padding: 1rem 1.1rem;
+  font-size: 0.92rem;
+}
+
+.consent-banner .consent-text {
+  margin: 0 0 0.8rem;
+}
+
+.consent-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem 0.75rem;
+}
+
+.consent-actions button {
+  font: inherit;
+  font-weight: 700;
+  padding: 0.4rem 1rem;
+  border-radius: 4px;
+  border: 2px solid $osgeo-dark;
+  cursor: pointer;
+}
+
+.consent-allow {
+  background: $osgeo-green;
+  color: $osgeo-dark;
+}
+
+.consent-deny {
+  background: #ffffff;
+  color: $osgeo-dark;
+}
+
+.consent-actions button:focus-visible,
+.consent-more:focus-visible {
+  outline: 3px solid $osgeo-dark;
+  outline-offset: 2px;
+}
+
+@media (max-width: 640px) {
+  .consent-banner {
+    left: 0;
+    right: 0;
+    bottom: 0;
+    max-width: none;
+    border-radius: 0;
+    padding: 1rem var(--gutter);
+  }
+}
+
+/* ---------- Compass-point banners ----------
+   Dark field, compass points touching the frame edge, OSGeo green on top
+   (style guide "Branding elements"). Text keeps to the dark left side. */
+.hero-banner,
+.page-header,
+.cta-section {
+  background-color: $osgeo-dark;
+  background-image: $compass-points;
+  background-repeat: no-repeat;
+  background-position: right center;
+  background-size: auto 100%;
+  color: #ffffff;
+}
+
+.hero-banner {
+  padding: 5.5rem max(var(--gutter), calc((100% - 1200px) / 2 + var(--gutter))) 5rem;
+  margin-top: -1px;
+  position: relative;
+}
+
+/* Home hero with a photo, treated as the style guide asks: the photo under a
+   dark green layer (stronger on the left, where the text is), compass points
+   on top. The credit sits bottom right. */
+.hero-banner.hero-photo {
+  background-image:
+    $compass-points,
+    linear-gradient(90deg, rgba(0, 58, 64, 0.88) 0%, rgba(0, 58, 64, 0.72) 45%, rgba(0, 58, 64, 0.4) 100%),
+    $hero-photo;
+  background-size: auto 100%, cover, cover;
+  background-position: right center, center, center;
+  background-repeat: no-repeat;
+  padding-top: 7rem;
+  padding-bottom: 7rem;
+}
+
+/* Narrower screens: keep the compass points clear of the text (smaller,
+   bottom right), and on phones drop them and darken the photo evenly. */
+@media (max-width: 1000px) {
+  .hero-banner.hero-photo {
+    background-size: auto 45%, cover, cover;
+    background-position: right bottom, center, center;
+  }
+}
+
+@media (max-width: 640px) {
+  .hero-banner.hero-photo {
+    background-image:
+      linear-gradient(rgba(0, 58, 64, 0.82), rgba(0, 58, 64, 0.82)),
+      $hero-photo;
+    background-size: cover, cover;
+    background-position: center, center;
+  }
+}
+
+.hero-credit {
+  position: absolute;
+  right: 1rem;
+  bottom: 0.5rem;
+  max-width: none !important;
+  margin: 0;
+  /* Attribution size, like map credits. */
+  font-size: 0.66rem;
+  line-height: 1.4;
+  color: #ffffff;
+  /* Dark backing: over bright farmland the bare text fell to 4.3:1. */
+  background: rgba(0, 58, 64, 0.75);
+  padding: 0.05rem 0.4rem;
+  border-radius: 2px;
+}
+
+/* Beat `.hero-banner p` (1.15rem), which would otherwise size the credit. */
+.hero-banner .hero-credit p {
+  margin: 0;
+  font-size: inherit;
+}
+
+.page-header {
+  padding: 3.5rem max(var(--gutter), calc((100% - 1200px) / 2 + var(--gutter))) 3rem;
+  margin-bottom: 0;
+  margin-top: -1px;
+}
+
+.cta-section {
+  background-color: $osgeo-dark-2;
+  padding: 4rem max(var(--gutter), calc((100% - 1200px) / 2 + var(--gutter)));
+}
+
+.hero-banner > *,
+.page-header > *,
+.cta-section > * {
+  max-width: 620px;
+}
+
+.hero-banner h1 {
+  color: #ffffff;
+  font-size: 3.2rem;
+  margin-bottom: 0.75rem;
+}
+
+/* Emblem beside the hero title. The emblem's dark parts would vanish on the
+   dark field and the style guide forbids recolouring it, so it sits on a
+   white disc in full colour. */
+.hero-title {
+  display: flex;
+  align-items: center;
+  gap: 1.1rem;
+  margin-bottom: 0.75rem;
+}
+
+.hero-title p {
+  margin: 0;
+}
+
+.hero-title h1 {
+  margin: 0;
+}
+
+.hero-emblem {
+  width: 88px;
+  height: 88px;
+  flex: 0 0 auto;
+  padding: 10px;
+  background: #ffffff;
+  border-radius: 50%;
+  margin: 0;
+}
+
+@media (max-width: 768px) {
+  .hero-emblem {
+    width: 64px;
+    height: 64px;
+    padding: 7px;
+  }
+}
+
+.hero-banner .tagline {
+  font-family: $headings-font-family;
+  color: $osgeo-green-3;
+  font-size: 1.45rem;
+  margin-bottom: 1.25rem;
+}
+
+.hero-banner p {
+  font-size: 1.15rem;
+}
+
+.page-header h1 {
+  color: #ffffff;
+  font-size: 2.5rem;
+  margin-bottom: 0.4rem;
+}
+
+.page-header p {
+  font-size: 1.15rem;
+  color: #e6efef;
+  margin: 0;
+}
+
+.cta-section h2 {
+  color: #ffffff;
+  font-size: 2rem;
+  margin-top: 0;
+  margin-bottom: 1rem;
+  border: 0;
+}
+
+.cta-section p {
+  font-size: 1.1rem;
+  margin-bottom: 1.5rem;
+}
+
+.hero-banner a:not([class]),
+.page-header a:not([class]),
+.cta-section a:not([class]) {
+  color: $osgeo-green-3;
+}
+
+/* Keep the compass points clear of the text on narrower screens. */
+@media (max-width: 1000px) {
+  .hero-banner,
+  .page-header,
+  .cta-section {
+    background-size: auto 55%;
+    background-position: right bottom;
+  }
+}
+
+@media (max-width: 640px) {
+  .hero-banner,
+  .page-header,
+  .cta-section {
+    background-image: none;
+    border-bottom: 6px solid $osgeo-green;
+  }
+}
+
+/* Buttons. Green buttons carry dark text (4.6:1), never white (2.7:1). */
+.btn-hero,
+.btn-brand {
+  display: inline-block;
+  background-color: $osgeo-green;
+  color: $osgeo-dark !important;
+  padding: 0.65rem 1.5rem;
+  border: 2px solid $osgeo-green;
+  border-radius: 4px;
+  font-weight: 700;
+  text-decoration: none;
+  margin: 0.4rem 0.6rem 0.4rem 0;
+  transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.btn-hero:hover,
+.btn-brand:hover {
+  background-color: $osgeo-green-3;
+  border-color: $osgeo-green-3;
+}
+
+.btn-hero-outline {
+  display: inline-block;
+  background-color: transparent;
+  color: #ffffff !important;
+  padding: 0.65rem 1.5rem;
+  border: 2px solid #ffffff;
+  border-radius: 4px;
+  font-weight: 700;
+  text-decoration: none;
+  margin: 0.4rem 0.6rem 0.4rem 0;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.btn-hero-outline:hover {
+  background-color: #ffffff;
+  color: $osgeo-dark !important;
+}
+
+/* Outline button for light backgrounds. */
+.btn-brand-outline {
+  display: inline-block;
+  padding: 0.6rem 1.4rem;
+  border: 2px solid $osgeo-dark;
+  border-radius: 4px;
+  color: $osgeo-dark !important;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.btn-brand-outline:hover {
+  background: $osgeo-dark;
+  color: #ffffff !important;
+}
+
+/* ---------- Sections ---------- */
+.section-block {
+  padding: 4rem 0;
+}
+
+.section-block.bg-light {
+  background-color: $osgeo-grey-light;
+}
+
+.section-block.bg-green {
+  background-color: $osgeo-green-tint;
+}
+
+.section-title {
+  font-family: $headings-font-family;
+  text-align: center;
+  font-size: 2rem;
+  font-weight: 700;
+  color: $osgeo-dark;
+  margin-bottom: 0.5rem;
+}
+
+/* A short compass point under each section title. */
+.section-title::after {
+  content: "";
+  display: block;
+  width: 72px;
+  height: 8px;
+  margin: 0.6rem auto 0;
+  background: $osgeo-green;
+  clip-path: polygon(0 50%, 100% 0, 100% 100%);
+}
+
+.section-subtitle {
+  text-align: center;
+  font-size: 1.1rem;
+  color: $osgeo-grey;
+  max-width: 720px;
+  margin: 0 auto 2.5rem;
+}
+
+/* Static pages (page-layout: full): coloured bands run edge to edge, like
+   osgeo.org, while text stays in a centred 1200px column (.content-container,
+   and the banners' padding). Posts keep the narrower article layout. */
+main.content.column-page {
+  grid-column: screen-start / screen-end;
+  width: 100%;
+  max-width: none;
+  /* Quarto's default spacing above and below the content left white strips
+     between the header, the full-width bands and the footer. */
+  margin-top: 0 !important;
+  margin-bottom: 0 !important;
+  padding-top: 0 !important;
+  padding-bottom: 0 !important;
+}
+
+/* Quarto reserves a 60px grid row under the content (before the footer);
+   drop it on full-layout pages, whose last band meets the footer. */
+#quarto-content.page-layout-full {
+  grid-template-rows: [content-top] minmax(max-content, 1fr) [content-bottom] 0 [page-bottom];
+}
+
+/* Anything placed straight in main that is not a band (for example a
+   listing Quarto appends) still keeps to the text column. */
+main.content.column-page > :not(.hero-banner):not(.page-header):not(.section-block):not(.facts-strip):not(.cta-section):not(#title-block-header) {
+  max-width: 1200px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: var(--gutter);
+  padding-right: var(--gutter);
+}
+
+.content-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 var(--gutter);
+}
+
+/* Community photo in running text (About: History). Kept below the full
+   column width so a 4:3 photo does not fill the whole screen. */
+.community-photo {
+  max-width: 760px;
+  margin: 1.5rem 0 2rem;
+}
+
+.community-photo img {
+  width: 100%;
+  height: auto;
+  border-radius: 6px;
+}
+
+.community-photo figcaption {
+  margin-top: 0.5rem;
+  font-size: 0.88rem;
+  color: $osgeo-grey;
+}
+
+/* A short card list (one person, say) keeps card width instead of
+   stretching across the column. */
+.card-grid.few {
+  grid-template-columns: repeat(auto-fill, minmax(min(320px, 100%), 1fr));
+}
+
+.section-actions {
+  text-align: center;
+  margin-top: 2rem;
+}
+
+/* ---------- Cards ---------- */
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr));
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.card-grid.wide {
+  grid-template-columns: repeat(auto-fit, minmax(min(320px, 100%), 1fr));
+}
+
+.feature-card {
+  background: #ffffff;
+  border-radius: 6px;
+  padding: 1.5rem;
+  border: 1px solid #dfe5e5;
+  border-top: 4px solid $osgeo-green;
+  height: 100%;
+}
+
+.feature-card h3 {
+  color: $osgeo-dark;
+  font-size: 1.25rem;
+  margin-top: 0.4rem;
+  margin-bottom: 0.6rem;
+}
+
+.feature-card p {
+  color: #3b4446;
+  font-size: 0.97rem;
+  margin-bottom: 0.5rem;
+}
+
+/* Icon chip: dark square with a green compass corner. */
+.card-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  border-radius: 6px;
+  background: $osgeo-dark;
+  color: #ffffff;
+  font-size: 1.35rem;
+  position: relative;
+  overflow: hidden;
+}
+
+.card-icon p {
+  margin: 0;
+  color: #ffffff;
+}
+
+.card-icon::after {
+  content: "";
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  width: 18px;
+  height: 18px;
+  background: $osgeo-green;
+  clip-path: polygon(100% 0, 100% 100%, 0 100%);
+}
+
+.project-card {
+  background: #ffffff;
+  border-radius: 6px;
+  padding: 1.25rem 1.25rem 1rem;
+  border: 1px solid #dfe5e5;
+  border-left: 5px solid $osgeo-green;
+  height: 100%;
+}
+
+.project-card h4 {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  color: $osgeo-dark;
+  font-size: 1.15rem;
+  margin-top: 0;
+  margin-bottom: 0.5rem;
+}
+
+.project-card h4 img {
+  width: 32px;
+  height: 32px;
+  margin: 0;
+}
+
+.project-card p {
+  color: #3b4446;
+  margin-bottom: 0.5rem;
+  font-size: 0.95rem;
+}
+
+/* ---------- Facts strip ---------- */
+.facts-strip {
+  background: $osgeo-dark;
+  color: #ffffff;
+  padding: 2.5rem 0;
+}
+
+.fact-item {
+  text-align: center;
+  padding: 1rem;
+}
+
+.fact-number {
+  font-family: $headings-font-family;
+  color: $osgeo-green-3;
+  font-size: 2.6rem;
+  font-weight: 700;
+  display: block;
+  line-height: 1.1;
+}
+
+.fact-label {
+  font-size: 0.98rem;
+  color: #e6efef;
+}
+
+/* ---------- Events ---------- */
+.no-events {
+  padding: 2rem 1.5rem;
+  background: $osgeo-green-tint;
+  border: 1px dashed $osgeo-dark-3;
+  border-radius: 6px;
+  color: $osgeo-dark;
+  text-align: center;
+  margin-bottom: 1rem;
+}
+
+.no-events a {
+  font-weight: 700;
+}
+
+.event-item {
+  display: flex;
+  gap: 1.5rem;
+  padding: 1.25rem;
+  background: #ffffff;
+  border-radius: 6px;
+  border: 1px solid #dfe5e5;
+  margin-bottom: 1rem;
+}
+
+.event-date {
+  background: $osgeo-dark;
+  color: #ffffff;
+  border-radius: 6px;
+  border-bottom: 5px solid $osgeo-green;
+  padding: 0.8rem 1rem;
+  text-align: center;
+  min-width: 80px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  font-family: $headings-font-family;
+}
+
+.event-date .month {
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.event-date .day {
+  font-size: 1.8rem;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.event-info h4 {
+  color: $osgeo-dark;
+  margin-top: 0;
+  margin-bottom: 0.3rem;
+}
+
+.event-info p {
+  color: #3b4446;
+  margin-bottom: 0.3rem;
+  font-size: 0.95rem;
+}
+
+/* ---------- Learn hub: tutorial cards (learn/tutorial-card.ejs) ---------- */
+.tutorial-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr));
+  gap: 1.5rem;
+}
+
+.tutorial-card {
+  display: flex;
+  flex-direction: column;
+  background: #ffffff;
+  border: 1px solid #dfe5e5;
+  border-radius: 6px;
+  overflow: hidden;
+  height: 100%;
+}
+
+.tutorial-card-head {
+  background: $osgeo-dark;
+  color: #ffffff;
+  padding: 1.1rem 1.25rem 1rem;
+  border-bottom: 4px solid $osgeo-green;
+}
+
+.tutorial-card-head h3 {
+  color: #ffffff;
+  font-size: 1.25rem;
+  margin: 0;
+}
+
+.tutorial-card-head h3 a {
+  color: #ffffff;
+}
+
+.tutorial-status {
+  display: inline-block;
+  margin-bottom: 0.5rem;
+  padding: 0.05rem 0.5rem;
+  border-radius: 3px;
+  background: $osgeo-green;
+  color: $osgeo-dark;
+  font-size: 0.78rem;
+  font-weight: 700;
+}
+
+.tutorial-card-body {
+  padding: 1rem 1.25rem 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+  flex: 1;
+}
+
+.tutorial-card-body p {
+  margin: 0;
+  color: #3b4446;
+}
+
+.tutorial-meta {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  gap: 0.3rem 0.9rem;
+  margin: 0;
+  font-size: 0.92rem;
+}
+
+.tutorial-meta dt {
+  font-weight: 700;
+  color: $osgeo-dark;
+}
+
+.tutorial-meta dd {
+  margin: 0;
+}
+
+.tool-tag {
+  display: inline-block;
+  margin: 0 0.3rem 0.3rem 0;
+  padding: 0 0.45rem;
+  border: 1px solid $osgeo-dark-3;
+  border-radius: 3px;
+  font-size: 0.82rem;
+  color: $osgeo-dark;
+}
+
+.tutorial-card-foot {
+  margin-top: auto;
+}
+
+.tutorial-card-foot .btn-brand {
+  margin: 0;
+}
+
+/* ---------- Logo & brand page ---------- */
+.brand-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(230px, 100%), 1fr));
+  gap: 1.25rem;
+  margin: 1.5rem 0;
+}
+
+.brand-card {
+  border: 1px solid #dfe5e5;
+  border-radius: 6px;
+  padding: 0 0 0.9rem;
+  overflow: hidden;
+  font-size: 0.93rem;
+}
+
+.brand-card > p {
+  padding: 0 1rem;
+  margin: 0;
+}
+
+.brand-preview {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 140px;
+  padding: 1rem;
+  margin-bottom: 0.75rem;
+  background: #ffffff;
+  border-bottom: 1px solid #dfe5e5;
+}
+
+.brand-preview.dark {
+  background: $osgeo-dark;
+}
+
+.brand-preview p {
+  margin: 0;
+  height: 100%;
+  display: flex;
+  align-items: center;
+}
+
+.brand-preview img {
+  max-height: 100%;
+  max-width: 100%;
+  margin: 0;
+}
+
+.swatch-row {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(220px, 100%), 1fr));
+  gap: 1rem;
+  margin: 1rem 0 1.25rem;
+}
+
+.swatch {
+  border-radius: 6px;
+  padding: 1.25rem;
+  min-height: 120px;
+}
+
+.swatch p {
+  margin: 0;
+  color: inherit;
+}
+
+/* Quarto gives inline code a light-grey chip; inside a swatch that would put
+   white text on near-white, so drop it. */
+.swatch code,
+.swatch p code:not(.sourceCode) {
+  color: inherit !important;
+  background: transparent !important;
+  padding: 0;
+}
+
+/* ---------- OSGeo global page ---------- */
+.osgeo-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(460px, 100%), 1fr));
+  gap: 1.5rem;
+}
+
+.osgeo-section {
+  background: #ffffff;
+  border: 1px solid #dfe5e5;
+  border-top: 4px solid $osgeo-green;
+  border-radius: 6px;
+  padding: 1.25rem 1.5rem 1rem;
+}
+
+.osgeo-section h2 {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  border-bottom: 0;
+  margin-top: 0.25rem;
+}
+
+.osgeo-section h2 img {
+  width: 40px;
+  height: 40px;
+  margin: 0;
+}
+
+.read-more {
+  font-weight: 700;
+}
+
+/* Static pages draw their own .page-header. With title-block-style: none
+   Quarto still writes a plain title header there, so hide that plain one.
+   Posts use the full title block (class "default"), which stays visible. */
+#title-block-header:not(.default) {
+  display: none;
+}
+
+/* Post title banner (en/posts and id/posts _metadata.yml turn it on). */
+.quarto-title-banner {
+  background-color: $osgeo-dark !important;
+  border-bottom: 4px solid $osgeo-green;
+}
+
+/* ---------- Footer ---------- */
+footer.footer .nav-footer {  /* matches Quarto's own selector so the gutter wins */
+  /* Same side gutter as the page content, so text never touches the edge. */
+  padding: 1.5rem max(var(--gutter), calc((100% - 1200px) / 2 + var(--gutter)));
+  border-top: 4px solid $osgeo-green;
+  font-size: 0.92rem;
+}
+
+.nav-footer a {
+  color: $osgeo-green-3 !important;
+}
+
+.nav-footer a:hover {
+  color: #ffffff !important;
+}
+
+/* Privacy and cookie settings: a quiet line under the channel icons. */
+.footer-legal {
+  display: inline-block;
+  margin-top: 0.35rem;
+  font-size: 0.82rem;
+}
+
+/* "Edit this page / View source / Report an issue": a short three-line
+   column, matching the three lines on the left. Quarto's icon slots are
+   dropped so the labels line up. */
+.nav-footer .toc-actions ul {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.15rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.nav-footer .toc-actions li {
+  white-space: nowrap;
+  /* Quarto centres its row with auto margins on the first and last item,
+     which staircases a column. */
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+.nav-footer .toc-actions .bi {
+  display: none;
+}
+
+/* Community channels as icons, each a 40px target. */
+.footer-icons {
+  display: inline-flex;
+  gap: 0.25rem;
+}
+
+.footer-icons a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: 50%;
+  font-size: 1.25rem;
+  text-decoration: none;
+}
+
+.footer-icons a:hover,
+.footer-icons a:focus-visible {
+  background: $osgeo-dark-2;
+}
+
+/* ---------- Small screens ---------- */
+@media (max-width: 768px) {
+  /* The photo credit flows under the buttons instead of overlapping them. */
+  .hero-credit {
+    position: static;
+    display: inline-block;
+    margin-top: 1.5rem;
+  }
+  .hero-banner.hero-photo {
+    padding-top: 4rem;
+    padding-bottom: 1.5rem;
+  }
+  /* Wide tables scroll inside themselves, never the page. */
+  main table {
+    display: block;
+    overflow-x: auto;
+    max-width: 100%;
+  }
+  main td a {
+    overflow-wrap: anywhere;
+  }
+  .hero-banner h1 {
+    font-size: 2.2rem;
+  }
+  .hero-banner .tagline {
+    font-size: 1.15rem;
+  }
+  .section-block {
+    padding: 2.5rem 0;
+  }
+  .event-item {
+    flex-direction: column;
+    gap: 0.75rem;
+  }
+  .event-date {
+    flex-direction: row;
+    gap: 0.5rem;
+    align-items: baseline;
+    justify-content: flex-start;
+    min-width: 0;
+  }
+}

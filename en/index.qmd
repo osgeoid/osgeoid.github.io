@@ -1,0 +1,216 @@
+---
+title: "OSGeo Indonesia"
+pagetitle: "OSGeo Indonesia: open source geospatial community"
+description: "The Indonesian community for open source geospatial software, open data and open education."
+listing:
+  - id: home-tutorials
+    contents: learn/tutorials-list.yml
+    template: ../assets/listing/tutorial-card.ejs
+    max-items: 3
+  - id: home-news
+    contents: posts
+    type: grid
+    sort: "date desc"
+    max-items: 3
+    fields: [image, date, title, description, author]
+    image-height: 180px
+---
+
+::: {.hero-banner .hero-photo}
+
+::: {.hero-title}
+![](../assets/brand/osgeoid-emblem-circle.svg){.hero-emblem alt=""}
+
+# OSGeo Indonesia
+:::
+
+::: {.tagline}
+Your open source geospatial compass in Indonesia
+:::
+
+A community of people across the archipelago who use, teach and build open source geospatial software: QGIS, GRASS, PostGIS, GDAL and more.
+
+[Start learning](learn/tutorials.qmd){.btn-hero}
+[Join the community](community.qmd){.btn-hero-outline}
+
+
+::: {.hero-credit}
+Gunung Gede-Pangrango, West Java · Contains modified Copernicus Sentinel data 2023
+:::
+
+:::
+
+
+::: {.section-block .bg-light}
+::: {.content-container}
+
+::: {.section-title}
+What we do
+:::
+
+::: {.section-subtitle}
+OSGeo Indonesia brings the work of the [Open Source Geospatial Foundation](osgeo.qmd) to Indonesia, in Bahasa Indonesia and for Indonesian needs.
+:::
+
+::: {.card-grid}
+
+::: {.feature-card}
+::: {.card-icon}
+[]{.bi .bi-mortarboard aria-hidden="true"}
+:::
+
+### Learn together
+Tutorials and workshop material written by members, from first steps in QGIS to scripted analysis in GRASS and Python. [See the tutorials](learn/tutorials.qmd).
+:::
+
+::: {.feature-card}
+::: {.card-icon}
+[]{.bi .bi-people aria-hidden="true"}
+:::
+
+### Meet and share
+Workshops, meetups and conference reports, run by volunteers in cities across Indonesia. [See events](events.qmd).
+:::
+
+::: {.feature-card}
+::: {.card-icon}
+[]{.bi .bi-code-slash aria-hidden="true"}
+:::
+
+### Build in the open
+Everything we make is open: this site, the tutorials and the code. Anyone can suggest a change or [add a tutorial](learn/contribute.qmd).
+:::
+
+:::
+
+:::
+:::
+
+
+::: {.facts-strip}
+::: {.content-container}
+
+<!-- Sources: 2007 and 2019 from osgeoid/README.md (organisation repository);
+     2026 from the post posts/2026-10-24-foss4g-2026-hiroshima.
+     The former stats block (34 provinces, 500+ members, 5+ workshops,
+     3+ university partners) was taken out because no source was recorded;
+     put numbers back only with a source. -->
+
+::: {.card-grid}
+
+::: {.fact-item}
+[2007]{.fact-number}
+[OSGeo ID starts, after a FOSS4G training-for-trainers at BPPT]{.fact-label}
+:::
+
+::: {.fact-item}
+[2019]{.fact-number}
+[Community re-launched with its first meetup, Jakarta, 4 October]{.fact-label}
+:::
+
+::: {.fact-item}
+[2026]{.fact-number}
+[Proposal for an official chapter discussed with OSGeo Board members at FOSS4G Hiroshima]{.fact-label}
+:::
+
+:::
+
+:::
+:::
+
+
+::: {.section-block}
+::: {.content-container}
+
+::: {.section-title}
+Learn
+:::
+
+::: {.section-subtitle}
+Self-paced tutorials, each maintained by a community member in its own repository.
+:::
+
+::: {#home-tutorials}
+:::
+
+::: {.section-actions}
+[All tutorials](learn/tutorials.qmd){.btn-brand-outline}
+:::
+
+:::
+:::
+
+
+::: {.section-block .bg-green}
+::: {.content-container}
+
+::: {.section-title}
+Upcoming events
+:::
+
+::: {.section-subtitle}
+Workshops, meetups and conferences across Indonesia.
+:::
+
+::: {.event-item data-end="2026-10-27"}
+::: {.event-date}
+[OCT]{.month}
+[27]{.day}
+:::
+::: {.event-info}
+#### [Workshop: Mergin Maps by OSGeo.ID](posts/2026-10-24-mergin-maps-workshop/index.qmd)
+Collaborative field mapping with Mergin Maps, part of FIT ISI & GEODETA 2026 in Semarang. Free for participants.
+:::
+:::
+
+::: {.event-item data-end="2026-11-21"}
+::: {.event-date}
+[NOV]{.month}
+[21]{.day}
+:::
+::: {.event-info}
+#### QGIS Workshop, Semarang
+A hands-on QGIS workshop during PostGIS Day week, for newcomers and anyone moving from proprietary GIS to open source.
+:::
+:::
+
+::: {#no-upcoming-events .no-events style="display: none;"}
+No events are scheduled at the moment. New workshops and meetups are announced on our [mailing list](https://lists.osgeo.org/mailman/listinfo/indonesia) and [Telegram group](https://t.me/osgeoid).
+:::
+
+::: {.section-actions}
+[All events](events.qmd){.btn-brand-outline}
+:::
+
+:::
+:::
+
+
+::: {.section-block}
+::: {.content-container}
+
+::: {.section-title}
+From the blog
+:::
+
+::: {#home-news}
+:::
+
+::: {.section-actions}
+[All posts](blog.qmd){.btn-brand-outline}
+:::
+
+:::
+:::
+
+
+::: {.cta-section}
+
+## Get involved
+
+Developer, researcher, student, teacher or mapping enthusiast: there is a place for you in OSGeo Indonesia.
+
+[Join the community](community.qmd){.btn-hero}
+[Contact us](about/contact.qmd){.btn-hero-outline}
+
+:::

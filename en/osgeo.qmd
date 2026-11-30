@@ -1,0 +1,79 @@
+---
+title: "OSGeo global"
+pagetitle: "OSGeo global"
+description: "A short guide to the Open Source Geospatial Foundation: the foundation, its projects, OSGeoLive, FOSS4G, GeoForAll and membership."
+---
+
+<!-- Facts on this page were checked against the linked osgeo.org pages on
+     2026-11-28. Keep each section short and let osgeo.org hold the detail. -->
+
+::: {.page-header}
+# OSGeo global
+OSGeo Indonesia is part of a worldwide community. Here is what the Open Source Geospatial Foundation is and does, with links to the full story on osgeo.org.
+:::
+
+::: {.section-block}
+::: {.content-container}
+
+::: {.osgeo-grid}
+
+::: {.osgeo-section}
+## ![](../assets/symbols/compass.svg){alt=""} The Foundation {#foundation}
+
+The Open Source Geospatial Foundation (OSGeo) is a not-for-profit organisation whose mission is to foster global adoption of open geospatial technology. It gives its projects financial, organisational and legal support, through a United States entity and a Dutch foundation (*stichting*).
+
+OSGeo also has **local chapters**, where members in one country, region or language meet. OSGeo Indonesia is the community for Indonesia; a proposal to become an official chapter was discussed with OSGeo Board members at FOSS4G 2026 ([report](posts/2026-10-24-foss4g-2026-hiroshima/index.qmd)).
+
+[About OSGeo on osgeo.org](https://www.osgeo.org/about/){.read-more} · [Local chapters](https://www.osgeo.org/local-chapters/)
+:::
+
+::: {.osgeo-section}
+## ![](../assets/symbols/qgis.svg){alt=""} Projects {#projects}
+
+OSGeo lists two kinds of software. **OSGeo Projects** have been through OSGeo's mentoring (incubation) process; **OSGeo Community** projects have joined the foundation without it. Between them they cover desktop GIS, spatial databases, web mapping and the libraries underneath, such as QGIS, GRASS, PostGIS, GDAL and GeoServer.
+
+Our own [software page](learn/software.qmd) introduces the tools taught in our tutorials and workshops.
+
+[All projects on osgeo.org](https://www.osgeo.org/projects/){.read-more}
+:::
+
+::: {.osgeo-section}
+## ![](../assets/symbols/osgeolive.svg){alt=""} OSGeoLive {#osgeolive}
+
+OSGeoLive is a self-contained bootable distribution of open source geospatial software: a way to try many of the projects without installing each one. It is handy for workshops and teaching.
+
+[OSGeoLive on osgeo.org](https://www.osgeo.org/initiatives/osgeo-live-initiative/){.read-more}
+:::
+
+::: {.osgeo-section}
+## ![](../assets/symbols/foss4g.svg){alt=""} FOSS4G {#foss4g}
+
+FOSS4G (Free and Open Source Software for Geospatial) is OSGeo's annual global conference, held in a different city each year since 2004. Many regions and countries also host smaller FOSS4G events. Members of OSGeo Indonesia took part in [FOSS4G 2026 in Hiroshima](posts/2026-10-24-foss4g-2026-hiroshima/index.qmd).
+
+[FOSS4G on osgeo.org](https://www.osgeo.org/initiatives/foss4g/){.read-more}
+:::
+
+::: {.osgeo-section}
+## ![](../assets/symbols/geoforall.svg){alt=""} GeoForAll {#geoforall}
+
+Geo for All is OSGeo's committee for educational outreach. It brings together universities and schools that teach and research with open geospatial software, through a network of Geo for All labs. Indonesian universities are welcome to join.
+
+[Geo for All on osgeo.org](https://www.osgeo.org/initiatives/geo-for-all/){.read-more}
+:::
+
+::: {.osgeo-section}
+## ![](../assets/symbols/compass.svg){alt=""} Membership {#membership}
+
+Anyone can take part in OSGeo. There are three levels, none with a fee:
+
+- **Participant**: anyone who takes part in OSGeo activities.
+- **Member**: register yourself on the osgeo.org website.
+- **Charter Member**: nominated and voted in by existing Charter Members, who also elect the Board.
+
+[Membership rules on osgeo.org](https://www.osgeo.org/about/membership/){.read-more}
+:::
+
+:::
+
+:::
+:::

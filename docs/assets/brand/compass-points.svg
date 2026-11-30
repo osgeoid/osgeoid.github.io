@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" preserveAspectRatio="xMaxYMid meet" aria-hidden="true">
+  <!-- OSGeo branding element: compass points whose tips and bases touch the
+       edge of the frame, OSGeo green always on top (style guide p. 16-17). -->
+  <polygon points="420,0 600,0 600,160" fill="#27575C"/>
+  <polygon points="600,70 600,400 540,400" fill="#0B4A51"/>
+  <polygon points="190,0 600,400 465,400" fill="#4DB05B"/>
+</svg>

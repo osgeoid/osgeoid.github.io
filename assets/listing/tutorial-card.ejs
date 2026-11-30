@@ -1,0 +1,39 @@
+```{=html}
+<%
+// Card layout for tutorial listings (learn/tutorials-list.yml, id/learn/tutorials.yml).
+// Labels follow each entry's `lang` field. `path` is the tutorial's own site;
+// an entry without it shows as not yet published.
+const L = {
+  en: { tools: "Tools", level: "Level", languages: "Languages", time: "Time",
+        maintainer: "Maintainer", open: "Open the tutorial", source: "Source" },
+  id: { tools: "Perangkat", level: "Tingkat", languages: "Bahasa", time: "Waktu",
+        maintainer: "Pengelola", open: "Buka tutorial", source: "Kode sumber" }
+};
+%>
+<div class="tutorial-grid list">
+<% for (const item of items) { const t = L[item.lang] || L.en; %>
+<article class="tutorial-card" <%= metadataAttrs(item) %>>
+  <div class="tutorial-card-head">
+    <% if (item.status) { %><span class="tutorial-status"><%= item.status %></span><% } %>
+    <h3><% if (item.path) { %><a href="<%- item.path %>"><%= item.title %></a><% } else { %><%= item.title %><% } %></h3>
+  </div>
+  <div class="tutorial-card-body">
+    <% if (item.description) { %><p><%= item.description %></p><% } %>
+    <dl class="tutorial-meta">
+      <% if (item.tools) { %><dt><%= t.tools %></dt><dd><% for (const tool of item.tools) { %><span class="tool-tag"><%= tool %></span><% } %></dd><% } %>
+      <% if (item.level) { %><dt><%= t.level %></dt><dd><%= item.level %></dd><% } %>
+      <% if (item.languages) { %><dt><%= t.languages %></dt><dd><%= item.languages %></dd><% } %>
+      <% if (item.time) { %><dt><%= t.time %></dt><dd><%= item.time %></dd><% } %>
+      <% if (item.maintainer) { %><dt><%= t.maintainer %></dt><dd><%= item.maintainer %></dd><% } %>
+    </dl>
+    <% if (item.path || item.repo) { %>
+    <div class="tutorial-card-foot">
+      <% if (item.path) { %><a class="btn-brand" href="<%- item.path %>"><%= t.open %></a><% } %>
+      <% if (item.repo) { %><a href="<%- item.repo %>"><%= t.source %></a><% } %>
+    </div>
+    <% } %>
+  </div>
+</article>
+<% } %>
+</div>
+```

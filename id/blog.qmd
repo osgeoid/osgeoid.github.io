@@ -1,0 +1,47 @@
+---
+title: "Blog"
+pagetitle: "Blog"
+description: "Berita, laporan kegiatan, tips dan trik, serta karya peta dari komunitas geospasial sumber terbuka Indonesia."
+listing:
+  id: posts
+  contents: posts
+  type: default
+  sort: "date desc"
+  fields: [image, date, title, author, description, categories, reading-time]
+  categories: true
+  sort-ui: [date, title, author]
+  filter-ui: true
+  feed: true
+  page-size: 12
+# Alamat lama: bagian ini dulu bernama Berita di /id/news.html.
+aliases:
+  - news.html
+---
+
+::: {.page-header}
+# Blog
+Berita, tips, dan peta dari komunitas geospasial sumber terbuka Indonesia
+:::
+
+::: {.section-block}
+::: {.content-container}
+
+Ditulis oleh anggota dengan mencantumkan nama penulisnya. Pakai kategori di sebelah kanan untuk menyaring:
+
+- **berita** dan **pengumuman**: kabar terbaru dari komunitas
+- **laporan-acara**: catatan dari lokakarya, meetup, dan konferensi
+- **tips-dan-trik**: teknik singkat, jalan pintas, atau solusi masalah yang muat dalam satu tulisan. Tutorial lengkap langkah demi langkah punya situs sendiri di [Belajar](learn/tutorials.qmd)
+- **karya-peta**: peta yang Anda buat dengan perangkat sumber terbuka, beserta cara membuatnya
+
+**Ingin menulis?** Siapa pun boleh, dalam bahasa Indonesia atau Inggris. Lihat
+[panduan kontribusi](https://github.com/osgeoid/osgeoid.github.io/blob/master/CONTRIBUTING.md):
+nama Anda tetap tercantum sebagai penulis, dan seluruh riwayat penyuntingan
+setiap tulisan terbuka di
+[GitHub](https://github.com/osgeoid/osgeoid.github.io/commits/master/id/posts).
+
+
+::: {#posts}
+:::
+
+:::
+:::

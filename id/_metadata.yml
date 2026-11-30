@@ -1,0 +1,3 @@
+# Every page under id/ is in Bahasa Indonesia. This sets <html lang="id">,
+# which switches the navbar labels (see custom.scss) and Quarto's own UI text.
+lang: id

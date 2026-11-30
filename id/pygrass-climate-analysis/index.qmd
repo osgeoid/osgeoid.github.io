@@ -1,0 +1,29 @@
+---
+title: "Analisis iklim dengan PyGRASS"
+pagetitle: "Analisis iklim dengan PyGRASS"
+description: "Tutorial ini punya situs sendiri di osgeo.id/pygrass-climate-analysis/id/."
+search: false
+# Tutorial ini adalah situs proyek GitHub Pages tersendiri, dibangun dari
+# osgeoid/pygrass-climate-analysis. Halaman ini hanya meneruskan
+# osgeo.id/id/pygrass-climate-analysis/ ke sana. Pasangannya adalah
+# en/pygrass-climate-analysis/index.qmd di jalur yang sama (dipasangkan oleh
+# assets/i18n.lua).
+include-in-header:
+  - text: |
+      <meta http-equiv="refresh" content="0; url=https://osgeo.id/pygrass-climate-analysis/id/">
+      <link rel="canonical" href="https://osgeo.id/pygrass-climate-analysis/id/">
+      <meta name="robots" content="noindex">
+---
+
+::: {.page-header}
+# Analisis iklim dengan PyGRASS
+Tutorial ini punya situs sendiri.
+:::
+
+::: {.section-block}
+::: {.content-container}
+
+Sedang membuka tutorial. Jika tidak terjadi apa-apa, buka [osgeo.id/pygrass-climate-analysis/id/](https://osgeo.id/pygrass-climate-analysis/id/).
+
+:::
+:::

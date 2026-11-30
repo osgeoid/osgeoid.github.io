@@ -1,0 +1,64 @@
+---
+title: "Tutorials"
+pagetitle: "Tutorials"
+# The folder address learn/ redirects here.
+aliases:
+  - index.html
+description: "Self-paced tutorials on open source geospatial software, written and maintained by members of OSGeo Indonesia."
+listing:
+  id: tutorials
+  contents: tutorials-list.yml
+  template: ../../assets/listing/tutorial-card.ejs
+  filter-ui: true
+---
+
+::: {.page-header}
+# Tutorials
+Self-paced tutorials on open source geospatial software, written and maintained by members of the community.
+:::
+
+::: {.section-block}
+::: {.content-container}
+
+## Tutorials
+
+Each tutorial is its own website with its own maintainer, published from a repository in the [`osgeoid` organisation on GitHub](https://github.com/osgeoid). This page lists them; the cards say what each one covers, which tools it uses, how long it takes and who looks after it.
+
+::: {#tutorials}
+:::
+
+## Other ways to learn
+
+::: {.card-grid}
+
+::: {.feature-card}
+::: {.card-icon}
+[]{.bi .bi-tools aria-hidden="true"}
+:::
+
+### Software
+The open source tools our tutorials and workshops teach, with links to each project. [See the software](software.qmd).
+:::
+
+::: {.feature-card}
+::: {.card-icon}
+[]{.bi .bi-calendar-event aria-hidden="true"}
+:::
+
+### Workshops
+Hands-on sessions run by members in cities across Indonesia. [See events](../events.qmd).
+:::
+
+::: {.feature-card}
+::: {.card-icon}
+[]{.bi .bi-pencil-square aria-hidden="true"}
+:::
+
+### Write a tutorial
+Know a tool well? Publish a tutorial at `osgeo.id/<name>/` and keep it as your own project. [How to add a tutorial](contribute.qmd).
+:::
+
+:::
+
+:::
+:::

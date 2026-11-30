@@ -1,20 +1,42 @@
 ---
 title: "OSGeo Indonesia"
-pagetitle: "OSGeo Indonesia - Yayasan Geospasial Sumber Terbuka"
+pagetitle: "OSGeo Indonesia: komunitas geospasial sumber terbuka"
+description: "Komunitas Indonesia untuk perangkat lunak geospasial sumber terbuka, data terbuka, dan pendidikan terbuka."
+listing:
+  - id: home-tutorials
+    contents: learn/tutorials-list.yml
+    template: ../assets/listing/tutorial-card.ejs
+    max-items: 3
+  - id: home-news
+    contents: posts
+    type: grid
+    sort: "date desc"
+    max-items: 3
+    fields: [image, date, title, description, author]
+    image-height: 180px
 ---
 
-::: {.hero-banner}
+::: {.hero-banner .hero-photo}
+
+::: {.hero-title}
+![](../assets/brand/osgeoid-emblem-circle.svg){.hero-emblem alt=""}
 
 # OSGeo Indonesia
-
-::: {.tagline}
-Kompas Geospasial Sumber Terbuka Anda di Indonesia
 :::
 
-Memberdayakan komunitas geospasial Indonesia melalui perangkat lunak sumber terbuka, data terbuka, dan pendidikan terbuka.
+::: {.tagline}
+Kompas geospasial sumber terbuka Anda di Indonesia
+:::
 
-[Jelajahi Proyek](projects.qmd){.btn-hero}
-[Gabung Komunitas](community.qmd){.btn-hero-outline}
+Komunitas di seluruh Nusantara yang memakai, mengajarkan, dan mengembangkan perangkat lunak geospasial sumber terbuka: QGIS, GRASS, PostGIS, GDAL, dan lainnya.
+
+[Mulai belajar](learn/tutorials.qmd){.btn-hero}
+[Gabung komunitas](community.qmd){.btn-hero-outline}
+
+
+::: {.hero-credit}
+Gunung Gede-Pangrango, Jawa Barat · Contains modified Copernicus Sentinel data 2023
+:::
 
 :::
 
@@ -23,40 +45,40 @@ Memberdayakan komunitas geospasial Indonesia melalui perangkat lunak sumber terb
 ::: {.content-container}
 
 ::: {.section-title}
-Apa itu OSGeo Indonesia?
+Apa yang kami lakukan
 :::
 
 ::: {.section-subtitle}
-Kami adalah chapter lokal Indonesia dari Open Source Geospatial Foundation (OSGeo), yang berdedikasi untuk mempromosikan dan mendukung pengembangan teknologi geospasial sumber terbuka di seluruh Nusantara.
+OSGeo Indonesia menghadirkan program [Open Source Geospatial Foundation](osgeo.qmd) di Indonesia, dalam bahasa Indonesia dan sesuai kebutuhan di sini.
 :::
 
-::: {.grid style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 2rem;"}
+::: {.card-grid}
 
 ::: {.feature-card}
 ::: {.card-icon}
-🌍
+[]{.bi .bi-mortarboard aria-hidden="true"}
 :::
 
-### GIS Sumber Terbuka
-Mempromosikan perangkat GIS sumber terbuka yang andal seperti QGIS, GRASS GIS, dan PostGIS untuk pemetaan dan analisis spasial di seluruh Indonesia.
-:::
-
-::: {.feature-card}
-::: {.card-icon}
-👥
-:::
-
-### Membangun Komunitas
-Menghubungkan para profesional geospasial, peneliti, mahasiswa, dan peminat di seluruh kepulauan Indonesia.
+### Belajar bersama
+Tutorial dan materi lokakarya yang ditulis anggota, mulai dari langkah pertama di QGIS sampai analisis berbasis skrip dengan GRASS dan Python. [Lihat tutorial](learn/tutorials.qmd).
 :::
 
 ::: {.feature-card}
 ::: {.card-icon}
-📚
+[]{.bi .bi-people aria-hidden="true"}
 :::
 
-### Pendidikan & Pelatihan
-Menyediakan lokakarya, tutorial, dan sumber daya untuk membangun kapasitas geospasial menggunakan perangkat sumber terbuka.
+### Bertemu dan berbagi
+Lokakarya, meetup, dan laporan konferensi yang diselenggarakan relawan di berbagai kota di Indonesia. [Lihat kegiatan](events.qmd).
+:::
+
+::: {.feature-card}
+::: {.card-icon}
+[]{.bi .bi-code-slash aria-hidden="true"}
+:::
+
+### Terbuka sejak awal
+Semua yang kami buat terbuka: situs ini, tutorialnya, dan kodenya. Siapa pun boleh mengusulkan perubahan atau [menambahkan tutorial](learn/contribute.qmd).
 :::
 
 :::
@@ -65,29 +87,30 @@ Menyediakan lokakarya, tutorial, dan sumber daya untuk membangun kapasitas geosp
 :::
 
 
-::: {.stats-section}
+::: {.facts-strip}
 ::: {.content-container}
 
-::: {.grid style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem;"}
+<!-- Sumber: 2007 dan 2019 dari osgeoid/README.md (repositori organisasi);
+     2026 dari tulisan id/posts/2026-10-24-foss4g-2026-hiroshima.
+     Blok statistik lama (34 provinsi, 500+ anggota, 5+ lokakarya,
+     3+ mitra universitas) dikeluarkan karena tidak ada sumbernya;
+     tampilkan lagi angka hanya jika sumbernya ada. -->
 
-::: {.stat-item}
-[34]{.stat-number}
-[Provinsi Terjangkau]{.stat-label}
+::: {.card-grid}
+
+::: {.fact-item}
+[2007]{.fact-number}
+[OSGeo ID dimulai, setelah Training for Trainer FOSS4G di BPPT]{.fact-label}
 :::
 
-::: {.stat-item}
-[500+]{.stat-number}
-[Anggota Komunitas]{.stat-label}
+::: {.fact-item}
+[2019]{.fact-number}
+[Komunitas aktif kembali lewat meetup perdana, Jakarta, 4 Oktober]{.fact-label}
 :::
 
-::: {.stat-item}
-[5+]{.stat-number}
-[Lokakarya Diselenggarakan]{.stat-label}
-:::
-
-::: {.stat-item}
-[3+]{.stat-number}
-[Mitra Universitas]{.stat-label}
+::: {.fact-item}
+[2026]{.fact-number}
+[Usulan chapter resmi dibahas dengan anggota Board OSGeo di FOSS4G Hiroshima]{.fact-label}
 :::
 
 :::
@@ -100,45 +123,18 @@ Menyediakan lokakarya, tutorial, dan sumber daya untuk membangun kapasitas geosp
 ::: {.content-container}
 
 ::: {.section-title}
-Proyek Unggulan
+Belajar
 :::
 
 ::: {.section-subtitle}
-Perangkat geospasial sumber terbuka yang mendukung infrastruktur pemetaan dan data spasial Indonesia.
+Tutorial mandiri, masing-masing dikelola seorang anggota komunitas di repositorinya sendiri.
 :::
 
-::: {.grid style="display: grid; grid-template-columns: repeat(auto-fit, minmax(350px, 1fr)); gap: 1.5rem;"}
-
-::: {.project-card}
-#### QGIS
-Sistem informasi geografis sumber terbuka untuk membuat, mengedit, memvisualisasikan, dan menganalisis data geospasial. Banyak digunakan di instansi pemerintah dan universitas Indonesia.
+::: {#home-tutorials}
 :::
 
-::: {.project-card}
-#### PostGIS
-Ekstensi basis data spasial untuk PostgreSQL. Mendukung banyak infrastruktur data geospasial dan layanan pemetaan web di Indonesia.
-:::
-
-::: {.project-card}
-#### GeoServer
-Server sumber terbuka untuk berbagi data geospasial. Digunakan untuk mempublikasikan data spasial Indonesia melalui standar OGC.
-:::
-
-::: {.project-card}
-#### OpenStreetMap
-Peta dunia yang bebas dan dapat diedit. Indonesia memiliki salah satu komunitas OSM paling aktif di dunia.
-:::
-
-::: {.project-card}
-#### GDAL/OGR
-Pustaka penerjemah penting untuk format data geospasial raster dan vektor, mendukung ratusan format.
-:::
-
-::: {.project-card}
-#### GeoNode
-Platform berbasis web untuk mengembangkan sistem informasi geospasial dan menyebarkan infrastruktur data spasial.
-:::
-
+::: {.section-actions}
+[Semua tutorial](learn/tutorials.qmd){.btn-brand-outline}
 :::
 
 :::
@@ -149,11 +145,11 @@ Platform berbasis web untuk mengembangkan sistem informasi geospasial dan menyeb
 ::: {.content-container}
 
 ::: {.section-title}
-Acara Mendatang
+Kegiatan mendatang
 :::
 
 ::: {.section-subtitle}
-Bergabunglah dalam lokakarya, pertemuan, dan konferensi di seluruh Indonesia.
+Lokakarya, meetup, dan konferensi di seluruh Indonesia.
 :::
 
 ::: {.event-item data-end="2026-10-27"}
@@ -173,12 +169,36 @@ Pemetaan lapangan kolaboratif dengan Mergin Maps, bagian dari FIT ISI & GEODETA 
 [21]{.day}
 :::
 ::: {.event-info}
-#### Lokakarya QGIS — Semarang
+#### Lokakarya QGIS, Semarang
 Lokakarya QGIS praktik langsung pada pekan PostGIS Day, untuk pemula dan siapa pun yang ingin beralih dari GIS berbayar ke sumber terbuka.
 :::
 :::
 
-[Lihat Semua Acara →](events.qmd){.btn-hero style="background-color: #2E7D32; color: white; border-color: #2E7D32;"}
+::: {#no-upcoming-events .no-events style="display: none;"}
+Belum ada kegiatan yang dijadwalkan. Lokakarya dan meetup baru diumumkan lewat [milis](https://lists.osgeo.org/mailman/listinfo/indonesia) dan [grup Telegram](https://t.me/osgeoid) kami.
+:::
+
+::: {.section-actions}
+[Semua kegiatan](events.qmd){.btn-brand-outline}
+:::
+
+:::
+:::
+
+
+::: {.section-block}
+::: {.content-container}
+
+::: {.section-title}
+Dari blog
+:::
+
+::: {#home-news}
+:::
+
+::: {.section-actions}
+[Semua tulisan](blog.qmd){.btn-brand-outline}
+:::
 
 :::
 :::
@@ -186,11 +206,11 @@ Lokakarya QGIS praktik langsung pada pekan PostGIS Day, untuk pemula dan siapa p
 
 ::: {.cta-section}
 
-## Ayo Bergabung
+## Ayo terlibat
 
-Baik Anda seorang pengembang, peneliti, mahasiswa, atau peminat pemetaan — ada tempat untuk Anda di komunitas OSGeo Indonesia.
+Pengembang, peneliti, mahasiswa, pengajar, atau penggemar peta: ada tempat untuk Anda di OSGeo Indonesia.
 
-[Gabung Komunitas](community.qmd){.btn-hero}
-[Hubungi Kami](contact.qmd){.btn-hero-outline}
+[Gabung komunitas](community.qmd){.btn-hero}
+[Hubungi kami](about/contact.qmd){.btn-hero-outline}
 
 :::

@@ -1,8 +1,3 @@
-.Rproj.user
-.Rhistory
-.RData
-.Ruserdata
-
 /.quarto/
 _site/
 
@@ -10,3 +5,6 @@ _site/
 
 .DS_Store
 **/.DS_Store
+
+
+temp/

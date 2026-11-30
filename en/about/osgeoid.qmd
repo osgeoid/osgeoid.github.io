@@ -1,0 +1,78 @@
+---
+title: "About OSGeo Indonesia"
+pagetitle: "About"
+description: "Who we are, what we work for, and how OSGeo Indonesia started."
+# Old address before English moved to en/about/ (2026-11), and the folder
+# address en/about/; both keep shared links working.
+aliases:
+  - ../../about.html
+  - index.html
+---
+
+::: {.page-header}
+# About OSGeo Indonesia
+Who we are, what we work for, and how the community started.
+:::
+
+::: {.section-block}
+::: {.content-container}
+
+## Who we are
+
+OSGeo Indonesia (OSGeo ID) is the Indonesian community of the [Open Source Geospatial Foundation (OSGeo)](../osgeo.qmd): people who use, teach and develop open source remote sensing and GIS software in Indonesia. A proposal to become an official OSGeo local chapter was discussed with OSGeo Board members at FOSS4G 2026, and the community is preparing the application ([report](../posts/2026-10-24-foss4g-2026-hiroshima/index.qmd)).
+
+Indonesia is an archipelago, and its geospatial work spans disaster management, environmental monitoring, urban planning and maritime governance. Open source geospatial tools give agencies, universities, companies and individuals across the country the same capable software, free to use, study and adapt.
+
+## What we work for
+
+- **Promote** open source geospatial software and open data in Indonesian institutions
+- **Support** the development and localisation of geospatial tools for Indonesian users
+- **Connect** geospatial professionals, researchers and students across the archipelago
+- **Educate** through open tutorials and workshops, in Bahasa Indonesia and English
+- **Advocate** for open standards and open data in Indonesia's geospatial infrastructure
+
+## History
+
+<!-- Source: osgeoid/README.md in the osgeoid organisation repository. -->
+
+**2007.** The initiative started after a FOSS4G Training for Trainers held at BPPT, where Arnulf Christl, then President of OSGeo, came as a trainer and taught Mapbender.
+
+**4 October 2019.** After a long quiet period, OSGeo ID became active again with its first meetup, at the HOT OSM Indonesia office in Jakarta. Four people presented: [Yantisa Akhadi](https://id.linkedin.com/in/yantisa), [Andy Prasetya](https://id.linkedin.com/in/andy-prasetya-40662ba5), [Benny Istanto](https://www.linkedin.com/in/bennyistanto), and [Iqnaul Siregar](https://id.linkedin.com/in/iqnaul).
+
+::: {.community-photo}
+![The first meetup after the re-launch, HOT OSM Indonesia office, Jakarta, 4 October 2019.](../../assets/photos/meetup-2019.webp){fig-alt="About twenty people stand together smiling at the camera in a meeting room, around a table with laptops and pizza boxes."}
+:::
+
+**2026.** The community runs workshops in Semarang, opens this site to contributors, and takes the proposal for an official chapter to FOSS4G in Hiroshima. See the [Blog](../blog.qmd) and [Events](../events.qmd).
+
+## People
+
+While OSGeo Indonesia's application to become an official OSGeo local chapter is in progress, participants at the community's meetups have agreed, since 2019, that [Dr. Firman Hadi](https://id.linkedin.com/in/jalmiburung) leads OSGeo Indonesia as its President.
+
+::: {.card-grid .few}
+
+::: {.feature-card}
+::: {.card-icon}
+[]{.bi .bi-person aria-hidden="true"}
+:::
+
+### Dr. Firman Hadi
+**President, OSGeo Indonesia**<br>
+Department of Geodetic Engineering, Universitas Diponegoro, Semarang.
+[GitHub](https://github.com/firmanhadi)
+:::
+
+:::
+
+## Logo and brand
+
+OSGeo Indonesia has its own logo and emblem, built on the OSGeo brand. If you need a logo for an event, a slide deck or a poster, see [Logo & brand](brand.qmd): every version, ready to download, with the colours, fonts and rules for using them.
+
+## How we work
+
+We follow the [OSGeo Code of Conduct](https://www.osgeo.org/code_of_conduct/) in every activity, online and offline. Decisions and announcements go through the [`indonesia` mailing list](https://lists.osgeo.org/mailman/listinfo/indonesia), hosted by OSGeo; day-to-day talk happens on [Telegram](https://t.me/osgeoid). Everything we publish, including this site, is open on [GitHub](https://github.com/osgeoid).
+
+Want to reach us? See [Contact](contact.qmd).
+
+:::
+:::

@@ -1,0 +1,133 @@
+---
+title: "Logo & brand"
+pagetitle: "Logo & brand"
+description: "OSGeo Indonesia logos, colours and fonts, ready to download, with the rules for using them."
+---
+
+<!-- Source of the files: osgeoid/branding (organisation repository), copied
+     to assets/brand/logo/. Rules summarise the OSGeo Branding Style Guide
+     (styleguide-osgeo.pdf in the same folder), pages 3, 9 and 11-17. -->
+
+::: {.page-header}
+# Logo & brand
+Our logos, colours and fonts, ready to use for events, slides and posters.
+:::
+
+::: {.section-block}
+::: {.content-container}
+
+## Which logo to use
+
+There are seven logos: three versions of the OSGeo Indonesia logo, the OSGeo Indonesia emblem, and three versions of the OSGeo emblem. Each comes as **SVG** (scalable, best for print and the web) and **PNG**. Pick by background:
+
+- light background: the **colour** version
+- dark background or photo: the **white** (reverse) version
+- one-colour printing, stamps, engraving: the **black** version
+
+::: {.brand-grid}
+
+::: {.brand-card}
+::: {.brand-preview}
+![](../../assets/brand/logo/osgeoid-logo-color.svg){alt="OSGeo Indonesia logo, colour"}
+:::
+**OSGeo Indonesia logo, colour**<br>
+Default. Light backgrounds.<br>
+[SVG](../../assets/brand/logo/osgeoid-logo-color.svg){download=""} · [PNG](../../assets/brand/logo/osgeoid-logo-color.png){download=""}
+:::
+
+::: {.brand-card}
+::: {.brand-preview .dark}
+![](../../assets/brand/logo/osgeoid-logo-white.svg){alt="OSGeo Indonesia logo, white"}
+:::
+**OSGeo Indonesia logo, white**<br>
+Dark backgrounds and photos.<br>
+[SVG](../../assets/brand/logo/osgeoid-logo-white.svg){download=""} · [PNG](../../assets/brand/logo/osgeoid-logo-white.png){download=""}
+:::
+
+::: {.brand-card}
+::: {.brand-preview}
+![](../../assets/brand/logo/osgeoid-logo-bw.svg){alt="OSGeo Indonesia logo, black"}
+:::
+**OSGeo Indonesia logo, black**<br>
+When colour is not available.<br>
+[SVG](../../assets/brand/logo/osgeoid-logo-bw.svg){download=""} · [PNG](../../assets/brand/logo/osgeoid-logo-bw.png){download=""}
+:::
+
+::: {.brand-card}
+::: {.brand-preview}
+![](../../assets/brand/logo/osgeoid-emblem-circle.svg){alt="OSGeo Indonesia emblem"}
+:::
+**OSGeo Indonesia emblem**<br>
+Square spaces: avatars, favicons, stickers.<br>
+[SVG](../../assets/brand/logo/osgeoid-emblem-circle.svg){download=""} · [PNG](../../assets/brand/logo/osgeoid-emblem-circle.png){download=""}
+:::
+
+::: {.brand-card}
+::: {.brand-preview}
+![](../../assets/brand/logo/osgeo-emblem-color.svg){alt="OSGeo emblem, colour"}
+:::
+**OSGeo emblem, colour**<br>
+The foundation's mark, for OSGeo-wide material.<br>
+[SVG](../../assets/brand/logo/osgeo-emblem-color.svg){download=""} · [PNG](../../assets/brand/logo/osgeo-emblem-color.png){download=""}
+:::
+
+::: {.brand-card}
+::: {.brand-preview .dark}
+![](../../assets/brand/logo/osgeo-emblem-white.svg){alt="OSGeo emblem, white"}
+:::
+**OSGeo emblem, white**<br>
+Dark backgrounds.<br>
+[SVG](../../assets/brand/logo/osgeo-emblem-white.svg){download=""} · [PNG](../../assets/brand/logo/osgeo-emblem-white.png){download=""}
+:::
+
+::: {.brand-card}
+::: {.brand-preview}
+![](../../assets/brand/logo/osgeo-emblem-bw.svg){alt="OSGeo emblem, black"}
+:::
+**OSGeo emblem, black**<br>
+When colour is not available.<br>
+[SVG](../../assets/brand/logo/osgeo-emblem-bw.svg){download=""} · [PNG](../../assets/brand/logo/osgeo-emblem-bw.png){download=""}
+:::
+
+:::
+
+All files, including the full style guide, are also in the
+[`branding` folder of the osgeoid repository](https://github.com/osgeoid/osgeoid/tree/master/branding).
+
+## Colours
+
+::: {.swatch-row}
+::: {.swatch style="background:#4DB05B; color:#003A40;"}
+**OSGeo green**<br>`#4DB05B`<br>RGB 77 176 91
+:::
+::: {.swatch style="background:#003A40; color:#ffffff;"}
+**OSGeo dark green**<br>`#003A40`<br>RGB 0 58 64
+:::
+:::
+
+Put dark green text on OSGeo green, never white: white on green is hard to read (contrast 2.7:1, below the WCAG AA minimum of 4.5:1), while dark green on green passes (4.6:1).
+
+## Fonts
+
+- **Miriam Libre** (bold) for headings
+- **Sintony** (regular) for body text
+
+Both are free under the SIL Open Font License, and both are in the
+[`branding/fonts` folder](https://github.com/osgeoid/osgeoid/tree/master/branding/fonts).
+
+## Rules for using the logo
+
+From the OSGeo Branding Style Guide:
+
+- Use the logo for OSGeo Indonesia activities, not to promote a private business or an individual.
+- Use only the files above. Keep the proportions and leave clear space around the logo.
+- Do not change the colours, rotate, outline or add shadows, and do not separate the compass from the text.
+- Do not place the logo on green or on colours of similar value: use the white version on dark backgrounds instead.
+- Do not show the OSGeo logo larger than our own logo.
+- Minimum printed size: 25 mm wide for colour, 50 mm for black and white.
+- On photos, darken the photo with a 50% dark green or black layer and place the white logo on top. Compass-point shapes that touch the edge of the frame, with OSGeo green on top, are the brand's graphic element.
+
+Not sure which file fits? Ask in the [Telegram group](https://t.me/osgeoid).
+
+:::
+:::

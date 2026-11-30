@@ -1,0 +1,28 @@
+---
+title: "Climate analysis with PyGRASS"
+pagetitle: "Climate analysis with PyGRASS"
+description: "This tutorial has its own site at osgeo.id/pygrass-climate-analysis/en/."
+search: false
+# The tutorial is its own GitHub Pages project site, built from
+# osgeoid/pygrass-climate-analysis. This page only forwards
+# osgeo.id/en/pygrass-climate-analysis/ there. Its counterpart is the
+# mirrored id/pygrass-climate-analysis/index.qmd (paired by assets/i18n.lua).
+include-in-header:
+  - text: |
+      <meta http-equiv="refresh" content="0; url=https://osgeo.id/pygrass-climate-analysis/en/">
+      <link rel="canonical" href="https://osgeo.id/pygrass-climate-analysis/en/">
+      <meta name="robots" content="noindex">
+---
+
+::: {.page-header}
+# Climate analysis with PyGRASS
+This tutorial has its own site.
+:::
+
+::: {.section-block}
+::: {.content-container}
+
+Taking you to the tutorial. If nothing happens, open [osgeo.id/pygrass-climate-analysis/en/](https://osgeo.id/pygrass-climate-analysis/en/).
+
+:::
+:::
