@@ -1,21 +1,41 @@
 project:
   type: website
   output-dir: docs
-  # CONTRIBUTING.md is for GitHub, not a page on the site.
+  # CONTRIBUTING.md and README.md are for GitHub, not pages on the site.
   render:
-    - "*.qmd"
-    - "id/*.qmd"
-    - "posts/**/*.qmd"
-    - "id/posts/**/*.qmd"
-  # Copied into docs/ on every render — without this, `quarto render`
+    - "index.qmd"
+    - "en/**/*.qmd"
+    - "id/**/*.qmd"
+  # Copied into docs/ on every render. Without CNAME here, `quarto render`
   # cleans the output dir and drops the GitHub Pages custom-domain file.
   resources:
     - CNAME
     - .nojekyll
+    - assets/fonts/
+    - assets/brand/
+    - assets/symbols/
+
+# English pages live under en/, Indonesian pages under id/, at mirrored paths
+# (each folder's _metadata.yml sets lang). The root index.qmd only sends
+# visitors to one of the two. assets/i18n.lua pairs each page with its
+# counterpart.
+lang: en
+filters:
+  - assets/i18n.lua
+# Used by assets/i18n.lua for hreflang links. Keep equal to website.site-url.
+osgeoid:
+  site-url: https://osgeo.id/
 
 website:
   title: "OSGeo Indonesia"
   site-url: https://osgeo.id/
+  favicon: assets/brand/osgeoid-emblem-circle.png
+  # Google Analytics 4 (G-GB1EXR5QLQ) is not set here: assets/html/consent.html
+  # loads it only after the visitor agrees in its bilingual banner. Quarto's
+  # google-analytics option would load gtag.js before the visitor chooses.
+  search:
+    location: navbar
+    type: overlay
 
   # Attribution: every page gets "Edit this page / View source / Report an
   # issue" links pointing at that file on GitHub, so readers can see the full
@@ -24,52 +44,152 @@ website:
   repo-branch: master
   repo-actions: [edit, source, issue]
 
+  # Bilingual navbar. Quarto builds one navbar for the whole site, so it holds
+  # both languages and CSS shows the right half (custom.scss, "Bilingual
+  # labels"), keyed on <html lang>:
+  #   <span class="en-only">  item shown on English pages only
+  #   <span class="id-only">  item shown on Indonesian pages only
+  #   <span class="t-en"> + <span class="t-id">  one item, label in both
+  # An item whose link differs by language is written twice (en-only, id-only).
   navbar:
-    background: "#2E7D32"
-    foreground: "#ffffff"
-    logo: images/osgeo-id-logo.jpeg
+    logo: assets/brand/osgeoid-logo-color.svg
+    logo-alt: "OSGeo Indonesia"
+    title: false
     left:
-      - href: index.qmd
-        text: Home
-      - href: about.qmd
-        text: About
-      - href: projects.qmd
-        text: Projects
-      - href: community.qmd
-        text: Community
-      - href: events.qmd
-        text: Events
-      - href: news.qmd
-        text: News
-      - href: contact.qmd
-        text: Contact
+      - href: en/index.qmd
+        text: '<span class="en-only">Home</span>'
+      - href: id/index.qmd
+        text: '<span class="id-only">Beranda</span>'
+
+      - text: '<span class="en-only">About</span>'
+        menu:
+          - href: en/about/osgeoid.qmd
+            text: OSGeo Indonesia
+          - href: en/about/brand.qmd
+            text: Logo & brand
+          - href: en/about/contact.qmd
+            text: Contact
+      - text: '<span class="id-only">Tentang</span>'
+        menu:
+          - href: id/about/osgeoid.qmd
+            text: OSGeo Indonesia
+          - href: id/about/brand.qmd
+            text: Logo & branding
+          - href: id/about/contact.qmd
+            text: Kontak
+
+      - href: en/community.qmd
+        text: '<span class="en-only">Community</span>'
+      - href: id/community.qmd
+        text: '<span class="id-only">Komunitas</span>'
+
+      - href: en/events.qmd
+        text: '<span class="en-only">Events</span>'
+      - href: id/events.qmd
+        text: '<span class="id-only">Kegiatan</span>'
+
+      - text: '<span class="en-only">Learn</span>'
+        menu:
+          - href: en/learn/tutorials.qmd
+            text: Tutorials
+          - href: en/learn/software.qmd
+            text: Software
+          - href: en/learn/contribute.qmd
+            text: Add a tutorial
+      - text: '<span class="id-only">Belajar</span>'
+        menu:
+          - href: id/learn/tutorials.qmd
+            text: Tutorial
+          - href: id/learn/software.qmd
+            text: Perangkat lunak
+          - href: id/learn/contribute.qmd
+            text: Menambahkan tutorial
+
+      - href: en/blog.qmd
+        text: '<span class="en-only">Blog</span>'
+      - href: id/blog.qmd
+        text: '<span class="id-only">Blog</span>'
+
+      - text: '<span class="en-only">OSGeo</span>'
+        menu:
+          - href: en/osgeo.qmd
+            text: OSGeo global
+          - text: "---"
+          - href: en/osgeo.qmd#foundation
+            text: The Foundation
+          - href: en/osgeo.qmd#projects
+            text: Projects
+          - href: en/osgeo.qmd#osgeolive
+            text: OSGeoLive
+          - href: en/osgeo.qmd#foss4g
+            text: FOSS4G
+          - href: en/osgeo.qmd#geoforall
+            text: GeoForAll
+          - href: en/osgeo.qmd#membership
+            text: Membership
+      - text: '<span class="id-only">OSGeo</span>'
+        menu:
+          - href: id/osgeo.qmd
+            text: OSGeo global
+          - text: "---"
+          - href: id/osgeo.qmd#foundation
+            text: Yayasan OSGeo
+          - href: id/osgeo.qmd#projects
+            text: Proyek
+          - href: id/osgeo.qmd#osgeolive
+            text: OSGeoLive
+          - href: id/osgeo.qmd#foss4g
+            text: FOSS4G
+          - href: id/osgeo.qmd#geoforall
+            text: GeoForAll
+          - href: id/osgeo.qmd#membership
+            text: Keanggotaan
+
     right:
-      - text: "🇬🇧 EN"
-        href: index.qmd
-      - text: "🇮🇩 ID"
-        href: id/index.qmd
+      # Language toggle. The href is the other language's home page, used when
+      # JavaScript is off; assets/html/lang-switcher.html replaces it with this page's
+      # counterpart (or the other language's section index if there is none).
+      # (Quarto drops aria-label on text items, hence the hidden full name.)
+      - href: id/index.qmd
+        text: '<span class="en-only lang-toggle" lang="id"><span aria-hidden="true">ID</span><span class="visually-hidden">Bahasa Indonesia</span></span>'
+      - href: en/index.qmd
+        text: '<span class="id-only lang-toggle" lang="en"><span aria-hidden="true">EN</span><span class="visually-hidden">English</span></span>'
       - icon: github
-        href: https://github.com/osgeoid/osgeoid.github.io
-      - icon: twitter
-        href: https://twitter.com/osgeoid
+        href: https://github.com/osgeoid
+        aria-label: GitHub
       - icon: telegram
         href: https://t.me/osgeoid
+        aria-label: Telegram
+      - icon: twitter-x
+        href: https://twitter.com/osgeoid
+        aria-label: "X (Twitter)"
 
   page-footer:
-    background: "#1B5E20"
-    foreground: "#ffffff"
-    center: |
-      &copy; 2026 OSGeo Indonesia Local Chapter. All rights reserved.<br>
-      Part of the <a href="https://www.osgeo.org/" style="color: #81C784;">Open Source Geospatial Foundation</a>
+    left: |
+      <span class="t-en">OSGeo Indonesia: the Indonesian open source geospatial community.</span><span class="t-id">OSGeo Indonesia: komunitas geospasial sumber terbuka Indonesia.</span><br>
+      <span class="t-en">Part of the</span><span class="t-id">Bagian dari ekosistem</span> <a href="https://www.osgeo.org/">Open Source Geospatial Foundation</a>.
+    # Community channels as icons (each with a hidden text name for screen
+    # readers and a title for the tooltip), then privacy and cookie settings.
+    right: |
+      <span class="footer-icons"><a href="https://lists.osgeo.org/mailman/listinfo/indonesia" title="Mailing list / Milis"><i class="bi bi-envelope" aria-hidden="true"></i><span class="visually-hidden"><span class="t-en">Mailing list</span><span class="t-id">Milis</span></span></a><a href="https://t.me/osgeoid" title="Telegram"><i class="bi bi-telegram" aria-hidden="true"></i><span class="visually-hidden">Telegram</span></a><a href="https://github.com/osgeoid" title="GitHub"><i class="bi bi-github" aria-hidden="true"></i><span class="visually-hidden">GitHub</span></a><a href="https://twitter.com/osgeoid" title="X (Twitter)"><i class="bi bi-twitter-x" aria-hidden="true"></i><span class="visually-hidden">X (Twitter)</span></a><a href="https://wiki.osgeo.org/wiki/OSGeoID" title="OSGeo Wiki"><i class="bi bi-book" aria-hidden="true"></i><span class="visually-hidden">OSGeo Wiki</span></a></span><br>
+      <span class="footer-legal"><a class="t-en" href="/en/privacy.html">Privacy</a><a class="t-id" href="/id/privacy.html">Privasi</a> &middot; <a href="#" class="consent-settings"><span class="t-en">Cookie settings</span><span class="t-id">Pengaturan cookie</span></a></span>
 
 format:
   html:
     theme:
       - cosmo
-      - custom.scss
-    css: styles.css
+      - assets/css/custom.scss
+    css:
+      - assets/css/fonts.css
+    # Static pages draw their own .page-header banner; posts turn the Quarto
+    # title block back on in their _metadata.yml.
+    title-block-style: none
     toc: false
     page-layout: full
+    # No maths on this site; "plain" stops listing pages loading MathJax and
+    # a polyfill from CDNs.
+    html-math-method: plain
     include-after-body:
-      - lang-switcher.html
-      - events-filter.html
+      - assets/html/lang-switcher.html
+      - assets/html/events-filter.html
+      - assets/html/consent.html

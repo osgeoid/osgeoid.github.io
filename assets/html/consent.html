@@ -1,0 +1,128 @@
+<script>
+// Google Analytics 4 (G-GB1EXR5QLQ), loaded only after the visitor agrees.
+//
+// Until the visitor clicks "Allow", nothing is requested from Google: the
+// gtag.js script is only added to the page by loadAnalytics() below. The
+// choice is kept in this browser's storage under osgeoid-analytics-consent
+// ("granted" or "denied"); if storage is blocked, the banner simply asks again
+// on the next page. "Cookie settings" in the footer reopens the banner, and
+// withdrawing consent turns Analytics off and removes Google's _ga cookies.
+//
+// Why not Quarto's own options: google-analytics loads gtag.js before the
+// visitor chooses, and the cookie-consent library has no Bahasa Indonesia and
+// its default text mentions targeted ads, which this site does not have.
+//
+// What this collects and why: en/privacy.qmd and id/privacy.qmd.
+(function () {
+  var GA_ID = "G-GB1EXR5QLQ";
+  var KEY = "osgeoid-analytics-consent";
+  var isId = document.documentElement.lang === "id";
+  var T = isId ? {
+    label: "Persetujuan statistik pengunjung",
+    text: "Boleh kami menghitung kunjungan Anda? Dengan izin Anda, Google Analytics mencatat halaman yang dibaca, supaya kami tahu materi mana yang berguna. Tidak ada yang dikirim ke Google tanpa persetujuan Anda.",
+    allow: "Izinkan",
+    deny: "Tidak, terima kasih",
+    more: "Privasi",
+    href: "/id/privacy.html"
+  } : {
+    label: "Visitor statistics consent",
+    text: "May we count your visit? With your OK, Google Analytics records which pages are read, so we know what is useful. Nothing is sent to Google unless you agree.",
+    allow: "Allow",
+    deny: "No thanks",
+    more: "Privacy",
+    href: "/en/privacy.html"
+  };
+
+  function getChoice() {
+    try { return localStorage.getItem(KEY); } catch (e) { return null; }
+  }
+  function setChoice(v) {
+    try { localStorage.setItem(KEY, v); } catch (e) { /* storage blocked */ }
+  }
+
+  var loaded = false;
+  function loadAnalytics() {
+    if (loaded) return;
+    loaded = true;
+    window["ga-disable-" + GA_ID] = false;
+    window.dataLayer = window.dataLayer || [];
+    window.gtag = function () { window.dataLayer.push(arguments); };
+    window.gtag("js", new Date());
+    window.gtag("config", GA_ID);
+    var s = document.createElement("script");
+    s.async = true;
+    s.src = "https://www.googletagmanager.com/gtag/js?id=" + GA_ID;
+    document.head.appendChild(s);
+  }
+
+  function removeGaCookies() {
+    // Google's official per-property switch, then expire every _ga cookie on
+    // this host and its parent domains.
+    window["ga-disable-" + GA_ID] = true;
+    var parts = location.hostname.split(".");
+    var domains = [""];
+    for (var i = 0; i < parts.length - 1; i++) {
+      domains.push("; domain=." + parts.slice(i).join("."));
+    }
+    document.cookie.split(";").forEach(function (c) {
+      var name = c.split("=")[0].trim();
+      if (name.indexOf("_ga") !== 0) return;
+      domains.forEach(function (d) {
+        document.cookie = name + "=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/" + d;
+      });
+    });
+  }
+
+  var banner = null;
+  function showBanner() {
+    if (banner) { banner.querySelector("button").focus(); return; }
+    banner = document.createElement("div");
+    banner.className = "consent-banner";
+    banner.setAttribute("role", "region");
+    banner.setAttribute("aria-label", T.label);
+    banner.innerHTML =
+      '<p class="consent-text"></p>' +
+      '<div class="consent-actions">' +
+      '<button type="button" class="consent-allow"></button>' +
+      '<button type="button" class="consent-deny"></button>' +
+      '<a class="consent-more"></a>' +
+      '</div>';
+    banner.querySelector(".consent-text").textContent = T.text;
+    banner.querySelector(".consent-allow").textContent = T.allow;
+    banner.querySelector(".consent-deny").textContent = T.deny;
+    var more = banner.querySelector(".consent-more");
+    more.textContent = T.more;
+    more.setAttribute("href", T.href);
+    banner.querySelector(".consent-allow").addEventListener("click", function () {
+      setChoice("granted");
+      loadAnalytics();
+      close();
+    });
+    banner.querySelector(".consent-deny").addEventListener("click", function () {
+      var wasLoaded = loaded;
+      setChoice("denied");
+      removeGaCookies();
+      close();
+      // gtag.js cannot be unloaded; a reload makes sure it is gone.
+      if (wasLoaded) location.reload();
+    });
+    document.body.appendChild(banner);
+  }
+  function close() {
+    if (banner) { banner.remove(); banner = null; }
+  }
+
+  // Footer link (see page-footer in _quarto.yml). Quarto writes the footer
+  // after this script, so listen on the document rather than the link.
+  document.addEventListener("click", function (ev) {
+    var a = ev.target.closest && ev.target.closest(".consent-settings");
+    if (!a) return;
+    ev.preventDefault();
+    showBanner();
+  });
+
+  var choice = getChoice();
+  if (choice === "granted") loadAnalytics();
+  else if (choice !== "denied") showBanner();
+})();
+</script>

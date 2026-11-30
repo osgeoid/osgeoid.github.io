@@ -1,572 +1,5 @@
 [
   {
-    "objectID": "projects.html",
-    "href": "projects.html",
-    "title": "Projects",
-    "section": "",
-    "text": "Powerful, secure, and flexible — open source gives you the freedom to do geo your way."
-  },
-  {
-    "objectID": "projects.html#desktop-applications",
-    "href": "projects.html#desktop-applications",
-    "title": "Projects",
-    "section": "Desktop Applications",
-    "text": "Desktop Applications\n\n\nQGIS\nThe leading open source desktop GIS. Create, edit, visualize, analyze, and publish geospatial information. QGIS is widely adopted across Indonesian government agencies, universities, and NGOs.\nVisit Project →\n\n\nGRASS GIS\nGeographic Resources Analysis Support System. A powerful suite for geospatial data management, image processing, spatial modeling, and visualization with over 500 modules.\nVisit Project →\n\n\ngvSIG\nA desktop GIS application designed for capturing, storing, handling, analyzing, and deploying geographic information. Available in Bahasa Indonesia.\nVisit Project →"
-  },
-  {
-    "objectID": "projects.html#geospatial-libraries",
-    "href": "projects.html#geospatial-libraries",
-    "title": "Projects",
-    "section": "Geospatial Libraries",
-    "text": "Geospatial Libraries\n\n\nGDAL/OGR\nThe essential translator library for raster and vector geospatial data formats. Supports hundreds of formats and is the backbone of most geospatial software.\nVisit Project →\n\n\nGEOS\nGeometry Engine Open Source. A C/C++ library for computational geometry with a focus on algorithms used in geographic information systems software.\nVisit Project →\n\n\nPROJ\nCartographic projections and coordinate transformations library. Essential for working with Indonesia’s various coordinate reference systems.\nVisit Project →"
-  },
-  {
-    "objectID": "projects.html#web-mapping",
-    "href": "projects.html#web-mapping",
-    "title": "Projects",
-    "section": "Web Mapping",
-    "text": "Web Mapping\n\n\nGeoServer\nAn open source server for sharing geospatial data. Designed for interoperability, it publishes data from any major spatial data source using open standards (WMS, WFS, WCS).\nVisit Project →\n\n\nMapServer\nA platform for publishing spatial data and interactive mapping applications to the web. Supports OGC standards and runs on all major operating systems.\nVisit Project →\n\n\nOpenLayers\nA high-performance, feature-packed JavaScript library for creating interactive maps on the web. Powers many Indonesian geoportal applications.\nVisit Project →\n\n\nLeaflet\nThe leading open source JavaScript library for mobile-friendly interactive maps. Lightweight and perfect for web mapping applications.\nVisit Project →"
-  },
-  {
-    "objectID": "projects.html#spatial-databases",
-    "href": "projects.html#spatial-databases",
-    "title": "Projects",
-    "section": "Spatial Databases",
-    "text": "Spatial Databases\n\n\nPostGIS\nSpatial database extender for PostgreSQL. Adds support for geographic objects allowing location queries to be run in SQL. The standard for enterprise geospatial data management.\nVisit Project →\n\n\nSpatiaLite\nA spatial extension for SQLite. A lightweight, self-contained spatial database ideal for mobile and embedded applications.\nVisit Project →"
-  },
-  {
-    "objectID": "projects.html#content-management-catalogs",
-    "href": "projects.html#content-management-catalogs",
-    "title": "Projects",
-    "section": "Content Management & Catalogs",
-    "text": "Content Management & Catalogs\n\n\nGeoNode\nA web-based platform for developing geospatial information systems and deploying spatial data infrastructures. Used by several Indonesian agencies for data sharing.\nVisit Project →\n\n\nGeoNetwork\nA catalog application to manage spatially referenced resources. Provides metadata editing and search functions and supports OGC standards.\nVisit Project →\n\n\npycsw\nAn OGC CSW server implementation written in Python. Enables publishing and discovery of geospatial metadata via OGC standards.\nVisit Project →"
-  },
-  {
-    "objectID": "projects.html#community-projects",
-    "href": "projects.html#community-projects",
-    "title": "Projects",
-    "section": "Community Projects",
-    "text": "Community Projects\n\n\nOpenStreetMap\nThe free, editable map of the world. Indonesia is home to one of the most active OSM communities globally, with significant contributions to humanitarian mapping.\nVisit Project →\n\n\nOSGeoLive\nA self-contained bootable DVD/USB with pre-configured open source geospatial applications. Perfect for workshops and trying out geospatial software.\nVisit Project →"
-  },
-  {
-    "objectID": "posts/2026-10-24-foss4g-2026-hiroshima/index.html",
-    "href": "posts/2026-10-24-foss4g-2026-hiroshima/index.html",
-    "title": "OSGeo Indonesia at FOSS4G 2026 Hiroshima",
-    "section": "",
-    "text": "At the OSGeo booth, FOSS4G 2026\nFOSS4G 2026, the annual global conference of the Open Source Geospatial Foundation (OSGeo), took place in Hiroshima, Japan, from 30 August to 3 September 2026. Workshops ran at the RCC Cultural Center, and the main conference was held at the International Conference Center Hiroshima in the Hiroshima Peace Memorial Park.\nDr. Firman Hadi of the Department of Geodetic Engineering, Universitas Diponegoro, represented the Indonesian community with two goals: present research at the Academic Track, and bring the proposal for an official OSGeo Indonesia chapter directly to the OSGeo Board."
-  },
-  {
-    "objectID": "posts/2026-10-24-foss4g-2026-hiroshima/index.html#toward-an-official-osgeo-indonesia-chapter",
-    "href": "posts/2026-10-24-foss4g-2026-hiroshima/index.html#toward-an-official-osgeo-indonesia-chapter",
-    "title": "OSGeo Indonesia at FOSS4G 2026 Hiroshima",
-    "section": "Toward an official OSGeo Indonesia chapter",
-    "text": "Toward an official OSGeo Indonesia chapter\nThe main mission of the trip was to open the formal path to an Indonesian chapter. Firman met with two OSGeo Board members, Vicky Vergara (pgRouting project lead) and Marco Bernasocchi (QGIS.org Chair, creator of QField, and CEO of OPENGIS.ch), to discuss the steps involved. Vicky Vergara will bring the proposal to an OSGeo Board meeting. While we wait for the Board’s decision, this site, osgeo.id, serves as the community’s home.\n\n“Meeting the OSGeo Board in person is an important step toward giving Indonesia’s open source geospatial community an official home at the global level.”"
-  },
-  {
-    "objectID": "posts/2026-10-24-foss4g-2026-hiroshima/index.html#academic-track-paper",
-    "href": "posts/2026-10-24-foss4g-2026-hiroshima/index.html#academic-track-paper",
-    "title": "OSGeo Indonesia at FOSS4G 2026 Hiroshima",
-    "section": "Academic Track paper",
-    "text": "Academic Track paper\n\n\n\nPresenting at the Academic Track, 2 September 2026\n\n\nOn 2 September, Firman presented “Open-Source Spatiotemporal Traffic Congestion Analysis at City Scale: A Reproducible Python Pipeline Combining PySAL, OSMnx, and Multilevel Modeling” by Firman Hadi, Fauzan Abdullah, Yasser Wahyuddin, and L.M. Sabri.\nThe work is an MIT-licensed Python package that brings together traffic data collection from multiple providers, OpenStreetMap-based road segment matching with stable segment IDs, modular analysis, and multilevel variance decomposition in one reproducible workflow. It was tested on 316 million traffic observations in Jakarta, Bandung, and Semarang, reaching a 99.8% segment match rate across more than 50,000 snapshots, and the full pipeline runs in about fifteen minutes on consumer hardware.\nThe paper is published in The International Archives of the Photogrammetry, Remote Sensing and Spatial Information Sciences, Vol. L-4/W1-2026, pp. 49–56: doi:10.5194/isprs-archives-L-4-W1-2026-49-2026."
-  },
-  {
-    "objectID": "posts/2026-10-24-foss4g-2026-hiroshima/index.html#workshops-and-keynotes",
-    "href": "posts/2026-10-24-foss4g-2026-hiroshima/index.html#workshops-and-keynotes",
-    "title": "OSGeo Indonesia at FOSS4G 2026 Hiroshima",
-    "section": "Workshops and keynotes",
-    "text": "Workshops and keynotes\n\nGeoAI with City2Graph — a workshop by Yuta Sato (University of Liverpool) on turning urban geospatial data into graphs with GeoPandas, NetworkX, OSMnx, and City2Graph, then clustering city neighbourhoods with Graph Neural Networks in PyTorch Geometric.\nHow Our Community Was Born — Markus Neteler and Prof. Venkatesh Raghavan looked back on more than 20 years of FOSS4G, followed by the OSGeo Board on where the foundation is heading, including the role of local chapters.\nMemory, Technology, and Peace — Prof. Hidenori Watanave (The University of Tokyo) showed how maps, satellite imagery, digital archives, and AI help pass on memories of war and disaster, including the Hiroshima Archive.\nSustaining Open Source — Lander Jiménez Ocio (Mondragon University) presented the worker-owned Mondragon cooperative model as inspiration for keeping open source projects sustainable.\nMapping for a Sustainable World — Dr. Britta Ricker (Utrecht University), followed by a panel with UNHCR, UNDP, UN-SPIDER, UNITAR, and Japan’s IPA on geospatial technology for humanitarian work and disaster risk reduction.\n\n\n\n\nOpening of the conference at Phoenix Hall"
-  },
-  {
-    "objectID": "posts/2026-10-24-foss4g-2026-hiroshima/index.html#new-connections",
-    "href": "posts/2026-10-24-foss4g-2026-hiroshima/index.html#new-connections",
-    "title": "OSGeo Indonesia at FOSS4G 2026 Hiroshima",
-    "section": "New connections",
-    "text": "New connections\nConversations outside the sessions opened several possible collaborations:\n\nMIERUNE Inc. and Kartoza — QGIS training content and QGIS training certification\nAsian Institute of Technology — doctoral student research with Prof. Sarawut Ninsawat\nNara Medical University — spatial statistics in epidemiology\nLocationMind Inc. — understanding population mobility from mobile device data\nNils Nolde (Valhalla maintainer) — open source routing for congestion research\nAzukiMap K.K. — running a business built on FOSS4G"
-  },
-  {
-    "objectID": "posts/2026-10-24-foss4g-2026-hiroshima/index.html#whats-next",
-    "href": "posts/2026-10-24-foss4g-2026-hiroshima/index.html#whats-next",
-    "title": "OSGeo Indonesia at FOSS4G 2026 Hiroshima",
-    "section": "What’s next",
-    "text": "What’s next\n\nFollow up on the OSGeo Board’s decision, prepare the chapter application, and keep building osgeo.id\nDevelop QGIS training materials and explore certification with Kartoza\nContinue research collaborations started in Hiroshima\nBring what we learned into GIS, remote sensing, and spatial analysis teaching\n\nWant to help build OSGeo Indonesia? Join the community.\nRead the Universitas Diponegoro press release (in Indonesian)."
-  },
-  {
-    "objectID": "news.html",
-    "href": "news.html",
-    "title": "News",
-    "section": "",
-    "text": "News\nWriting from the Indonesian open source geospatial community\n\n\n\nEvent reports, tutorials, project updates, and community news — written by members of the chapter. Every post carries its author’s name, and the full edit history of each one is public on GitHub.\nWant to write for the site? See the contributing guide. You keep the byline, and your name appears both on the post and in the repository’s contributor history.\n\n\n\n\n\n\n\n\n   \n    \n    \n      Order By\n      Default\n      \n        Date - Oldest\n      \n      \n        Date - Newest\n      \n      \n        Title\n      \n      \n        Author\n      \n    \n  \n    \n      \n      \n    \n\n\n\n\n\nOSGeo Indonesia at FOSS4G 2026 Hiroshima\n\n\n\nevent-report\n\nfoss4g\n\ncommunity\n\n\n\nA research paper, a step toward an official OSGeo Indonesia chapter, and new connections from FOSS4G 2026 in Hiroshima, Japan.\n\n\n\n\n\nOct 24, 2026\n\n\nDr. Firman Hadi\n\n4 min\n\n\n\n\n\n\nWorkshop: Mergin Maps by OSGeo.ID at FIT ISI & GEODETA 2026\n\n\n\nannouncement\n\nqgis\n\n\n\nA free, hands-on Mergin Maps workshop for FIT ISI & GEODETA 2026 participants — Tuesday, 27 October 2026, from 13:00 WIB in Semarang.\n\n\n\n\n\nOct 24, 2026\n\n\nOSGeo Indonesia\n\n2 min\n\n\n\n\n\n\nWrite for osgeo.id: the chapter site is now open to contributors\n\n\n\nannouncement\n\ncommunity\n\n\n\nThe website has a News section. Anyone in the community can submit a post, keep their byline, and have their name recorded in the site’s public history.\n\n\n\n\n\nSep 4, 2026\n\n\nFirman Hadi\n\n2 min\n\n\n\n\nNo matching items"
-  },
-  {
-    "objectID": "id/projects.html",
-    "href": "id/projects.html",
-    "title": "Proyek",
-    "section": "",
-    "text": "Andal, aman, dan fleksibel — sumber terbuka memberi Anda kebebasan untuk melakukan analisis geospasial sesuai keinginan."
-  },
-  {
-    "objectID": "id/projects.html#aplikasi-desktop",
-    "href": "id/projects.html#aplikasi-desktop",
-    "title": "Proyek",
-    "section": "Aplikasi Desktop",
-    "text": "Aplikasi Desktop\n\n\nQGIS\nGIS desktop sumber terbuka terkemuka. Buat, edit, visualisasikan, analisis, dan publikasikan informasi geospasial. QGIS telah diadopsi secara luas di instansi pemerintah, universitas, dan LSM Indonesia.\nKunjungi Proyek →\n\n\nGRASS GIS\nGeographic Resources Analysis Support System. Rangkaian perangkat yang andal untuk manajemen data geospasial, pengolahan citra, pemodelan spasial, dan visualisasi dengan lebih dari 500 modul.\nKunjungi Proyek →\n\n\ngvSIG\nAplikasi GIS desktop yang dirancang untuk mengakuisisi, menyimpan, menangani, menganalisis, dan menyebarkan informasi geografis. Tersedia dalam Bahasa Indonesia.\nKunjungi Proyek →"
-  },
-  {
-    "objectID": "id/projects.html#pustaka-geospasial",
-    "href": "id/projects.html#pustaka-geospasial",
-    "title": "Proyek",
-    "section": "Pustaka Geospasial",
-    "text": "Pustaka Geospasial\n\n\nGDAL/OGR\nPustaka penerjemah penting untuk format data geospasial raster dan vektor. Mendukung ratusan format dan merupakan tulang punggung sebagian besar perangkat lunak geospasial.\nKunjungi Proyek →\n\n\nGEOS\nGeometry Engine Open Source. Pustaka C/C++ untuk geometri komputasi dengan fokus pada algoritma yang digunakan dalam perangkat lunak sistem informasi geografis.\nKunjungi Proyek →\n\n\nPROJ\nPustaka proyeksi kartografi dan transformasi koordinat. Penting untuk bekerja dengan berbagai sistem referensi koordinat Indonesia.\nKunjungi Proyek →"
-  },
-  {
-    "objectID": "id/projects.html#pemetaan-web",
-    "href": "id/projects.html#pemetaan-web",
-    "title": "Proyek",
-    "section": "Pemetaan Web",
-    "text": "Pemetaan Web\n\n\nGeoServer\nServer sumber terbuka untuk berbagi data geospasial. Dirancang untuk interoperabilitas, mempublikasikan data dari sumber data spasial utama menggunakan standar terbuka (WMS, WFS, WCS).\nKunjungi Proyek →\n\n\nMapServer\nPlatform untuk mempublikasikan data spasial dan aplikasi pemetaan interaktif ke web. Mendukung standar OGC dan berjalan di semua sistem operasi utama.\nKunjungi Proyek →\n\n\nOpenLayers\nPustaka JavaScript berperforma tinggi dan kaya fitur untuk membuat peta interaktif di web. Mendukung banyak aplikasi geoportal Indonesia.\nKunjungi Proyek →\n\n\nLeaflet\nPustaka JavaScript sumber terbuka terkemuka untuk peta interaktif yang ramah perangkat mobile. Ringan dan sempurna untuk aplikasi pemetaan web.\nKunjungi Proyek →"
-  },
-  {
-    "objectID": "id/projects.html#basis-data-spasial",
-    "href": "id/projects.html#basis-data-spasial",
-    "title": "Proyek",
-    "section": "Basis Data Spasial",
-    "text": "Basis Data Spasial\n\n\nPostGIS\nEkstensi basis data spasial untuk PostgreSQL. Menambahkan dukungan untuk objek geografis sehingga kueri lokasi dapat dijalankan dalam SQL. Standar untuk manajemen data geospasial enterprise.\nKunjungi Proyek →\n\n\nSpatiaLite\nEkstensi spasial untuk SQLite. Basis data spasial yang ringan dan mandiri, ideal untuk aplikasi mobile dan embedded.\nKunjungi Proyek →"
-  },
-  {
-    "objectID": "id/projects.html#manajemen-konten-katalog",
-    "href": "id/projects.html#manajemen-konten-katalog",
-    "title": "Proyek",
-    "section": "Manajemen Konten & Katalog",
-    "text": "Manajemen Konten & Katalog\n\n\nGeoNode\nPlatform berbasis web untuk mengembangkan sistem informasi geospasial dan menyebarkan infrastruktur data spasial. Digunakan oleh beberapa instansi Indonesia untuk berbagi data.\nKunjungi Proyek →\n\n\nGeoNetwork\nAplikasi katalog untuk mengelola sumber daya yang bereferensi spasial. Menyediakan fungsi pengeditan dan pencarian metadata serta mendukung standar OGC.\nKunjungi Proyek →\n\n\npycsw\nImplementasi server OGC CSW yang ditulis dalam Python. Memungkinkan publikasi dan penemuan metadata geospasial melalui standar OGC.\nKunjungi Proyek →"
-  },
-  {
-    "objectID": "id/projects.html#proyek-komunitas",
-    "href": "id/projects.html#proyek-komunitas",
-    "title": "Proyek",
-    "section": "Proyek Komunitas",
-    "text": "Proyek Komunitas\n\n\nOpenStreetMap\nPeta dunia yang bebas dan dapat diedit. Indonesia adalah rumah bagi salah satu komunitas OSM paling aktif di dunia, dengan kontribusi signifikan pada pemetaan kemanusiaan.\nKunjungi Proyek →\n\n\nOSGeoLive\nDVD/USB bootable mandiri dengan aplikasi geospasial sumber terbuka yang telah dikonfigurasi. Sempurna untuk lokakarya dan mencoba perangkat lunak geospasial.\nKunjungi Proyek →"
-  },
-  {
-    "objectID": "id/posts/2026-10-24-foss4g-2026-hiroshima/index.html",
-    "href": "id/posts/2026-10-24-foss4g-2026-hiroshima/index.html",
-    "title": "OSGeo Indonesia di FOSS4G 2026 Hiroshima",
-    "section": "",
-    "text": "Di booth OSGeo, FOSS4G 2026\nFOSS4G 2026, konferensi global tahunan Open Source Geospatial Foundation (OSGeo), berlangsung di Hiroshima, Jepang, pada 30 Agustus – 3 September 2026. Workshop digelar di RCC Cultural Center, sedangkan konferensi utama diadakan di International Conference Center Hiroshima, di kawasan Hiroshima Peace Memorial Park.\nDr. Firman Hadi dari Departemen Teknik Geodesi Universitas Diponegoro hadir mewakili komunitas Indonesia dengan dua tujuan: mempresentasikan penelitian di Academic Track, dan menyampaikan langsung usulan pembentukan chapter resmi OSGeo Indonesia kepada Dewan OSGeo."
-  },
-  {
-    "objectID": "id/posts/2026-10-24-foss4g-2026-hiroshima/index.html#menuju-chapter-resmi-osgeo-indonesia",
-    "href": "id/posts/2026-10-24-foss4g-2026-hiroshima/index.html#menuju-chapter-resmi-osgeo-indonesia",
-    "title": "OSGeo Indonesia di FOSS4G 2026 Hiroshima",
-    "section": "Menuju chapter resmi OSGeo Indonesia",
-    "text": "Menuju chapter resmi OSGeo Indonesia\nMisi utama keberangkatan ini adalah membuka jalur resmi pembentukan chapter Indonesia. Firman berdiskusi langsung dengan dua anggota Dewan OSGeo, Vicky Vergara (pimpinan proyek pgRouting) dan Marco Bernasocchi (Chair QGIS.org, pencipta QField, dan CEO OPENGIS.ch), mengenai langkah-langkah pembentukannya. Vicky Vergara akan membawa usulan ini ke rapat Dewan OSGeo. Sambil menunggu keputusan Dewan, situs osgeo.id ini menjadi wadah komunitas.\n\n“Bertemu langsung dengan Dewan OSGeo adalah langkah penting agar komunitas geospasial open-source Indonesia memiliki wadah resmi di tingkat global.”"
-  },
-  {
-    "objectID": "id/posts/2026-10-24-foss4g-2026-hiroshima/index.html#makalah-academic-track",
-    "href": "id/posts/2026-10-24-foss4g-2026-hiroshima/index.html#makalah-academic-track",
-    "title": "OSGeo Indonesia di FOSS4G 2026 Hiroshima",
-    "section": "Makalah Academic Track",
-    "text": "Makalah Academic Track\n\n\n\nPresentasi di Academic Track, 2 September 2026\n\n\nPada 2 September, Firman mempresentasikan makalah “Open-Source Spatiotemporal Traffic Congestion Analysis at City Scale: A Reproducible Python Pipeline Combining PySAL, OSMnx, and Multilevel Modeling” karya Firman Hadi, Fauzan Abdullah, Yasser Wahyuddin, dan L.M. Sabri.\nPenelitian ini menghasilkan paket Python berlisensi MIT yang memadukan pengumpulan data lalu lintas dari beberapa penyedia, pencocokan segmen jalan berbasis OpenStreetMap dengan identitas segmen yang stabil, analisis modular, dan dekomposisi varians multilevel dalam satu alur kerja yang dapat direproduksi. Paket ini diuji pada 316 juta observasi lalu lintas di Jakarta, Bandung, dan Semarang, dengan tingkat pencocokan segmen 99,8% dari lebih dari 50.000 snapshot, dan seluruh alur kerja berjalan sekitar lima belas menit pada perangkat keras konsumen.\nMakalah ini terbit di The International Archives of the Photogrammetry, Remote Sensing and Spatial Information Sciences, Vol. L-4/W1-2026, hlm. 49–56: doi:10.5194/isprs-archives-L-4-W1-2026-49-2026."
-  },
-  {
-    "objectID": "id/posts/2026-10-24-foss4g-2026-hiroshima/index.html#workshop-dan-keynote",
-    "href": "id/posts/2026-10-24-foss4g-2026-hiroshima/index.html#workshop-dan-keynote",
-    "title": "OSGeo Indonesia di FOSS4G 2026 Hiroshima",
-    "section": "Workshop dan keynote",
-    "text": "Workshop dan keynote\n\nGeoAI dengan City2Graph — workshop oleh Yuta Sato (University of Liverpool) tentang mengubah data geospasial perkotaan menjadi graf dengan GeoPandas, NetworkX, OSMnx, dan City2Graph, lalu mengelompokkan lingkungan kota dengan Graph Neural Network di PyTorch Geometric.\nHow Our Community Was Born — Markus Neteler dan Prof. Venkatesh Raghavan menengok lebih dari 20 tahun sejarah FOSS4G, dilanjutkan paparan Dewan OSGeo tentang arah organisasi ke depan, termasuk peran chapter lokal.\nMemory, Technology, and Peace — Prof. Hidenori Watanave (The University of Tokyo) memaparkan pemanfaatan peta, citra satelit, arsip digital, dan kecerdasan artifisial untuk mewariskan memori perang dan bencana, termasuk melalui Hiroshima Archive.\nSustaining Open Source — Lander Jiménez Ocio (Mondragon University) mengangkat model koperasi Mondragon yang dimiliki para pekerjanya sebagai inspirasi keberlanjutan proyek open-source.\nMapping for a Sustainable World — Dr. Britta Ricker (Utrecht University), dilanjutkan panel bersama UNHCR, UNDP, UN-SPIDER, UNITAR, dan IPA Jepang tentang teknologi geospasial untuk kemanusiaan dan pengurangan risiko bencana.\n\n\n\n\nPembukaan konferensi di Phoenix Hall"
-  },
-  {
-    "objectID": "id/posts/2026-10-24-foss4g-2026-hiroshima/index.html#jejaring-baru",
-    "href": "id/posts/2026-10-24-foss4g-2026-hiroshima/index.html#jejaring-baru",
-    "title": "OSGeo Indonesia di FOSS4G 2026 Hiroshima",
-    "section": "Jejaring baru",
-    "text": "Jejaring baru\nDiskusi di luar sesi resmi membuka sejumlah peluang kolaborasi:\n\nMIERUNE Inc. dan Kartoza — konten pelatihan dan sertifikasi pelatihan QGIS\nAsian Institute of Technology — penelitian mahasiswa doktoral bersama Prof. Sarawut Ninsawat\nNara Medical University — statistik spasial untuk epidemiologi\nLocationMind Inc. — analisis mobilitas penduduk dari data perangkat bergerak\nNils Nolde (maintainer Valhalla) — mesin routing open-source untuk riset kemacetan\nAzukiMap K.K. — model usaha berbasis FOSS4G"
-  },
-  {
-    "objectID": "id/posts/2026-10-24-foss4g-2026-hiroshima/index.html#langkah-selanjutnya",
-    "href": "id/posts/2026-10-24-foss4g-2026-hiroshima/index.html#langkah-selanjutnya",
-    "title": "OSGeo Indonesia di FOSS4G 2026 Hiroshima",
-    "section": "Langkah selanjutnya",
-    "text": "Langkah selanjutnya\n\nMemantau keputusan Dewan OSGeo, menyiapkan dokumen pengajuan chapter, dan terus mengembangkan osgeo.id\nMenyusun materi pelatihan QGIS dan menjajaki sertifikasi bersama Kartoza\nMelanjutkan kolaborasi riset yang dimulai di Hiroshima\nMembawa ilmu yang diperoleh ke perkuliahan SIG, penginderaan jauh, dan analisis spasial\n\nIngin ikut membangun OSGeo Indonesia? Bergabunglah dengan komunitas.\nBaca press release Universitas Diponegoro."
-  },
-  {
-    "objectID": "id/news.html",
-    "href": "id/news.html",
-    "title": "Berita",
-    "section": "",
-    "text": "Berita\nTulisan dari komunitas geospasial sumber terbuka Indonesia\n\n\n\nLaporan acara, tutorial, pembaruan proyek, dan berita komunitas — ditulis oleh anggota chapter. Setiap tulisan mencantumkan nama penulisnya, dan seluruh riwayat penyuntingannya terbuka di GitHub.\nIngin menulis untuk situs ini? Lihat panduan kontribusi. Nama Anda tetap tercantum sebagai penulis, baik pada tulisan itu sendiri maupun dalam riwayat kontributor repositori.\n\n\n\n\n\n\n\n\n   \n    \n    \n      Order By\n      Default\n      \n        Date - Oldest\n      \n      \n        Date - Newest\n      \n      \n        Title\n      \n      \n        Author\n      \n    \n  \n    \n      \n      \n    \n\n\n\n\n\nOSGeo Indonesia di FOSS4G 2026 Hiroshima\n\n\n\nlaporan-acara\n\nfoss4g\n\nkomunitas\n\n\n\nPresentasi makalah, langkah menuju chapter resmi OSGeo Indonesia, dan jejaring baru dari FOSS4G 2026 di Hiroshima, Jepang.\n\n\n\n\n\nOct 24, 2026\n\n\nDr. Firman Hadi\n\n3 min\n\n\n\n\n\n\nWorkshop: Mergin Maps oleh OSGeo.ID di FIT ISI & GEODETA 2026\n\n\n\npengumuman\n\nqgis\n\n\n\nWorkshop praktis Mergin Maps, gratis untuk peserta FIT ISI & GEODETA 2026 — Selasa, 27 Oktober 2026, pukul 13.00 WIB di Semarang.\n\n\n\n\n\nOct 24, 2026\n\n\nOSGeo Indonesia\n\n2 min\n\n\n\n\n\n\nMenulis untuk osgeo.id: situs chapter kini terbuka bagi kontributor\n\n\n\npengumuman\n\nkomunitas\n\n\n\nSitus web kini memiliki bagian Berita. Siapa pun di komunitas dapat mengirim tulisan, tetap tercantum sebagai penulis, dan namanya tercatat dalam riwayat publik situs ini.\n\n\n\n\n\nSep 4, 2026\n\n\nFirman Hadi\n\n2 min\n\n\n\n\nNo matching items"
-  },
-  {
-    "objectID": "id/events.html",
-    "href": "id/events.html",
-    "title": "Acara",
-    "section": "",
-    "text": "Lokakarya, pertemuan, dan konferensi di seluruh Indonesia"
-  },
-  {
-    "objectID": "id/events.html#acara-mendatang",
-    "href": "id/events.html#acara-mendatang",
-    "title": "Acara",
-    "section": "Acara Mendatang",
-    "text": "Acara Mendatang\n\n\n\nOKT 27\n\n\nWorkshop: Mergin Maps oleh OSGeo.ID\nLokasi: Semarang, Indonesia Tanggal: Selasa, 27 Oktober 2026, pukul 13.00 WIB – selesai\nPemetaan lapangan kolaboratif dengan Mergin Maps dan QGIS. Bagian dari FIT ISI & GEODETA 2026 — gratis untuk peserta.\n\n\n\n\nNOV 21\n\n\nLokakarya QGIS — Semarang\nLokasi: Semarang, Indonesia Tanggal: Sabtu, 21 November 2026\nLokakarya QGIS praktik langsung yang diselenggarakan pada pekan PostGIS Day, bersamaan dengan perayaan GIS Day (18 November) dan PostGIS Day (19 November) global. Cocok untuk pemula maupun siapa pun yang ingin beralih dari GIS berbayar ke sumber terbuka.\nInformasi pendaftaran akan diumumkan melalui milis dan grup Telegram kami.\n\n\n\nBelum ada acara yang dijadwalkan saat ini. Lokakarya dan pertemuan baru diumumkan melalui milis dan grup Telegram kami — dan jika Anda ingin menjadi tuan rumah, hubungi kami."
-  },
-  {
-    "objectID": "id/events.html#acara-sebelumnya",
-    "href": "id/events.html#acara-sebelumnya",
-    "title": "Acara",
-    "section": "Acara Sebelumnya",
-    "text": "Acara Sebelumnya\n\n2026\n\nFOSS4G Hiroshima 2026 — Hiroshima, Jepang, 30 Agustus – 3 September (delegasi OSGeo Indonesia)\nMapathon OpenStreetMap — Daring / Berbagai Lokasi, 25 Agustus\nFOSS4G Asia 2026 — Juni\nPertemuan OSGeo Indonesia — Bandung, Mei\nLokakarya QGIS — Jakarta, April\n\n\n\n2025\n\nFOSS4G 2025 — Auckland, Selandia Baru (delegasi OSGeo Indonesia)\nSeri Lokakarya QGIS — Jakarta, Bandung, Surabaya\nPertemuan Tahunan OSGeo Indonesia — Yogyakarta\nMapathon OpenStreetMap Kemanusiaan — Daring, partisipasi nasional\n\n\n\n2024\n\nFOSS4G Asia 2024 — Partisipasi komunitas\nLokakarya Pelatihan GeoNode — Jakarta\nHari Data Terbuka Indonesia — Berbagai kota\nPerayaan Hari GIS Universitas — Universitas mitra di seluruh Indonesia\n\n\n\n2019\n\nMeet up Perdana OSGeo ID — 4 Oktober 2019, pertemuan komunitas pertama chapter"
-  },
-  {
-    "objectID": "id/events.html#selenggarakan-acara",
-    "href": "id/events.html#selenggarakan-acara",
-    "title": "Acara",
-    "section": "Selenggarakan Acara",
-    "text": "Selenggarakan Acara\nTertarik menyelenggarakan acara OSGeo Indonesia di kota atau institusi Anda? Kami menyediakan:\n\nMateri dan kurikulum lokakarya\nKoneksi pembicara dan pelatih\nPromosi melalui saluran komunitas kami\nBranding dan dukungan OSGeo\n\nHubungi kami untuk mendiskusikan penyelenggaraan acara."
-  },
-  {
-    "objectID": "id/community.html",
-    "href": "id/community.html",
-    "title": "Komunitas",
-    "section": "",
-    "text": "Bergabunglah dengan komunitas geospasial sumber terbuka Indonesia"
-  },
-  {
-    "objectID": "id/community.html#selamat-datang-di-osgeo-indonesia",
-    "href": "id/community.html#selamat-datang-di-osgeo-indonesia",
-    "title": "Komunitas",
-    "section": "Selamat Datang di OSGeo Indonesia",
-    "text": "Selamat Datang di OSGeo Indonesia\nKomunitas OSGeo Indonesia menyatukan para profesional geospasial, pengembang, peneliti, mahasiswa, dan peminat dari seluruh kepulauan Indonesia. Baik Anda seorang ahli GIS berpengalaman maupun baru memulai, ada tempat untuk Anda di sini."
-  },
-  {
-    "objectID": "id/community.html#cara-bergabung",
-    "href": "id/community.html#cara-bergabung",
-    "title": "Komunitas",
-    "section": "Cara Bergabung",
-    "text": "Cara Bergabung\n\n\n\n💬\n\n\nBergabung dalam Diskusi\nTerhubung dengan sesama anggota komunitas di milis indonesia dan grup Telegram kami. Berbagi pengetahuan, bertanya, dan berkolaborasi dalam proyek.\n\n\n\n\n🗓️\n\n\nHadiri Acara\nBergabunglah dalam lokakarya, pertemuan, dan konferensi kami yang diadakan di seluruh Indonesia. Dari tutorial pemula hingga sesi teknis lanjutan.\n\n\n\n\n💻\n\n\nKontribusi Kode\nBantu tingkatkan proyek geospasial sumber terbuka. Baik itu memperbaiki bug, menambah fitur, menulis dokumentasi, atau menerjemahkan — setiap kontribusi berarti.\n\n\n\n\n🗺️\n\n\nPetakan Bersama Kami\nBergabunglah dalam kegiatan pemetaan OpenStreetMap dan acara pemetaan kemanusiaan. Bantu tingkatkan peta Indonesia.\n\n\n\n\n🎓\n\n\nGeo for All\nInisiatif akademik kami menghubungkan universitas di seluruh Indonesia untuk mempromosikan pendidikan dan penelitian geospasial sumber terbuka.\n\n\n\n\n📢\n\n\nSebarkan Informasi\nBantu promosikan teknologi geospasial sumber terbuka di organisasi, komunitas, atau universitas Anda."
-  },
-  {
-    "objectID": "id/community.html#kanal-komunitas",
-    "href": "id/community.html#kanal-komunitas",
-    "title": "Komunitas",
-    "section": "Kanal Komunitas",
-    "text": "Kanal Komunitas\nSemua kanal yang digunakan chapter bersifat terbuka dan publik — pilih yang paling sesuai untuk Anda:\n\n\n\nKanal\nKegunaan\nTautan\n\n\n\n\nMilis\nPengumuman resmi dan diskusi panjang\nlists.osgeo.org/mailman/listinfo/indonesia\n\n\nTelegram\nTanya jawab harian dan bantuan cepat\nt.me/osgeoid\n\n\nWiki\nDokumentasi chapter, notulen, dan riwayat\nwiki.osgeo.org/wiki/OSGeoID\n\n\nGitHub\nKode, data, dan situs web ini\ngithub.com/osgeoid\n\n\nTwitter/X\nBerita dan pengumuman acara\n@osgeoid\n\n\n\nMilis dikelola di infrastruktur milik OSGeo dan menjadi kanal resmi untuk urusan chapter. Anggota baru disarankan berlangganan di sana terlebih dahulu."
-  },
-  {
-    "objectID": "id/community.html#komunitas-regional",
-    "href": "id/community.html#komunitas-regional",
-    "title": "Komunitas",
-    "section": "Komunitas Regional",
-    "text": "Komunitas Regional\nKomunitas geospasial sumber terbuka Indonesia tersebar di seluruh Nusantara. Kami memiliki anggota dan kontributor aktif di kota-kota besar termasuk:\n\nJakarta — Instansi pemerintah, LSM, dan sektor swasta\nBandung — Kelompok penelitian universitas dan komunitas teknologi\nYogyakarta — Institusi akademik dan komunitas pemetaan\nSurabaya — Pemerintah daerah dan organisasi pembangunan\nMakassar — Pusat geospasial Indonesia Timur\nDenpasar — Pemetaan pariwisata dan lingkungan\nMedan — Komunitas regional Sumatera"
-  },
-  {
-    "objectID": "id/community.html#universitas",
-    "href": "id/community.html#universitas",
-    "title": "Komunitas",
-    "section": "Universitas",
-    "text": "Universitas\nMitra akademik yang memajukan pendidikan dan penelitian geospasial sumber terbuka di seluruh Indonesia:\n\nDepartemen Teknik Geodesi, Universitas Diponegoro — Semarang Narahubung: Dr. Firman Hadi, S.Si., M.T."
-  },
-  {
-    "objectID": "id/community.html#inisiatif-osgeo",
-    "href": "id/community.html#inisiatif-osgeo",
-    "title": "Komunitas",
-    "section": "Inisiatif OSGeo",
-    "text": "Inisiatif OSGeo\n\nFOSS4G\nKonferensi global untuk Perangkat Lunak Bebas dan Sumber Terbuka untuk Geospasial. Anggota OSGeo Indonesia secara aktif berpartisipasi dan mempresentasikan di acara FOSS4G dan FOSS4G Asia.\n\n\nGoogle Summer of Code (GSoC)\nOSGeo berpartisipasi sebagai organisasi mentor di GSoC. Mahasiswa Indonesia dapat berkontribusi pada proyek geospasial sumber terbuka dengan bimbingan dari komunitas global.\n\n\nGeo for All\nInisiatif untuk membuat pendidikan dan kesempatan geospasial dapat diakses oleh semua. Kami bermitra dengan universitas Indonesia untuk mengintegrasikan perangkat geospasial sumber terbuka ke dalam kurikulum.\n\n\nOSGeoLive\nDVD/USB bootable mandiri dengan perangkat lunak geospasial sumber terbuka yang telah dikonfigurasi. Kami menggunakannya secara ekstensif dalam lokakarya di seluruh Indonesia."
-  },
-  {
-    "objectID": "id/community.html#kode-etik",
-    "href": "id/community.html#kode-etik",
-    "title": "Komunitas",
-    "section": "Kode Etik",
-    "text": "Kode Etik\nSemua kegiatan komunitas OSGeo Indonesia mengikuti Kode Etik OSGeo. Kami berkomitmen untuk menyediakan lingkungan yang ramah dan inklusif bagi semua orang, tanpa memandang gender, identitas gender, orientasi seksual, disabilitas, penampilan fisik, ukuran tubuh, ras, etnis, usia, agama, atau kebangsaan."
-  },
-  {
-    "objectID": "events.html",
-    "href": "events.html",
-    "title": "Events",
-    "section": "",
-    "text": "Workshops, meetups, and conferences across Indonesia"
-  },
-  {
-    "objectID": "events.html#upcoming-events",
-    "href": "events.html#upcoming-events",
-    "title": "Events",
-    "section": "Upcoming Events",
-    "text": "Upcoming Events\n\n\n\nOCT 27\n\n\nWorkshop: Mergin Maps by OSGeo.ID\nLocation: Semarang, Indonesia Date: Tuesday, 27 October 2026, 13:00 WIB onwards\nHands-on collaborative field mapping with Mergin Maps and QGIS. Part of FIT ISI & GEODETA 2026 — free for participants.\n\n\n\n\nNOV 21\n\n\nQGIS Workshop — Semarang\nLocation: Semarang, Indonesia Date: Saturday, 21 November 2026\nA hands-on QGIS workshop held during PostGIS Day week, alongside the global GIS Day (18 November) and PostGIS Day (19 November) celebrations. Suitable for newcomers and for anyone wanting to move from proprietary GIS to open source.\nRegistration details will be announced on our mailing list and Telegram group.\n\n\n\nNo events are scheduled at the moment. New workshops and meetups are announced on our mailing list and Telegram group — and if you would like to host one, get in touch."
-  },
-  {
-    "objectID": "events.html#past-events",
-    "href": "events.html#past-events",
-    "title": "Events",
-    "section": "Past Events",
-    "text": "Past Events\n\n2026\n\nFOSS4G Hiroshima 2026 — Hiroshima, Japan, 30 August – 3 September (OSGeo Indonesia delegation)\nOpenStreetMap Mapathon — Online / Multiple Locations, 25 August\nFOSS4G Asia 2026 — June\nOSGeo Indonesia Meetup — Bandung, May\nQGIS Workshop — Jakarta, April\n\n\n\n2025\n\nFOSS4G 2025 — Auckland, New Zealand (OSGeo Indonesia delegation)\nQGIS Workshop Series — Jakarta, Bandung, Surabaya\nOSGeo Indonesia Annual Meetup — Yogyakarta\nHumanitarian OpenStreetMap Mapathon — Online, nationwide participation\n\n\n\n2024\n\nFOSS4G Asia 2024 — Community participation\nGeoNode Training Workshop — Jakarta\nOpen Data Day Indonesia — Multiple cities\nUniversity GIS Day Celebrations — Partner universities across Indonesia\n\n\n\n2019\n\nMeet up Perdana OSGeo ID — 4 October 2019, the chapter’s first community meetup"
-  },
-  {
-    "objectID": "events.html#host-an-event",
-    "href": "events.html#host-an-event",
-    "title": "Events",
-    "section": "Host an Event",
-    "text": "Host an Event\nInterested in hosting an OSGeo Indonesia event in your city or institution? We provide:\n\nWorkshop materials and curricula\nSpeaker and trainer connections\nPromotion through our community channels\nOSGeo branding and support\n\nContact us to discuss hosting an event."
-  },
-  {
-    "objectID": "community.html",
-    "href": "community.html",
-    "title": "Community",
-    "section": "",
-    "text": "Join the Indonesian open source geospatial community"
-  },
-  {
-    "objectID": "community.html#welcome-to-osgeo-indonesia",
-    "href": "community.html#welcome-to-osgeo-indonesia",
-    "title": "Community",
-    "section": "Welcome to OSGeo Indonesia",
-    "text": "Welcome to OSGeo Indonesia\nThe OSGeo Indonesia community brings together geospatial professionals, developers, researchers, students, and enthusiasts from across the Indonesian archipelago. Whether you’re a seasoned GIS expert or just getting started, there’s a place for you here."
-  },
-  {
-    "objectID": "community.html#how-to-get-involved",
-    "href": "community.html#how-to-get-involved",
-    "title": "Community",
-    "section": "How to Get Involved",
-    "text": "How to Get Involved\n\n\n\n💬\n\n\nJoin the Discussion\nConnect with fellow community members on the indonesia mailing list and our Telegram group. Share knowledge, ask questions, and collaborate on projects.\n\n\n\n\n🗓️\n\n\nAttend Events\nJoin our workshops, meetups, and conferences held across Indonesia. From beginner tutorials to advanced technical sessions.\n\n\n\n\n💻\n\n\nContribute Code\nHelp improve open source geospatial projects. Whether it’s fixing bugs, adding features, writing documentation, or translating — every contribution matters.\n\n\n\n\n🗺️\n\n\nMap with Us\nJoin OpenStreetMap mapping activities and humanitarian mapping events. Help improve the map of Indonesia.\n\n\n\n\n🎓\n\n\nGeo for All\nOur academic initiative connects universities across Indonesia to promote open source geospatial education and research.\n\n\n\n\n📢\n\n\nSpread the Word\nHelp promote open source geospatial technologies in your organization, community, or university."
-  },
-  {
-    "objectID": "community.html#community-channels",
-    "href": "community.html#community-channels",
-    "title": "Community",
-    "section": "Community Channels",
-    "text": "Community Channels\nEverything the chapter runs on is open and public — pick whichever suits you:\n\n\n\nChannel\nWhat it’s for\nWhere\n\n\n\n\nMailing list\nOfficial announcements and longer discussions\nlists.osgeo.org/mailman/listinfo/indonesia\n\n\nTelegram\nDay-to-day questions and quick help\nt.me/osgeoid\n\n\nWiki\nChapter documentation, meeting notes, and history\nwiki.osgeo.org/wiki/OSGeoID\n\n\nGitHub\nCode, data, and this website\ngithub.com/osgeoid\n\n\nTwitter/X\nNews and event announcements\n@osgeoid\n\n\n\nThe mailing list is hosted on OSGeo’s own infrastructure and is the channel of record for chapter business. New members are encouraged to subscribe there first."
-  },
-  {
-    "objectID": "community.html#regional-communities",
-    "href": "community.html#regional-communities",
-    "title": "Community",
-    "section": "Regional Communities",
-    "text": "Regional Communities\nIndonesia’s geospatial open source community spans the entire archipelago. We have active members and contributors in major cities including:\n\nJakarta — Government agencies, NGOs, and the private sector\nBandung — University research groups and tech communities\nYogyakarta — Academic institutions and mapping communities\nSurabaya — Regional government and development organizations\nMakassar — Eastern Indonesia geospatial hub\nDenpasar — Tourism and environmental mapping\nMedan — Sumatra regional community"
-  },
-  {
-    "objectID": "community.html#universities",
-    "href": "community.html#universities",
-    "title": "Community",
-    "section": "Universities",
-    "text": "Universities\nAcademic partners advancing open source geospatial education and research across Indonesia:\n\nDepartment of Geodetic Engineering, Universitas Diponegoro — Semarang Contact person: Dr. Firman Hadi, S.Si., M.T."
-  },
-  {
-    "objectID": "community.html#osgeo-initiatives",
-    "href": "community.html#osgeo-initiatives",
-    "title": "Community",
-    "section": "OSGeo Initiatives",
-    "text": "OSGeo Initiatives\n\nFOSS4G\nThe global conference for Free and Open Source Software for Geospatial. OSGeo Indonesia members actively participate and present at FOSS4G and FOSS4G Asia events.\n\n\nGoogle Summer of Code (GSoC)\nOSGeo participates as a mentoring organization in GSoC. Indonesian students can contribute to geospatial open source projects with mentorship from the global community.\n\n\nGeo for All\nAn initiative to make geospatial education and opportunities accessible to all. We partner with Indonesian universities to integrate open source geospatial tools into curricula.\n\n\nOSGeoLive\nA self-contained bootable DVD/USB with pre-configured open source geospatial software. We use this extensively in workshops across Indonesia."
-  },
-  {
-    "objectID": "community.html#code-of-conduct",
-    "href": "community.html#code-of-conduct",
-    "title": "Community",
-    "section": "Code of Conduct",
-    "text": "Code of Conduct\nAll OSGeo Indonesia community activities follow the OSGeo Code of Conduct. We are committed to providing a welcoming and inclusive environment for everyone, regardless of gender, gender identity, sexual orientation, disability, physical appearance, body size, race, ethnicity, age, religion, or nationality."
-  },
-  {
-    "objectID": "about.html",
-    "href": "about.html",
-    "title": "About OSGeo Indonesia",
-    "section": "",
-    "text": "Our mission, vision, and the people behind the local chapter."
-  },
-  {
-    "objectID": "about.html#our-mission",
-    "href": "about.html#our-mission",
-    "title": "About OSGeo Indonesia",
-    "section": "Our Mission",
-    "text": "Our Mission\nOSGeo Indonesia is the official Indonesian local chapter of the Open Source Geospatial Foundation (OSGeo). We are dedicated to fostering the adoption and development of open source geospatial technologies throughout Indonesia.\nAs the world’s largest archipelagic nation with over 17,000 islands, Indonesia faces unique geospatial challenges — from disaster management and environmental monitoring to urban planning and maritime governance. Open source geospatial tools provide accessible, powerful, and adaptable solutions for these challenges."
-  },
-  {
-    "objectID": "about.html#our-vision",
-    "href": "about.html#our-vision",
-    "title": "About OSGeo Indonesia",
-    "section": "Our Vision",
-    "text": "Our Vision\n\nPromote open source geospatial software and open data across Indonesian institutions\nSupport the development and localization of geospatial tools for Indonesian users\nConnect geospatial professionals, researchers, and students across the archipelago\nEducate the next generation of geospatial professionals through open source tools\nAdvocate for open standards and open data policies in Indonesia’s geospatial infrastructure"
-  },
-  {
-    "objectID": "about.html#about-osgeo",
-    "href": "about.html#about-osgeo",
-    "title": "About OSGeo Indonesia",
-    "section": "About OSGeo",
-    "text": "About OSGeo\nThe Open Source Geospatial Foundation (OSGeo) is a not-for-profit organization whose mission is to foster global adoption of open geospatial technology by being an inclusive software foundation devoted to an open philosophy and participatory community-driven development.\nOSGeo serves as an umbrella organization for over 40 open source geospatial projects, including QGIS, GDAL, PostGIS, GeoServer, and many more. Through its local chapters worldwide, OSGeo promotes community building and open source advocacy at the regional level."
-  },
-  {
-    "objectID": "about.html#history",
-    "href": "about.html#history",
-    "title": "About OSGeo Indonesia",
-    "section": "History",
-    "text": "History\nOSGeo Indonesia was established to bring together the growing community of open source geospatial users and developers in Indonesia. With the rapid growth of GIS adoption in Indonesian government agencies, universities, and private sector organizations, there is an increasing need for accessible, cost-effective, and powerful geospatial tools.\nOur chapter has been actively involved in:\n\nOrganizing QGIS and open source GIS workshops across major Indonesian cities\nParticipating in FOSS4G and FOSS4G Asia conferences\nContributing to OpenStreetMap Indonesia’s humanitarian mapping efforts\nSupporting the Indonesian geospatial data infrastructure through open standards\nCollaborating with universities through the Geo for All initiative"
-  },
-  {
-    "objectID": "about.html#affiliation",
-    "href": "about.html#affiliation",
-    "title": "About OSGeo Indonesia",
-    "section": "Affiliation",
-    "text": "Affiliation\nOSGeo Indonesia operates as an official local chapter of the Open Source Geospatial Foundation. We follow the OSGeo Charter and Code of Conduct in all our activities."
-  },
-  {
-    "objectID": "contact.html",
-    "href": "contact.html",
-    "title": "Contact",
-    "section": "",
-    "text": "Get in touch with OSGeo Indonesia"
-  },
-  {
-    "objectID": "contact.html#connect-with-us",
-    "href": "contact.html#connect-with-us",
-    "title": "Contact",
-    "section": "Connect With Us",
-    "text": "Connect With Us\nWe’d love to hear from you! Whether you have questions about open source geospatial tools, want to get involved with the community, or are interested in partnering with us, feel free to reach out.\n\n\n\n📧\n\n\nEmail\nFor general inquiries and information:\ninfo@osgeo.id\n\n\n\n\n🌐\n\n\nWebsite\nVisit our GitHub repository and website:\nosgeo.id\n\n\n\n\n🐦\n\n\nSocial Media\nFollow us for updates and news:\n@osgeoid\n\n\n\n\n💬\n\n\nTelegram\nChat with the community day to day:\nt.me/osgeoid\n\n\n\n\n📖\n\n\nWiki\nChapter documentation on the OSGeo wiki:\nwiki.osgeo.org/wiki/OSGeoID\n\n\n\n\n💻\n\n\nGitHub\nOur code, data, and this website:\ngithub.com/osgeoid"
-  },
-  {
-    "objectID": "contact.html#mailing-list",
-    "href": "contact.html#mailing-list",
-    "title": "Contact",
-    "section": "Mailing List",
-    "text": "Mailing List\nOur mailing list is hosted by OSGeo and is the chapter’s official discussion channel.\nSubscribe to the indonesia mailing list\nAnyone can join — subscription is free and open. We send regular updates about:\n\nUpcoming workshops and training events\nCommunity meetups and conferences\nOpen source geospatial news relevant to Indonesia\nJob opportunities and collaborations\n\nArchives of past discussions are available at lists.osgeo.org/pipermail/indonesia."
-  },
-  {
-    "objectID": "contact.html#for-organizations",
-    "href": "contact.html#for-organizations",
-    "title": "Contact",
-    "section": "For Organizations",
-    "text": "For Organizations\n\nPartnership Opportunities\nOSGeo Indonesia welcomes partnerships with:\n\nGovernment agencies — Adopt open source geospatial tools for spatial data infrastructure\nUniversities — Integrate open source GIS into curricula through Geo for All\nNGOs — Leverage open source tools for development and humanitarian projects\nPrivate sector — Discover cost-effective, powerful geospatial solutions\n\n\n\nSponsorship\nSupport the open source geospatial community in Indonesia. Sponsors help us organize workshops, meetups, and conferences that build geospatial capacity across the archipelago."
-  },
-  {
-    "objectID": "contact.html#become-a-member",
-    "href": "contact.html#become-a-member",
-    "title": "Contact",
-    "section": "Become a Member",
-    "text": "Become a Member\nJoining OSGeo Indonesia is free and open to everyone. As a member you can:\n\nParticipate in community events and workshops\nNetwork with geospatial professionals across Indonesia\nContribute to open source geospatial projects\nAccess training materials and resources\nVote in chapter elections"
-  },
-  {
-    "objectID": "id/about.html",
-    "href": "id/about.html",
-    "title": "Tentang OSGeo Indonesia",
-    "section": "",
-    "text": "Misi, visi, dan orang-orang di balik chapter lokal ini."
-  },
-  {
-    "objectID": "id/about.html#misi-kami",
-    "href": "id/about.html#misi-kami",
-    "title": "Tentang OSGeo Indonesia",
-    "section": "Misi Kami",
-    "text": "Misi Kami\nOSGeo Indonesia adalah chapter lokal resmi Indonesia dari Open Source Geospatial Foundation (OSGeo). Kami berdedikasi untuk mendorong adopsi dan pengembangan teknologi geospasial sumber terbuka di seluruh Indonesia.\nSebagai negara kepulauan terbesar di dunia dengan lebih dari 17.000 pulau, Indonesia menghadapi tantangan geospasial yang unik — mulai dari manajemen bencana dan pemantauan lingkungan hingga perencanaan kota dan tata kelola maritim. Perangkat geospasial sumber terbuka menyediakan solusi yang mudah diakses, andal, dan dapat disesuaikan untuk tantangan-tantangan ini."
-  },
-  {
-    "objectID": "id/about.html#visi-kami",
-    "href": "id/about.html#visi-kami",
-    "title": "Tentang OSGeo Indonesia",
-    "section": "Visi Kami",
-    "text": "Visi Kami\n\nMempromosikan perangkat lunak geospasial sumber terbuka dan data terbuka di seluruh institusi Indonesia\nMendukung pengembangan dan lokalisasi perangkat geospasial untuk pengguna Indonesia\nMenghubungkan para profesional geospasial, peneliti, dan mahasiswa di seluruh Nusantara\nMendidik generasi penerus profesional geospasial melalui perangkat sumber terbuka\nMengadvokasi standar terbuka dan kebijakan data terbuka dalam infrastruktur geospasial Indonesia"
-  },
-  {
-    "objectID": "id/about.html#tentang-osgeo",
-    "href": "id/about.html#tentang-osgeo",
-    "title": "Tentang OSGeo Indonesia",
-    "section": "Tentang OSGeo",
-    "text": "Tentang OSGeo\nOpen Source Geospatial Foundation (OSGeo) adalah organisasi nirlaba yang misinya mendorong adopsi global teknologi geospasial terbuka dengan menjadi yayasan perangkat lunak inklusif yang mengabdi pada filosofi terbuka dan pengembangan berbasis komunitas partisipatif.\nOSGeo berperan sebagai organisasi payung untuk lebih dari 40 proyek geospasial sumber terbuka, termasuk QGIS, GDAL, PostGIS, GeoServer, dan banyak lagi. Melalui chapter lokalnya di seluruh dunia, OSGeo mempromosikan pembangunan komunitas dan advokasi sumber terbuka di tingkat regional."
-  },
-  {
-    "objectID": "id/about.html#sejarah",
-    "href": "id/about.html#sejarah",
-    "title": "Tentang OSGeo Indonesia",
-    "section": "Sejarah",
-    "text": "Sejarah\nOSGeo Indonesia didirikan untuk menyatukan komunitas pengguna dan pengembang geospasial sumber terbuka yang terus berkembang di Indonesia. Dengan pesatnya pertumbuhan adopsi GIS di instansi pemerintah, universitas, dan organisasi sektor swasta Indonesia, kebutuhan akan perangkat geospasial yang mudah diakses, hemat biaya, dan andal semakin meningkat.\nChapter kami telah aktif terlibat dalam:\n\nMenyelenggarakan lokakarya QGIS dan GIS sumber terbuka di berbagai kota besar Indonesia\nBerpartisipasi dalam konferensi FOSS4G dan FOSS4G Asia\nBerkontribusi pada upaya pemetaan kemanusiaan OpenStreetMap Indonesia\nMendukung infrastruktur data geospasial Indonesia melalui standar terbuka\nBerkolaborasi dengan universitas melalui inisiatif Geo for All"
-  },
-  {
-    "objectID": "id/about.html#afiliasi",
-    "href": "id/about.html#afiliasi",
-    "title": "Tentang OSGeo Indonesia",
-    "section": "Afiliasi",
-    "text": "Afiliasi\nOSGeo Indonesia beroperasi sebagai chapter lokal resmi dari Open Source Geospatial Foundation. Kami mengikuti Piagam OSGeo dan Kode Etik dalam semua kegiatan kami."
-  },
-  {
-    "objectID": "id/contact.html",
-    "href": "id/contact.html",
-    "title": "Kontak",
-    "section": "",
-    "text": "Terhubung dengan OSGeo Indonesia"
-  },
-  {
-    "objectID": "id/contact.html#terhubung-dengan-kami",
-    "href": "id/contact.html#terhubung-dengan-kami",
-    "title": "Kontak",
-    "section": "Terhubung Dengan Kami",
-    "text": "Terhubung Dengan Kami\nKami senang mendengar dari Anda! Baik Anda memiliki pertanyaan tentang perangkat geospasial sumber terbuka, ingin bergabung dengan komunitas, atau tertarik bermitra dengan kami, jangan ragu untuk menghubungi.\n\n\n\n📧\n\n\nEmail\nUntuk pertanyaan umum dan informasi:\ninfo@osgeo.id\n\n\n\n\n🌐\n\n\nSitus Web\nKunjungi repositori GitHub dan situs web kami:\nosgeo.id\n\n\n\n\n🐦\n\n\nMedia Sosial\nIkuti kami untuk pembaruan dan berita:\n@osgeoid\n\n\n\n\n💬\n\n\nTelegram\nBerbincang dengan komunitas sehari-hari:\nt.me/osgeoid\n\n\n\n\n📖\n\n\nWiki\nDokumentasi chapter di wiki OSGeo:\nwiki.osgeo.org/wiki/OSGeoID\n\n\n\n\n💻\n\n\nGitHub\nKode, data, dan situs web ini:\ngithub.com/osgeoid"
-  },
-  {
-    "objectID": "id/contact.html#milis",
-    "href": "id/contact.html#milis",
-    "title": "Kontak",
-    "section": "Milis",
-    "text": "Milis\nMilis kami dikelola oleh OSGeo dan menjadi kanal diskusi resmi chapter.\nBerlangganan milis indonesia\nSiapa pun dapat bergabung — berlangganan gratis dan terbuka untuk umum. Kami mengirimkan pembaruan rutin tentang:\n\nLokakarya dan acara pelatihan mendatang\nPertemuan komunitas dan konferensi\nBerita geospasial sumber terbuka yang relevan dengan Indonesia\nPeluang kerja dan kolaborasi\n\nArsip diskusi sebelumnya tersedia di lists.osgeo.org/pipermail/indonesia."
-  },
-  {
-    "objectID": "id/contact.html#untuk-organisasi",
-    "href": "id/contact.html#untuk-organisasi",
-    "title": "Kontak",
-    "section": "Untuk Organisasi",
-    "text": "Untuk Organisasi\n\nPeluang Kemitraan\nOSGeo Indonesia menyambut kemitraan dengan:\n\nInstansi pemerintah — Adopsi perangkat geospasial sumber terbuka untuk infrastruktur data spasial\nUniversitas — Integrasikan GIS sumber terbuka ke dalam kurikulum melalui Geo for All\nLSM — Manfaatkan perangkat sumber terbuka untuk proyek pembangunan dan kemanusiaan\nSektor swasta — Temukan solusi geospasial yang hemat biaya dan andal\n\n\n\nSponsorship\nDukung komunitas geospasial sumber terbuka di Indonesia. Sponsor membantu kami menyelenggarakan lokakarya, pertemuan, dan konferensi yang membangun kapasitas geospasial di seluruh Nusantara."
-  },
-  {
-    "objectID": "id/contact.html#menjadi-anggota",
-    "href": "id/contact.html#menjadi-anggota",
-    "title": "Kontak",
-    "section": "Menjadi Anggota",
-    "text": "Menjadi Anggota\nBergabung dengan OSGeo Indonesia gratis dan terbuka untuk semua orang. Sebagai anggota Anda dapat:\n\nBerpartisipasi dalam acara dan lokakarya komunitas\nBerjejaring dengan profesional geospasial di seluruh Indonesia\nBerkontribusi pada proyek geospasial sumber terbuka\nMengakses materi dan sumber daya pelatihan\nMemberikan suara dalam pemilihan chapter"
-  },
-  {
-    "objectID": "id/index.html",
-    "href": "id/index.html",
-    "title": "OSGeo Indonesia",
-    "section": "",
-    "text": "Kompas Geospasial Sumber Terbuka Anda di Indonesia\n\nMemberdayakan komunitas geospasial Indonesia melalui perangkat lunak sumber terbuka, data terbuka, dan pendidikan terbuka.\nJelajahi Proyek Gabung Komunitas"
-  },
-  {
-    "objectID": "id/index.html#ayo-bergabung",
-    "href": "id/index.html#ayo-bergabung",
-    "title": "OSGeo Indonesia",
-    "section": "Ayo Bergabung",
-    "text": "Ayo Bergabung\nBaik Anda seorang pengembang, peneliti, mahasiswa, atau peminat pemetaan — ada tempat untuk Anda di komunitas OSGeo Indonesia.\nGabung Komunitas Hubungi Kami"
-  },
-  {
-    "objectID": "id/posts/2026-09-04-kontribusi-situs/index.html",
-    "href": "id/posts/2026-09-04-kontribusi-situs/index.html",
-    "title": "Menulis untuk osgeo.id: situs chapter kini terbuka bagi kontributor",
-    "section": "",
-    "text": "Situs web OSGeo Indonesia kini memiliki bagian Berita, dan terbuka bagi siapa pun di komunitas.\nSelama ini situs ini hanya berisi halaman statis yang disunting oleh satu dua orang saja. Itu cukup untuk halaman seperti Tentang dan Kontak yang jarang berubah, tetapi tidak menyediakan tempat bagi hal-hal yang sebenarnya dihasilkan komunitas — laporan lokakarya, tutorial, catatan dari kegiatan pemetaan, atau laporan dari konferensi yang dihadiri seseorang."
-  },
-  {
-    "objectID": "id/posts/2026-09-04-kontribusi-situs/index.html#apa-yang-dapat-anda-tulis",
-    "href": "id/posts/2026-09-04-kontribusi-situs/index.html#apa-yang-dapat-anda-tulis",
-    "title": "Menulis untuk osgeo.id: situs chapter kini terbuka bagi kontributor",
-    "section": "Apa yang dapat Anda tulis",
-    "text": "Apa yang dapat Anda tulis\nApa pun yang bermanfaat bagi komunitas geospasial sumber terbuka Indonesia:\n\nLaporan acara — apa yang terjadi pada pertemuan, lokakarya, atau mapathon\nTutorial — bagaimana Anda menyelesaikan sesuatu di QGIS, PostGIS, GeoServer, GRASS\nPembaruan proyek — perkembangan sesuatu yang sedang Anda bangun atau petakan\nCatatan konferensi — hal penting dari FOSS4G atau FOSS4G Asia\nBerita komunitas — kelompok lokal baru, atau universitas yang mulai mengadopsi GIS sumber terbuka\n\nBahasa Indonesia maupun Inggris sama-sama diterima. Tulislah dalam bahasa yang lebih dahulu terlintas — satu tulisan yang baik dalam satu bahasa lebih berharga daripada tulisan yang ragu-ragu dalam dua bahasa."
-  },
-  {
-    "objectID": "id/posts/2026-09-04-kontribusi-situs/index.html#nama-anda-tetap-tercantum",
-    "href": "id/posts/2026-09-04-kontribusi-situs/index.html#nama-anda-tetap-tercantum",
-    "title": "Menulis untuk osgeo.id: situs chapter kini terbuka bagi kontributor",
-    "section": "Nama Anda tetap tercantum",
-    "text": "Nama Anda tetap tercantum\nSetiap tulisan memuat kolom author, dan nama Anda akan muncul:\n\npada tulisan itu sendiri, di bawah judul\npada daftar Berita, di samping tanggal\ndalam riwayat commit repositori, melekat secara permanen pada akun GitHub Anda\n\nSetiap halaman di situs ini juga memiliki tautan Edit this page, View source, dan Report an issue di bilah sisi. Tautan tersebut menuju berkas yang bersangkutan di GitHub, sehingga siapa pun yang membaca dapat melihat siapa penulisnya, siapa yang mengubahnya, dan apa saja perubahannya. Tidak ada yang anonim, dan tidak ada yang disembunyikan."
-  },
-  {
-    "objectID": "id/posts/2026-09-04-kontribusi-situs/index.html#cara-mengirim-tulisan",
-    "href": "id/posts/2026-09-04-kontribusi-situs/index.html#cara-mengirim-tulisan",
-    "title": "Menulis untuk osgeo.id: situs chapter kini terbuka bagi kontributor",
-    "section": "Cara mengirim tulisan",
-    "text": "Cara mengirim tulisan\nPanduan lengkap ada di CONTRIBUTING.md, tetapi ringkasnya:\n\nFork osgeoid/osgeoid.github.io\nBuat id/posts/YYYY-MM-DD-judul-anda/index.qmd\nIsi front matter — title, description, author, date, categories\nTulis isinya dalam Markdown, letakkan gambar di folder yang sama\nBuka pull request\n\nJika Anda belum terbiasa dengan git, itu sama sekali bukan masalah. Tulis saja dengan perangkat yang biasa Anda pakai, lalu kirimkan ke milis atau grup Telegram — akan ada yang membantu memasukkannya, dan nama Anda tetap tercantum sebagai penulis."
-  },
-  {
-    "objectID": "id/posts/2026-09-04-kontribusi-situs/index.html#mengapa-memakai-alur-kerja-git",
-    "href": "id/posts/2026-09-04-kontribusi-situs/index.html#mengapa-memakai-alur-kerja-git",
-    "title": "Menulis untuk osgeo.id: situs chapter kini terbuka bagi kontributor",
-    "section": "Mengapa memakai alur kerja git",
-    "text": "Mengapa memakai alur kerja git\nKarena dengan begitu kepenulisan menjadi nyata, bukan sekadar pernyataan. Riwayat commit adalah catatannya: menunjukkan siapa menulis apa, kapan, dan apa yang berubah sejak saat itu. Itulah cara kerja proyek geospasial sumber terbuka pada umumnya, dan rasanya pantas jika situs chapter ini bekerja dengan cara yang sama.\nKami menantikan tulisan Anda."
-  },
-  {
     "objectID": "id/posts/2026-10-24-workshop-mergin-maps/index.html",
     "href": "id/posts/2026-10-24-workshop-mergin-maps/index.html",
     "title": "Workshop: Mergin Maps oleh OSGeo.ID di FIT ISI & GEODETA 2026",
@@ -585,7 +18,7 @@
     "href": "id/posts/2026-10-24-workshop-mergin-maps/index.html#tentang-mergin-maps",
     "title": "Workshop: Mergin Maps oleh OSGeo.ID di FIT ISI & GEODETA 2026",
     "section": "Tentang Mergin Maps",
-    "text": "Tentang Mergin Maps\nMergin Maps adalah platform pengumpulan data lapangan sumber terbuka yang dibangun di atas QGIS. Anda merancang proyek di QGIS, menyinkronkannya ke cloud, lalu mengumpulkan data di lapangan dengan aplikasi seluler Mergin Maps di Android atau iOS. Perubahan dari setiap anggota tim tersinkron otomatis, sehingga seluruh tim bekerja dengan peta yang sama dan selalu terkini."
+    "text": "Tentang Mergin Maps\nMergin Maps adalah platform pengumpulan data lapangan sumber terbuka berbasis QGIS. Anda merancang proyek di QGIS, menyinkronkannya ke cloud, lalu mengumpulkan data di lapangan dengan aplikasi seluler Mergin Maps di Android atau iOS. Perubahan dari setiap anggota tim tersinkronisasi secara otomatis, sehingga seluruh tim bekerja dengan peta yang sama dan selalu terkini."
   },
   {
     "objectID": "id/posts/2026-10-24-workshop-mergin-maps/index.html#materi-workshop",
@@ -599,104 +32,979 @@
     "href": "id/posts/2026-10-24-workshop-mergin-maps/index.html#siapa-yang-sebaiknya-ikut",
     "title": "Workshop: Mergin Maps oleh OSGeo.ID di FIT ISI & GEODETA 2026",
     "section": "Siapa yang sebaiknya ikut",
-    "text": "Siapa yang sebaiknya ikut\nSurveyor, mahasiswa geodesi dan geomatika, praktisi SIG, dan siapa saja yang mengumpulkan data spasial di lapangan. Bawa laptop dengan QGIS terpasang dan ponsel dengan aplikasi Mergin Maps."
+    "text": "Siapa yang sebaiknya ikut\nSurveyor, mahasiswa geodesi dan geomatika, praktisi GIS, dan siapa saja yang mengumpulkan data spasial di lapangan. Bawa laptop dengan QGIS terpasang dan ponsel dengan aplikasi Mergin Maps yang sudah terpasang."
   },
   {
     "objectID": "id/posts/2026-10-24-workshop-mergin-maps/index.html#ada-pertanyaan",
     "href": "id/posts/2026-10-24-workshop-mergin-maps/index.html#ada-pertanyaan",
     "title": "Workshop: Mergin Maps oleh OSGeo.ID di FIT ISI & GEODETA 2026",
     "section": "Ada pertanyaan?",
-    "text": "Ada pertanyaan?\nBergabunglah di grup Telegram kami atau hubungi kami. Lihat semua acara mendatang di halaman Acara."
+    "text": "Ada pertanyaan?\nBergabunglah di grup Telegram kami atau hubungi kami. Lihat semua acara mendatang di halaman Kegiatan."
   },
   {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "OSGeo Indonesia",
+    "objectID": "id/posts/2026-09-04-kontribusi-situs/index.html",
+    "href": "id/posts/2026-09-04-kontribusi-situs/index.html",
+    "title": "Menulis untuk osgeo.id: situs komunitas kini terbuka bagi kontributor",
     "section": "",
-    "text": "Your Open Source Geospatial Compass in Indonesia\n\nEmpowering the Indonesian geospatial community through open source software, open data, and open education.\nExplore Projects Join Community"
+    "text": "Situs web OSGeo Indonesia kini memiliki bagian Berita, dan terbuka bagi siapa pun di komunitas.\nSelama ini situs ini hanya berisi halaman statis yang disunting oleh satu dua orang saja. Itu cukup untuk halaman seperti Tentang dan Kontak yang jarang berubah, tetapi tidak menyediakan tempat bagi hal-hal yang sebenarnya dihasilkan komunitas - laporan lokakarya, tutorial, catatan dari kegiatan pemetaan, atau laporan dari konferensi yang dihadiri seseorang."
   },
   {
-    "objectID": "index.html#get-involved",
-    "href": "index.html#get-involved",
-    "title": "OSGeo Indonesia",
-    "section": "Get Involved",
-    "text": "Get Involved\nWhether you’re a developer, researcher, student, or mapping enthusiast — there’s a place for you in the OSGeo Indonesia community.\nJoin Our Community Contact Us"
+    "objectID": "id/posts/2026-09-04-kontribusi-situs/index.html#apa-yang-dapat-anda-tulis",
+    "href": "id/posts/2026-09-04-kontribusi-situs/index.html#apa-yang-dapat-anda-tulis",
+    "title": "Menulis untuk osgeo.id: situs komunitas kini terbuka bagi kontributor",
+    "section": "Apa yang dapat Anda tulis",
+    "text": "Apa yang dapat Anda tulis\nApa pun yang bermanfaat bagi komunitas geospasial sumber terbuka Indonesia:\n\nLaporan acara: apa yang terjadi pada pertemuan, lokakarya, atau mapathon\nTutorial: bagaimana Anda menyelesaikan sesuatu di QGIS, PostGIS, GeoServer, GRASS\nPembaruan proyek: perkembangan sesuatu yang sedang Anda bangun atau petakan\nCatatan konferensi: hal penting dari FOSS4G atau FOSS4G Asia\nBerita komunitas: kelompok lokal baru, atau universitas yang mulai mengadopsi GIS sumber terbuka\n\nBahasa Indonesia maupun Inggris sama-sama diterima. Tulislah dalam bahasa yang lebih dahulu terlintas - satu tulisan yang baik dalam satu bahasa lebih berharga daripada tulisan yang ragu-ragu dalam dua bahasa."
   },
   {
-    "objectID": "posts/2026-09-04-website-contributions/index.html",
-    "href": "posts/2026-09-04-website-contributions/index.html",
-    "title": "Write for osgeo.id: the chapter site is now open to contributors",
+    "objectID": "id/posts/2026-09-04-kontribusi-situs/index.html#nama-anda-tetap-tercantum",
+    "href": "id/posts/2026-09-04-kontribusi-situs/index.html#nama-anda-tetap-tercantum",
+    "title": "Menulis untuk osgeo.id: situs komunitas kini terbuka bagi kontributor",
+    "section": "Nama Anda tetap tercantum",
+    "text": "Nama Anda tetap tercantum\nSetiap tulisan memuat kolom author, dan nama Anda akan muncul:\n\npada tulisan itu sendiri, di bawah judul\npada daftar Blog, di samping tanggal\ndalam riwayat commit repositori, melekat secara permanen pada akun GitHub Anda\n\nSetiap halaman di situs ini juga memiliki tautan Edit this page, View source, dan Report an issue di bilah sisi. Tautan tersebut menuju berkas yang bersangkutan di GitHub, sehingga siapa pun yang membaca dapat melihat siapa penulisnya, siapa yang mengubahnya, dan apa saja perubahannya. Tidak ada yang anonim, dan tidak ada yang disembunyikan."
+  },
+  {
+    "objectID": "id/posts/2026-09-04-kontribusi-situs/index.html#cara-mengirim-tulisan",
+    "href": "id/posts/2026-09-04-kontribusi-situs/index.html#cara-mengirim-tulisan",
+    "title": "Menulis untuk osgeo.id: situs komunitas kini terbuka bagi kontributor",
+    "section": "Cara mengirim tulisan",
+    "text": "Cara mengirim tulisan\nPanduan lengkap ada di CONTRIBUTING.md, tetapi ringkasnya:\n\nFork osgeoid/osgeoid.github.io\nBuat id/posts/YYYY-MM-DD-judul-anda/index.qmd\nIsi front matter - title, description, author, date, categories\nTulis isinya dalam Markdown, letakkan gambar di folder yang sama\nBuka pull request\n\nJika Anda belum terbiasa dengan git, itu sama sekali bukan masalah. Tulis saja dengan perangkat yang biasa Anda pakai, lalu kirimkan ke milis atau grup Telegram - akan ada yang membantu memasukkannya, dan nama Anda tetap tercantum sebagai penulis."
+  },
+  {
+    "objectID": "id/posts/2026-09-04-kontribusi-situs/index.html#mengapa-memakai-alur-kerja-git",
+    "href": "id/posts/2026-09-04-kontribusi-situs/index.html#mengapa-memakai-alur-kerja-git",
+    "title": "Menulis untuk osgeo.id: situs komunitas kini terbuka bagi kontributor",
+    "section": "Mengapa memakai alur kerja git",
+    "text": "Mengapa memakai alur kerja git\nKarena dengan begitu kepenulisan menjadi nyata, bukan sekadar pernyataan. Riwayat commit adalah catatannya: menunjukkan siapa menulis apa, kapan, dan apa yang berubah sejak saat itu. Itulah cara kerja proyek geospasial sumber terbuka pada umumnya, dan rasanya pantas jika situs komunitas ini bekerja dengan cara yang sama.\nKami menantikan tulisan Anda."
+  },
+  {
+    "objectID": "id/learn/tutorials.html#tutorial-1",
+    "href": "id/learn/tutorials.html#tutorial-1",
+    "title": "Tutorial",
+    "section": "Tutorial",
+    "text": "Tutorial\nSetiap tutorial adalah situs tersendiri dengan pengelolanya sendiri, diterbitkan dari repositori di organisasi osgeoid di GitHub. Halaman ini memuat daftarnya; setiap kartu menjelaskan isi tutorial, perangkat yang dipakai, perkiraan waktu, dan siapa pengelolanya.\n\n\n    \n      \n      \n    \n\n\n\n\n\n  \n    Terbit\n    Analisis iklim dengan PyGRASS\n  \n  \n    Analisis iklim dari awal sampai akhir di GRASS yang dijalankan dari Python dengan pygrass: evapotranspirasi acuan (ASCE) dari AgERA5, diverifikasi terhadap ET0 FAO-56 bawaan AgERA5, lalu menghitung Evaporative Demand Drought Index (EDDI).\n\n    \n      PerangkatGRASSPythonpygrassJupyter\n      TingkatMenengah\n      BahasaInggris, Bahasa Indonesia\n      \n      PengelolaBenny Istanto\n    \n    \n    \n      Buka tutorial\n      Kode sumber\n    \n    \n  \n\n\n\nTidak ada yang cocok"
+  },
+  {
+    "objectID": "id/learn/tutorials.html#cara-belajar-lainnya",
+    "href": "id/learn/tutorials.html#cara-belajar-lainnya",
+    "title": "Tutorial",
+    "section": "Cara belajar lainnya",
+    "text": "Cara belajar lainnya\n\n\n\n\n\n\nPerangkat lunak\nPerangkat sumber terbuka yang diajarkan dalam tutorial dan lokakarya kami, lengkap dengan tautan ke setiap proyek. Lihat perangkat lunak.\n\n\n\n\n\n\n\nLokakarya\nSesi praktik langsung yang diselenggarakan anggota di berbagai kota di Indonesia. Lihat kegiatan.\n\n\n\n\n\n\n\nMenulis tutorial\nMenguasai sebuah perangkat? Terbitkan tutorial di osgeo.id/&lt;nama&gt;/ dan tetap kelola sebagai proyek Anda sendiri. Cara menambahkan tutorial."
+  },
+  {
+    "objectID": "id/learn/contribute.html#cara-kerjanya",
+    "href": "id/learn/contribute.html#cara-kerjanya",
+    "title": "Menambahkan tutorial",
+    "section": "Cara kerjanya",
+    "text": "Cara kerjanya\nSetiap tutorial disimpan di repositorinya sendiri dalam organisasi osgeoid di GitHub dan diterbitkan dengan GitHub Pages. Karena situs organisasi (situs ini, dari repositori osgeoid.github.io) memakai domain kustom osgeo.id, GitHub menayangkan setiap situs Pages lain milik organisasi di bawah domain yang sama: repositori bernama qgis-dasar akan tampil di https://osgeo.id/qgis-dasar/. Dokumentasi GitHub menyebutkan bahwa domain kustom situs organisasi “will be used for all project sites owned by the same account” (About custom domains and GitHub Pages).\nDengan begitu, sebuah tutorial:\n\npunya pengelolanya sendiri, daftar issue sendiri, dan jadwal rilis sendiri;\ntidak perlu mengubah kode situs ini untuk tayang, cukup ditambahkan kartunya di halaman Belajar;\nboleh dibuat dengan perangkat apa pun yang menghasilkan situs statis. Kami menyarankan Quarto, yang juga dipakai situs ini dan bisa langsung merender notebook Jupyter."
+  },
+  {
+    "objectID": "id/learn/contribute.html#yang-kami-cari",
+    "href": "id/learn/contribute.html#yang-kami-cari",
+    "title": "Menambahkan tutorial",
+    "section": "Yang kami cari",
+    "text": "Yang kami cari\n\nPerangkat geospasial sumber terbuka: QGIS, GRASS, PostGIS, GDAL, GeoServer, dan sejenisnya, atau pustaka di sekitarnya.\nBerguna di Indonesia: sebisa mungkin memakai data, lokasi, atau persoalan Indonesia.\nDapat direproduksi: pembaca bisa mengikutinya dari komputer yang masih bersih. Sebutkan versi yang Anda pakai dan asal setiap dataset.\nLisensi terbuka: misalnya CC BY 4.0 untuk teks dan MIT atau GPL untuk kode. Cantumkan dalam berkas LICENSE.\nPengelola yang jelas, yang menjawab issue atau menyerahkan tutorialnya kepada orang lain saat mundur.\n\nBahasa Inggris, bahasa Indonesia, atau keduanya sama-sama diterima. Tutorial dalam satu bahasa saja tidak masalah; terjemahannya bisa menyusul."
+  },
+  {
+    "objectID": "id/learn/contribute.html#langkah-langkah",
+    "href": "id/learn/contribute.html#langkah-langkah",
+    "title": "Menambahkan tutorial",
+    "section": "Langkah-langkah",
+    "text": "Langkah-langkah\n\nAjukan idenya. Kirim garis besar singkat (topik, perangkat, sasaran pembaca, bahasa) ke milis, grup Telegram, atau sebagai issue di repositori situs ini. Dengan begitu tidak ada dua orang yang menulis hal yang sama.\nDapatkan repositori. Pemilik (owner) organisasi osgeoid membuatkan repositori dan memberi Anda akses tulis, atau Anda memindahkan (transfer) repositori milik Anda ke organisasi. Nama repositori menjadi alamatnya, jadi pilihlah dengan cermat (lihat Penamaan).\nTulis dan terbitkan. Bangun situsnya lalu aktifkan GitHub Pages di pengaturan repositori (dari folder sebuah branch, misalnya docs/, atau lewat workflow GitHub Actions). Untuk Quarto, isi site-url: https://osgeo.id/&lt;repo&gt;/ di _quarto.yml.\nMinta tinjauan. Seorang anggota lain mencoba tutorialnya dari awal dan melaporkan bagian yang membuatnya tersendat. Perbaiki temuannya.\nTambahkan kartunya. Buka pull request di osgeoid.github.io yang menambahkan entri ke en/learn/tutorials-list.yml dan id/learn/tutorials-list.yml (lihat Kartu tutorial). Maintainer akan merender situs dan melakukan merge.\n\nTutorial boleh didaftarkan sebelum selesai: kosongkan path dan isi status, maka kartunya tampil sebagai sedang disiapkan."
+  },
+  {
+    "objectID": "id/learn/contribute.html#naming",
+    "href": "id/learn/contribute.html#naming",
+    "title": "Menambahkan tutorial",
+    "section": "Penamaan",
+    "text": "Penamaan\n\nHuruf kecil yang disambung tanda hubung, dalam bahasa tutorialnya: qgis-dasar, pygrass-climate-analysis.\nJangan memakai nama yang sudah menjadi folder atau halaman situs ini, misalnya en, id, assets, atau site_libs. Dokumentasi GitHub tidak menjelaskan mana yang menang bila situs proyek dan folder situs organisasi memakai path yang sama, jadi hindari bentrokan itu."
+  },
+  {
+    "objectID": "id/learn/contribute.html#the-card",
+    "href": "id/learn/contribute.html#the-card",
+    "title": "Menambahkan tutorial",
+    "section": "Kartu tutorial",
+    "text": "Kartu tutorial\nSetiap entri di en/learn/tutorials-list.yml (Inggris) dan id/learn/tutorials-list.yml (bahasa Indonesia) menjadi satu kartu:\n- title: \"Analisis iklim dengan PyGRASS\"\n  description: &gt;\n    Satu atau dua kalimat: apa yang bisa dilakukan pembaca setelah selesai.\n  tools: [GRASS, Python, pygrass]     # tampil sebagai label\n  categories: [GRASS, Python]         # dipakai kotak penyaring\n  level: Menengah                     # Pemula, Menengah, atau Mahir\n  languages: \"Inggris, Bahasa Indonesia\"\n  time: \"Sekitar 6 jam\"\n  maintainer: \"Nama Anda\"\n  path: https://osgeo.id/repo-anda/   # kosongkan sampai terbit\n  repo: https://github.com/osgeoid/repo-anda\n  status: \"Sedang disiapkan\"          # opsional, tampil sebagai lencana\n  lang: id                            # id di id/learn/, en di en/learn/\n\n\n\n\n\n\n\n\nIsian\nWajib\nCatatan\n\n\n\n\ntitle\nya\nJudul tutorial.\n\n\ndescription\nya\nApa yang bisa dilakukan pembaca setelahnya.\n\n\ntools\nya\nPerangkat lunak dan paket, ditulis seperti penulisan resmi proyeknya.\n\n\nlevel\nya\nPemula, Menengah, atau Mahir.\n\n\nlanguages\nya\nBahasa yang tersedia.\n\n\ntime\ndisarankan\nPerkiraan jujur untuk pertama kali mengerjakan.\n\n\nmaintainer\nya\nSiapa yang menjawab issue.\n\n\npath\nsaat tayang\nAlamat situs tutorial.\n\n\nrepo\ndisarankan\nRepositori kode sumber.\n\n\nstatus\nopsional\nMisalnya “Sedang disiapkan” atau “Sedang diperbarui”.\n\n\nlang\nya\nid atau en: menentukan bahasa label kartu."
+  },
+  {
+    "objectID": "id/learn/contribute.html#isi-repositori-tutorial",
+    "href": "id/learn/contribute.html#isi-repositori-tutorial",
+    "title": "Menambahkan tutorial",
+    "section": "Isi repositori tutorial",
+    "text": "Isi repositori tutorial\nDaftar periksa singkat untuk repositorinya:\n\nREADME.md: apa yang diajarkan, untuk siapa, cara menjalankannya, dan siapa pengelolanya.\nLICENSE: lisensi untuk teks dan kode.\nBerkas lingkungan (environment.yml, requirements.txt, atau sejenisnya) lengkap dengan versinya.\nData: asal setiap dataset, lisensinya, dan cara mengunduhnya. Jangan meng-commit berkas data yang besar.\nTautan kembali ke osgeo.id agar pembaca bisa menemukan bagian lain komunitas ini.\n\nAda pertanyaan? Tanyakan di milis atau grup Telegram."
+  },
+  {
+    "objectID": "id/events.html#kegiatan-mendatang",
+    "href": "id/events.html#kegiatan-mendatang",
+    "title": "Kegiatan",
+    "section": "Kegiatan Mendatang",
+    "text": "Kegiatan Mendatang\n\n\n\nOKT 27\n\n\nWorkshop: Mergin Maps oleh OSGeo.ID\nLokasi: Semarang, Indonesia Tanggal: Selasa, 27 Oktober 2026, pukul 13.00 WIB – selesai\nPemetaan lapangan kolaboratif dengan Mergin Maps dan QGIS. Bagian dari FIT ISI & GEODETA 2026 - gratis untuk peserta.\n\n\n\n\nNOV 21\n\n\nLokakarya QGIS - Semarang\nLokasi: Semarang, Indonesia Tanggal: Sabtu, 21 November 2026\nLokakarya QGIS praktik langsung yang diselenggarakan pada pekan PostGIS Day, bersamaan dengan perayaan GIS Day (18 November) dan PostGIS Day (19 November) global. Cocok untuk pemula maupun siapa pun yang ingin beralih dari GIS berbayar ke sumber terbuka.\nInformasi pendaftaran akan diumumkan melalui milis dan grup Telegram kami.\n\n\n\nBelum ada acara yang dijadwalkan saat ini. Lokakarya dan pertemuan baru diumumkan melalui milis dan grup Telegram kami - dan jika Anda ingin menjadi tuan rumah, hubungi kami."
+  },
+  {
+    "objectID": "id/events.html#kegiatan-sebelumnya",
+    "href": "id/events.html#kegiatan-sebelumnya",
+    "title": "Kegiatan",
+    "section": "Kegiatan Sebelumnya",
+    "text": "Kegiatan Sebelumnya\n\n2026\n\nFOSS4G Hiroshima 2026: Hiroshima, Jepang, 30 Agustus – 3 September (delegasi OSGeo Indonesia)\nMapathon OpenStreetMap: Daring / Berbagai Lokasi, 25 Agustus\nFOSS4G Asia 2026: Juni\nPertemuan OSGeo Indonesia: Bandung, Mei\nLokakarya QGIS: Jakarta, April\n\n\n\n2025\n\nFOSS4G 2025: Auckland, Selandia Baru (delegasi OSGeo Indonesia)\nSeri Lokakarya QGIS: Jakarta, Bandung, Surabaya\nPertemuan Tahunan OSGeo Indonesia: Yogyakarta\nMapathon OpenStreetMap Kemanusiaan: Daring, partisipasi nasional\n\n\n\n2024\n\nFOSS4G Asia 2024: Partisipasi komunitas\nLokakarya Pelatihan GeoNode: Jakarta\nHari Data Terbuka Indonesia: Berbagai kota\nPerayaan Hari GIS Universitas: Universitas mitra di seluruh Indonesia\n\n\n\n2019\n\nMeet up Perdana OSGeo ID: 4 Oktober 2019, pertemuan komunitas pertama OSGeo Indonesia"
+  },
+  {
+    "objectID": "id/events.html#selenggarakan-kegiatan",
+    "href": "id/events.html#selenggarakan-kegiatan",
+    "title": "Kegiatan",
+    "section": "Selenggarakan Kegiatan",
+    "text": "Selenggarakan Kegiatan\nTertarik menyelenggarakan acara OSGeo Indonesia di kota atau institusi Anda? Kami menyediakan:\n\nMateri dan kurikulum lokakarya\nJejaring pembicara dan pelatih\nPromosi melalui kanal komunitas kami\nBranding dan dukungan OSGeo\n\nHubungi kami untuk mendiskusikan penyelenggaraan acara."
+  },
+  {
+    "objectID": "id/blog.html",
+    "href": "id/blog.html",
+    "title": "Blog",
     "section": "",
-    "text": "The OSGeo Indonesia website now has a News section, and it is open to anyone in the community.\nUntil now the site was a set of static pages that only a couple of people edited. That works for pages like About and Contact, which rarely change, but it left nowhere to put the things the community actually produces — workshop write-ups, tutorials, notes from a mapping day, a report from a conference someone attended."
+    "text": "Blog\nBerita, tips, dan peta dari komunitas geospasial sumber terbuka Indonesia\n\n\n\nDitulis oleh anggota dengan mencantumkan nama penulisnya. Pakai kategori di sebelah kanan untuk menyaring:\n\nberita dan pengumuman: kabar terbaru dari komunitas\nlaporan-acara: catatan dari lokakarya, meetup, dan konferensi\ntips-dan-trik: teknik singkat, jalan pintas, atau solusi masalah yang muat dalam satu tulisan. Tutorial lengkap langkah demi langkah punya situs sendiri di Belajar\nkarya-peta: peta yang Anda buat dengan perangkat sumber terbuka, beserta cara membuatnya\n\nIngin menulis? Siapa pun boleh, dalam bahasa Indonesia atau Inggris. Lihat panduan kontribusi: nama Anda tetap tercantum sebagai penulis, dan seluruh riwayat penyuntingan setiap tulisan terbuka di GitHub.\n\n\n   \n    \n    \n      Urut berdasar\n      Default\n      \n        Tanggal - Paling lama\n      \n      \n        Tanggal - Paling baru\n      \n      \n        Judul\n      \n      \n        Penulis\n      \n    \n  \n    \n      \n      \n    \n\n\n\n\n\n\n\n\n\n\nOSGeo Indonesia di FOSS4G 2026 Hiroshima\n\n\n\nlaporan-acara\n\nfoss4g\n\nkomunitas\n\n\n\n\nPresentasi makalah, langkah menuju chapter resmi OSGeo Indonesia, dan jejaring baru dari FOSS4G 2026 di Hiroshima, Jepang.\n\n\n\n\n\n\n24 Okt 2026\n\n\nDr. Firman Hadi\n\n3 menit\n\n\n\n\n\n\n\n\n\n\n\nWorkshop: Mergin Maps oleh OSGeo.ID di FIT ISI & GEODETA 2026\n\n\n\npengumuman\n\nqgis\n\n\n\n\nWorkshop praktis Mergin Maps, gratis untuk peserta FIT ISI & GEODETA 2026 - Selasa, 27 Oktober 2026, pukul 13.00 WIB di Semarang.\n\n\n\n\n\n\n24 Okt 2026\n\n\nOSGeo Indonesia\n\n2 menit\n\n\n\n\n\n\n\n\n\n\n\nMenulis untuk osgeo.id: situs komunitas kini terbuka bagi kontributor\n\n\n\npengumuman\n\nkomunitas\n\n\n\n\nSitus web kini memiliki bagian Berita. Siapa pun di komunitas dapat mengirim tulisan, tetap tercantum sebagai penulis, dan namanya tercatat dalam riwayat publik situs ini.\n\n\n\n\n\n\n4 Sep 2026\n\n\nFirman Hadi\n\n2 menit\n\n\n\n\nTidak ada yang cocok"
   },
   {
-    "objectID": "posts/2026-09-04-website-contributions/index.html#what-you-can-write",
-    "href": "posts/2026-09-04-website-contributions/index.html#what-you-can-write",
-    "title": "Write for osgeo.id: the chapter site is now open to contributors",
-    "section": "What you can write",
-    "text": "What you can write\nAnything useful to the Indonesian open source geospatial community:\n\nEvent reports — what happened at a meetup, workshop, or mapathon\nTutorials — how you solved something in QGIS, PostGIS, GeoServer, GRASS\nProject updates — progress on something you are building or mapping\nConference notes — takeaways from FOSS4G or FOSS4G Asia\nCommunity news — a new local group, a university adopting open source GIS\n\nEnglish or Bahasa Indonesia are both fine. Write in whichever you think of first — a good post in one language beats a hesitant one in two."
+    "objectID": "id/about/contact.html#terhubung-dengan-kami",
+    "href": "id/about/contact.html#terhubung-dengan-kami",
+    "title": "Kontak",
+    "section": "Terhubung dengan Kami",
+    "text": "Terhubung dengan Kami\nKami senang mendengar kabar dari Anda! Baik Anda memiliki pertanyaan tentang perangkat geospasial sumber terbuka, ingin bergabung dengan komunitas, atau tertarik bermitra dengan kami, jangan ragu untuk menghubungi.\nNarahubung organisasi: Dr. Firman Hadi, Ketua OSGeo Indonesia (Departemen Teknik Geodesi, Universitas Diponegoro).\n\n\n\n\n\n\nEmail\nUntuk pertanyaan umum dan informasi:\ninfo@osgeo.id\n\n\n\n\n\n\n\nSitus Web\nKunjungi repositori GitHub dan situs web kami:\nosgeo.id\n\n\n\n\n\n\n\nMedia Sosial\nIkuti kami untuk pembaruan dan berita:\n@osgeoid\n\n\n\n\n\n\n\nTelegram\nBerbincang dengan komunitas sehari-hari:\nt.me/osgeoid\n\n\n\n\n\n\n\nWiki\nDokumentasi komunitas di wiki OSGeo:\nwiki.osgeo.org/wiki/OSGeoID\n\n\n\n\n\n\n\nGitHub\nKode, data, dan situs web ini:\ngithub.com/osgeoid"
   },
   {
-    "objectID": "posts/2026-09-04-website-contributions/index.html#you-keep-the-credit",
-    "href": "posts/2026-09-04-website-contributions/index.html#you-keep-the-credit",
-    "title": "Write for osgeo.id: the chapter site is now open to contributors",
-    "section": "You keep the credit",
-    "text": "You keep the credit\nEvery post carries an author field, and your name appears:\n\non the post itself, under the title\non the News listing, next to the date\nin the repository’s commit history, permanently attached to your GitHub account\n\nEvery page on this site also has Edit this page, View source, and Report an issue links in the sidebar. Those point at the exact file on GitHub, so anyone reading can see who wrote a page, who changed it, and what each change was. Nothing here is anonymous, and nothing is hidden."
+    "objectID": "id/about/contact.html#milis",
+    "href": "id/about/contact.html#milis",
+    "title": "Kontak",
+    "section": "Milis",
+    "text": "Milis\nMilis kami dikelola oleh OSGeo dan menjadi kanal diskusi resmi komunitas.\nBerlangganan milis indonesia\nSiapa pun dapat bergabung - berlangganan gratis dan terbuka untuk umum. Kami mengirimkan pembaruan rutin tentang:\n\nLokakarya dan acara pelatihan mendatang\nPertemuan komunitas dan konferensi\nBerita geospasial sumber terbuka yang relevan dengan Indonesia\nPeluang kerja dan kolaborasi\n\nArsip diskusi sebelumnya tersedia di lists.osgeo.org/pipermail/indonesia."
   },
   {
-    "objectID": "posts/2026-09-04-website-contributions/index.html#how-to-submit",
-    "href": "posts/2026-09-04-website-contributions/index.html#how-to-submit",
-    "title": "Write for osgeo.id: the chapter site is now open to contributors",
-    "section": "How to submit",
-    "text": "How to submit\nThe full walkthrough is in CONTRIBUTING.md, but the short version:\n\nFork osgeoid/osgeoid.github.io\nCreate posts/YYYY-MM-DD-your-title/index.qmd\nFill in the front matter — title, description, author, date, categories\nWrite the post in Markdown, put any images alongside it in the same folder\nOpen a pull request\n\nIf git is unfamiliar, that is genuinely fine. Write the post in whatever you normally use and send it to the mailing list or the Telegram group — someone will help you get it in, and the byline still goes to you."
+    "objectID": "id/about/contact.html#untuk-organisasi",
+    "href": "id/about/contact.html#untuk-organisasi",
+    "title": "Kontak",
+    "section": "Untuk Organisasi",
+    "text": "Untuk Organisasi\n\nPeluang Kemitraan\nOSGeo Indonesia menyambut kemitraan dengan:\n\nInstansi pemerintah: Adopsi perangkat geospasial sumber terbuka untuk infrastruktur data spasial\nUniversitas: Integrasikan GIS sumber terbuka ke dalam kurikulum melalui Geo for All\nLSM: Manfaatkan perangkat sumber terbuka untuk proyek pembangunan dan kemanusiaan\nSektor swasta: Temukan solusi geospasial yang hemat biaya dan andal\n\n\n\nSponsorship\nDukung komunitas geospasial sumber terbuka di Indonesia. Sponsor membantu kami menyelenggarakan lokakarya, pertemuan, dan konferensi yang membangun kapasitas geospasial di seluruh Nusantara."
   },
   {
-    "objectID": "posts/2026-09-04-website-contributions/index.html#why-bother-with-the-git-workflow",
-    "href": "posts/2026-09-04-website-contributions/index.html#why-bother-with-the-git-workflow",
-    "title": "Write for osgeo.id: the chapter site is now open to contributors",
-    "section": "Why bother with the git workflow",
-    "text": "Why bother with the git workflow\nBecause it makes authorship real rather than declared. The commit history is the record: it shows who wrote what, when, and what changed since. That is the same reason open source geospatial projects work the way they do, and it seems right that the chapter’s own site works that way too.\nLooking forward to reading what you write."
+    "objectID": "id/about/contact.html#menjadi-anggota",
+    "href": "id/about/contact.html#menjadi-anggota",
+    "title": "Kontak",
+    "section": "Menjadi Anggota",
+    "text": "Menjadi Anggota\nBergabung dengan OSGeo Indonesia gratis dan terbuka untuk semua orang. Sebagai anggota Anda dapat:\n\nBerpartisipasi dalam acara dan lokakarya komunitas\nBerjejaring dengan profesional geospasial di seluruh Indonesia\nBerkontribusi pada proyek geospasial sumber terbuka\nMengakses materi dan sumber daya pelatihan"
   },
   {
-    "objectID": "posts/2026-10-24-mergin-maps-workshop/index.html",
-    "href": "posts/2026-10-24-mergin-maps-workshop/index.html",
+    "objectID": "en/posts/2026-10-24-mergin-maps-workshop/index.html",
+    "href": "en/posts/2026-10-24-mergin-maps-workshop/index.html",
     "title": "Workshop: Mergin Maps by OSGeo.ID at FIT ISI & GEODETA 2026",
     "section": "",
     "text": "OSGeo Indonesia is running a hands-on Mergin Maps workshop as part of FIT ISI (Forum Ilmiah Tahunan Ikatan Surveyor Indonesia) & GEODETA 2026, held with Ikatan Surveyor Indonesia and Universitas Diponegoro in Semarang.\nThe workshop is free for registered FIT ISI & GEODETA 2026 participants."
   },
   {
-    "objectID": "posts/2026-10-24-mergin-maps-workshop/index.html#details",
-    "href": "posts/2026-10-24-mergin-maps-workshop/index.html#details",
+    "objectID": "en/posts/2026-10-24-mergin-maps-workshop/index.html#details",
+    "href": "en/posts/2026-10-24-mergin-maps-workshop/index.html#details",
     "title": "Workshop: Mergin Maps by OSGeo.ID at FIT ISI & GEODETA 2026",
     "section": "Details",
     "text": "Details\n\nDate: Tuesday, 27 October 2026\nTime: 13:00 WIB (Western Indonesia Time) onwards\nLocation: Semarang, Central Java (FIT ISI & GEODETA 2026 venue)\nFee: Free for FIT ISI & GEODETA 2026 participants"
   },
   {
-    "objectID": "posts/2026-10-24-mergin-maps-workshop/index.html#about-mergin-maps",
-    "href": "posts/2026-10-24-mergin-maps-workshop/index.html#about-mergin-maps",
+    "objectID": "en/posts/2026-10-24-mergin-maps-workshop/index.html#about-mergin-maps",
+    "href": "en/posts/2026-10-24-mergin-maps-workshop/index.html#about-mergin-maps",
     "title": "Workshop: Mergin Maps by OSGeo.ID at FIT ISI & GEODETA 2026",
     "section": "About Mergin Maps",
     "text": "About Mergin Maps\nMergin Maps is an open source field data collection platform built on QGIS. You design a project in QGIS, sync it to the cloud, and collect data in the field with the Mergin Maps mobile app on Android or iOS. Changes from every team member sync back automatically, so your whole team works from the same up-to-date map."
   },
   {
-    "objectID": "posts/2026-10-24-mergin-maps-workshop/index.html#what-youll-learn",
-    "href": "posts/2026-10-24-mergin-maps-workshop/index.html#what-youll-learn",
+    "objectID": "en/posts/2026-10-24-mergin-maps-workshop/index.html#what-youll-learn",
+    "href": "en/posts/2026-10-24-mergin-maps-workshop/index.html#what-youll-learn",
     "title": "Workshop: Mergin Maps by OSGeo.ID at FIT ISI & GEODETA 2026",
     "section": "What you’ll learn",
     "text": "What you’ll learn\n\nSetting up a Mergin Maps project from QGIS\nDesigning forms for field data collection\nCollecting points, lines, and polygons with the mobile app\nSyncing and collaborating with team members\nBringing field data back into QGIS for analysis"
   },
   {
-    "objectID": "posts/2026-10-24-mergin-maps-workshop/index.html#who-should-attend",
-    "href": "posts/2026-10-24-mergin-maps-workshop/index.html#who-should-attend",
+    "objectID": "en/posts/2026-10-24-mergin-maps-workshop/index.html#who-should-attend",
+    "href": "en/posts/2026-10-24-mergin-maps-workshop/index.html#who-should-attend",
     "title": "Workshop: Mergin Maps by OSGeo.ID at FIT ISI & GEODETA 2026",
     "section": "Who should attend",
     "text": "Who should attend\nSurveyors, geodesy and geomatics students, GIS practitioners, and anyone who collects spatial data in the field. Bring a laptop with QGIS installed and a smartphone with the Mergin Maps app."
   },
   {
-    "objectID": "posts/2026-10-24-mergin-maps-workshop/index.html#questions",
-    "href": "posts/2026-10-24-mergin-maps-workshop/index.html#questions",
+    "objectID": "en/posts/2026-10-24-mergin-maps-workshop/index.html#questions",
+    "href": "en/posts/2026-10-24-mergin-maps-workshop/index.html#questions",
     "title": "Workshop: Mergin Maps by OSGeo.ID at FIT ISI & GEODETA 2026",
     "section": "Questions?",
     "text": "Questions?\nJoin the conversation on our Telegram group or contact us. See all upcoming events on the Events page."
+  },
+  {
+    "objectID": "en/posts/2026-09-04-website-contributions/index.html",
+    "href": "en/posts/2026-09-04-website-contributions/index.html",
+    "title": "Write for osgeo.id: the community site is now open to contributors",
+    "section": "",
+    "text": "The OSGeo Indonesia website now has a News section, and it is open to anyone in the community.\nUntil now the site was a set of static pages that only a couple of people edited. That works for pages like About and Contact, which rarely change, but it left nowhere to put the things the community actually produces - workshop write-ups, tutorials, notes from a mapping day, a report from a conference someone attended."
+  },
+  {
+    "objectID": "en/posts/2026-09-04-website-contributions/index.html#what-you-can-write",
+    "href": "en/posts/2026-09-04-website-contributions/index.html#what-you-can-write",
+    "title": "Write for osgeo.id: the community site is now open to contributors",
+    "section": "What you can write",
+    "text": "What you can write\nAnything useful to the Indonesian open source geospatial community:\n\nEvent reports: what happened at a meetup, workshop, or mapathon\nTutorials: how you solved something in QGIS, PostGIS, GeoServer, GRASS\nProject updates: progress on something you are building or mapping\nConference notes: takeaways from FOSS4G or FOSS4G Asia\nCommunity news: a new local group, a university adopting open source GIS\n\nEnglish or Bahasa Indonesia are both fine. Write in whichever you think of first - a good post in one language beats a hesitant one in two."
+  },
+  {
+    "objectID": "en/posts/2026-09-04-website-contributions/index.html#you-keep-the-credit",
+    "href": "en/posts/2026-09-04-website-contributions/index.html#you-keep-the-credit",
+    "title": "Write for osgeo.id: the community site is now open to contributors",
+    "section": "You keep the credit",
+    "text": "You keep the credit\nEvery post carries an author field, and your name appears:\n\non the post itself, under the title\non the Blog listing, next to the date\nin the repository’s commit history, permanently attached to your GitHub account\n\nEvery page on this site also has Edit this page, View source, and Report an issue links in the sidebar. Those point at the exact file on GitHub, so anyone reading can see who wrote a page, who changed it, and what each change was. Nothing here is anonymous, and nothing is hidden."
+  },
+  {
+    "objectID": "en/posts/2026-09-04-website-contributions/index.html#how-to-submit",
+    "href": "en/posts/2026-09-04-website-contributions/index.html#how-to-submit",
+    "title": "Write for osgeo.id: the community site is now open to contributors",
+    "section": "How to submit",
+    "text": "How to submit\nThe full walkthrough is in CONTRIBUTING.md, but the short version:\n\nFork osgeoid/osgeoid.github.io\nCreate posts/YYYY-MM-DD-your-title/index.qmd\nFill in the front matter - title, description, author, date, categories\nWrite the post in Markdown, put any images alongside it in the same folder\nOpen a pull request\n\nIf git is unfamiliar, that is genuinely fine. Write the post in whatever you normally use and send it to the mailing list or the Telegram group - someone will help you get it in, and the byline still goes to you."
+  },
+  {
+    "objectID": "en/posts/2026-09-04-website-contributions/index.html#why-bother-with-the-git-workflow",
+    "href": "en/posts/2026-09-04-website-contributions/index.html#why-bother-with-the-git-workflow",
+    "title": "Write for osgeo.id: the community site is now open to contributors",
+    "section": "Why bother with the git workflow",
+    "text": "Why bother with the git workflow\nBecause it makes authorship real rather than declared. The commit history is the record: it shows who wrote what, when, and what changed since. That is the same reason open source geospatial projects work the way they do, and it seems right that the community’s own site works that way too.\nLooking forward to reading what you write."
+  },
+  {
+    "objectID": "en/learn/tutorials.html#tutorials-1",
+    "href": "en/learn/tutorials.html#tutorials-1",
+    "title": "Tutorials",
+    "section": "Tutorials",
+    "text": "Tutorials\nEach tutorial is its own website with its own maintainer, published from a repository in the osgeoid organisation on GitHub. This page lists them; the cards say what each one covers, which tools it uses, how long it takes and who looks after it.\n\n\n    \n      \n      \n    \n\n\n\n\n\n  \n    Published\n    Climate analysis with PyGRASS\n  \n  \n    End-to-end climate analysis in GRASS driven from Python with pygrass: reference evapotranspiration (ASCE) from AgERA5, checked against AgERA5's own FAO-56 ET0, then the Evaporative Demand Drought Index (EDDI).\n\n    \n      ToolsGRASSPythonpygrassJupyter\n      LevelIntermediate\n      LanguagesEnglish, Bahasa Indonesia\n      \n      MaintainerBenny Istanto\n    \n    \n    \n      Open the tutorial\n      Source\n    \n    \n  \n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "en/learn/tutorials.html#other-ways-to-learn",
+    "href": "en/learn/tutorials.html#other-ways-to-learn",
+    "title": "Tutorials",
+    "section": "Other ways to learn",
+    "text": "Other ways to learn\n\n\n\n\n\n\nSoftware\nThe open source tools our tutorials and workshops teach, with links to each project. See the software.\n\n\n\n\n\n\n\nWorkshops\nHands-on sessions run by members in cities across Indonesia. See events.\n\n\n\n\n\n\n\nWrite a tutorial\nKnow a tool well? Publish a tutorial at osgeo.id/&lt;name&gt;/ and keep it as your own project. How to add a tutorial."
+  },
+  {
+    "objectID": "en/learn/contribute.html#how-it-works",
+    "href": "en/learn/contribute.html#how-it-works",
+    "title": "Add a tutorial",
+    "section": "How it works",
+    "text": "How it works\nEvery tutorial lives in its own repository in the osgeoid organisation on GitHub and is published with GitHub Pages. Because the organisation site (this site, from the repository osgeoid.github.io) uses the custom domain osgeo.id, GitHub serves every other Pages site of the organisation under that domain: a repository called qgis-dasar appears at https://osgeo.id/qgis-dasar/. GitHub’s documentation says the organisation site’s custom domain “will be used for all project sites owned by the same account” (About custom domains and GitHub Pages).\nSo a tutorial:\n\nhas its own maintainer(s), issues and release pace;\nneeds no change to this site’s code to go live, only a card on the Learn page;\ncan use any tool that produces a static website. We recommend Quarto, which this site also uses and which renders Jupyter notebooks directly."
+  },
+  {
+    "objectID": "en/learn/contribute.html#what-we-look-for",
+    "href": "en/learn/contribute.html#what-we-look-for",
+    "title": "Add a tutorial",
+    "section": "What we look for",
+    "text": "What we look for\n\nOpen source geospatial tools: QGIS, GRASS, PostGIS, GDAL, GeoServer and the like, or the libraries around them.\nUseful in Indonesia: Indonesian data, places or problems where possible.\nReproducible: a reader can follow it from a clean machine. Say which versions you used and where every dataset comes from.\nOpen licence: for example CC BY 4.0 for text and MIT or GPL for code. State it in a LICENSE file.\nA named maintainer who answers issues, or hands the tutorial on when they step back.\n\nEnglish, Bahasa Indonesia, or both are all welcome. A tutorial in one language is fine; a translation can come later."
+  },
+  {
+    "objectID": "en/learn/contribute.html#steps",
+    "href": "en/learn/contribute.html#steps",
+    "title": "Add a tutorial",
+    "section": "Steps",
+    "text": "Steps\n\nPropose it. Post a short outline (topic, tools, audience, language) on the mailing list, in the Telegram group, or as an issue on this site’s repository. This avoids two people writing the same thing.\nGet a repository. An owner of the osgeoid organisation creates the repository and gives you write access, or you transfer an existing repository of yours into the organisation. The repository name becomes the address, so choose it with care (see Naming).\nWrite and publish. Build the site and turn on GitHub Pages in the repository settings (from a branch folder such as docs/, or with a GitHub Actions workflow). For Quarto, set site-url: https://osgeo.id/&lt;repo&gt;/ in _quarto.yml.\nAsk for a review. Another member works through the tutorial from scratch and reports where they got stuck. Fix what they found.\nAdd the card. Open a pull request on osgeoid.github.io that adds an entry to en/learn/tutorials-list.yml and id/learn/tutorials-list.yml (see The card). A maintainer renders the site and merges.\n\nA tutorial can be listed before it is finished: leave out path and set status, and the card shows it as in preparation."
+  },
+  {
+    "objectID": "en/learn/contribute.html#naming",
+    "href": "en/learn/contribute.html#naming",
+    "title": "Add a tutorial",
+    "section": "Naming",
+    "text": "Naming\n\nLowercase words joined by hyphens, in the language of the tutorial: qgis-dasar, pygrass-climate-analysis.\nDo not reuse a name that is already a folder or page of this site, such as en, id, assets or site_libs. GitHub’s documentation does not say which wins when a project site and a folder of the organisation site share a path, so avoid the clash."
+  },
+  {
+    "objectID": "en/learn/contribute.html#the-card",
+    "href": "en/learn/contribute.html#the-card",
+    "title": "Add a tutorial",
+    "section": "The card",
+    "text": "The card\nEach entry in en/learn/tutorials-list.yml (English) and id/learn/tutorials-list.yml (Bahasa Indonesia) becomes one card:\n- title: \"Climate analysis with PyGRASS\"\n  description: &gt;\n    One or two sentences: what the reader will be able to do at the end.\n  tools: [GRASS, Python, pygrass]     # shown as tags\n  categories: [GRASS, Python]         # used by the filter box\n  level: Intermediate                 # Beginner, Intermediate or Advanced\n  languages: \"English, Bahasa Indonesia\"\n  time: \"About 6 hours\"\n  maintainer: \"Your Name\"\n  path: https://osgeo.id/your-repo/   # leave out until it is published\n  repo: https://github.com/osgeoid/your-repo\n  status: \"In preparation\"            # optional, shown as a badge\n  lang: en                            # en in en/learn/, id in id/learn/\n\n\n\n\n\n\n\n\nField\nRequired\nNotes\n\n\n\n\ntitle\nyes\nName of the tutorial.\n\n\ndescription\nyes\nWhat the reader will be able to do.\n\n\ntools\nyes\nSoftware and packages, written as their projects write them.\n\n\nlevel\nyes\nBeginner, Intermediate or Advanced (Pemula, Menengah, Mahir).\n\n\nlanguages\nyes\nLanguages the tutorial is available in.\n\n\ntime\nrecommended\nHonest estimate for a first run through.\n\n\nmaintainer\nyes\nWho answers issues.\n\n\npath\nwhen live\nAddress of the tutorial site.\n\n\nrepo\nrecommended\nSource repository.\n\n\nstatus\noptional\nFor example “In preparation” or “Being updated”.\n\n\nlang\nyes\nen or id: sets the card’s labels."
+  },
+  {
+    "objectID": "en/learn/contribute.html#inside-the-tutorial-repository",
+    "href": "en/learn/contribute.html#inside-the-tutorial-repository",
+    "title": "Add a tutorial",
+    "section": "Inside the tutorial repository",
+    "text": "Inside the tutorial repository\nA short checklist for the repository itself:\n\nREADME.md: what the tutorial teaches, who it is for, how to run it, who maintains it.\nLICENSE: the licence for text and code.\nAn environment file (environment.yml, requirements.txt or similar) with versions.\nData: where each dataset comes from, under which licence, and how to download it. Do not commit large data files.\nA link back to osgeo.id so readers can find the rest of the community.\n\nQuestions? Ask on the mailing list or in the Telegram group."
+  },
+  {
+    "objectID": "en/events.html#upcoming-events",
+    "href": "en/events.html#upcoming-events",
+    "title": "Events",
+    "section": "Upcoming Events",
+    "text": "Upcoming Events\n\n\n\nOCT 27\n\n\nWorkshop: Mergin Maps by OSGeo.ID\nLocation: Semarang, Indonesia Date: Tuesday, 27 October 2026, 13:00 WIB onwards\nHands-on collaborative field mapping with Mergin Maps and QGIS. Part of FIT ISI & GEODETA 2026 - free for participants.\n\n\n\n\nNOV 21\n\n\nQGIS Workshop - Semarang\nLocation: Semarang, Indonesia Date: Saturday, 21 November 2026\nA hands-on QGIS workshop held during PostGIS Day week, alongside the global GIS Day (18 November) and PostGIS Day (19 November) celebrations. Suitable for newcomers and for anyone wanting to move from proprietary GIS to open source.\nRegistration details will be announced on our mailing list and Telegram group.\n\n\n\nNo events are scheduled at the moment. New workshops and meetups are announced on our mailing list and Telegram group - and if you would like to host one, get in touch."
+  },
+  {
+    "objectID": "en/events.html#past-events",
+    "href": "en/events.html#past-events",
+    "title": "Events",
+    "section": "Past Events",
+    "text": "Past Events\n\n2026\n\nFOSS4G Hiroshima 2026: Hiroshima, Japan, 30 August – 3 September (OSGeo Indonesia delegation)\nOpenStreetMap Mapathon: Online / Multiple Locations, 25 August\nFOSS4G Asia 2026: June\nOSGeo Indonesia Meetup: Bandung, May\nQGIS Workshop: Jakarta, April\n\n\n\n2025\n\nFOSS4G 2025: Auckland, New Zealand (OSGeo Indonesia delegation)\nQGIS Workshop Series: Jakarta, Bandung, Surabaya\nOSGeo Indonesia Annual Meetup: Yogyakarta\nHumanitarian OpenStreetMap Mapathon: Online, nationwide participation\n\n\n\n2024\n\nFOSS4G Asia 2024: Community participation\nGeoNode Training Workshop: Jakarta\nOpen Data Day Indonesia: Multiple cities\nUniversity GIS Day Celebrations: Partner universities across Indonesia\n\n\n\n2019\n\nMeet up Perdana OSGeo ID: 4 October 2019, the chapter’s first community meetup"
+  },
+  {
+    "objectID": "en/events.html#host-an-event",
+    "href": "en/events.html#host-an-event",
+    "title": "Events",
+    "section": "Host an Event",
+    "text": "Host an Event\nInterested in hosting an OSGeo Indonesia event in your city or institution? We provide:\n\nWorkshop materials and curricula\nSpeaker and trainer connections\nPromotion through our community channels\nOSGeo branding and support\n\nContact us to discuss hosting an event."
+  },
+  {
+    "objectID": "en/blog.html",
+    "href": "en/blog.html",
+    "title": "Blog",
+    "section": "",
+    "text": "Blog\nNews, tips and maps from the Indonesian open source geospatial community\n\n\n\nWritten by members, signed by their authors. Use the categories on the right to filter:\n\nnews and announcement: what is happening in the community\nevent-report: notes from workshops, meetups and conferences\ntips-and-tricks: a quick technique, shortcut or fix that fits in one post. Full step-by-step tutorials have their own site under Learn\nmap-showcase: a map you made with open source tools, and how you made it\n\nWant to write? Anyone can, in English or Bahasa Indonesia. See the contributing guide: you keep the byline, and the full edit history of every post is public on GitHub.\n\n\n   \n    \n    \n      Order By\n      Default\n      \n        Date - Oldest\n      \n      \n        Date - Newest\n      \n      \n        Title\n      \n      \n        Author\n      \n    \n  \n    \n      \n      \n    \n\n\n\n\n\n\n\n\n\n\nOSGeo Indonesia at FOSS4G 2026 Hiroshima\n\n\n\nevent-report\n\nfoss4g\n\ncommunity\n\n\n\n\nA research paper, a step toward an official OSGeo Indonesia chapter, and new connections from FOSS4G 2026 in Hiroshima, Japan.\n\n\n\n\n\n\nOct 24, 2026\n\n\nDr. Firman Hadi\n\n4 min\n\n\n\n\n\n\n\n\n\n\n\nWorkshop: Mergin Maps by OSGeo.ID at FIT ISI & GEODETA 2026\n\n\n\nannouncement\n\nqgis\n\n\n\n\nA free, hands-on Mergin Maps workshop for FIT ISI & GEODETA 2026 participants - Tuesday, 27 October 2026, from 13:00 WIB in Semarang.\n\n\n\n\n\n\nOct 24, 2026\n\n\nOSGeo Indonesia\n\n2 min\n\n\n\n\n\n\n\n\n\n\n\nWrite for osgeo.id: the community site is now open to contributors\n\n\n\nannouncement\n\ncommunity\n\n\n\n\nThe website has a News section. Anyone in the community can submit a post, keep their byline, and have their name recorded in the site’s public history.\n\n\n\n\n\n\nSep 4, 2026\n\n\nFirman Hadi\n\n2 min\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "en/about/contact.html#connect-with-us",
+    "href": "en/about/contact.html#connect-with-us",
+    "title": "Contact",
+    "section": "Connect With Us",
+    "text": "Connect With Us\nWe’d love to hear from you! Whether you have questions about open source geospatial tools, want to get involved with the community, or are interested in partnering with us, feel free to reach out.\nOrganisation contact: Dr. Firman Hadi, President of OSGeo Indonesia (Department of Geodetic Engineering, Universitas Diponegoro).\n\n\n\n\n\n\nEmail\nFor general inquiries and information:\ninfo@osgeo.id\n\n\n\n\n\n\n\nWebsite\nVisit our GitHub repository and website:\nosgeo.id\n\n\n\n\n\n\n\nSocial Media\nFollow us for updates and news:\n@osgeoid\n\n\n\n\n\n\n\nTelegram\nChat with the community day to day:\nt.me/osgeoid\n\n\n\n\n\n\n\nWiki\nChapter documentation on the OSGeo wiki:\nwiki.osgeo.org/wiki/OSGeoID\n\n\n\n\n\n\n\nGitHub\nOur code, data, and this website:\ngithub.com/osgeoid"
+  },
+  {
+    "objectID": "en/about/contact.html#mailing-list",
+    "href": "en/about/contact.html#mailing-list",
+    "title": "Contact",
+    "section": "Mailing List",
+    "text": "Mailing List\nOur mailing list is hosted by OSGeo and is the chapter’s official discussion channel.\nSubscribe to the indonesia mailing list\nAnyone can join - subscription is free and open. We send regular updates about:\n\nUpcoming workshops and training events\nCommunity meetups and conferences\nOpen source geospatial news relevant to Indonesia\nJob opportunities and collaborations\n\nArchives of past discussions are available at lists.osgeo.org/pipermail/indonesia."
+  },
+  {
+    "objectID": "en/about/contact.html#for-organizations",
+    "href": "en/about/contact.html#for-organizations",
+    "title": "Contact",
+    "section": "For Organizations",
+    "text": "For Organizations\n\nPartnership Opportunities\nOSGeo Indonesia welcomes partnerships with:\n\nGovernment agencies: Adopt open source geospatial tools for spatial data infrastructure\nUniversities: Integrate open source GIS into curricula through Geo for All\nNGOs: Leverage open source tools for development and humanitarian projects\nPrivate sector: Discover cost-effective, powerful geospatial solutions\n\n\n\nSponsorship\nSupport the open source geospatial community in Indonesia. Sponsors help us organize workshops, meetups, and conferences that build geospatial capacity across the archipelago."
+  },
+  {
+    "objectID": "en/about/contact.html#become-a-member",
+    "href": "en/about/contact.html#become-a-member",
+    "title": "Contact",
+    "section": "Become a Member",
+    "text": "Become a Member\nJoining OSGeo Indonesia is free and open to everyone. As a member you can:\n\nParticipate in community events and workshops\nNetwork with geospatial professionals across Indonesia\nContribute to open source geospatial projects\nAccess training materials and resources"
+  },
+  {
+    "objectID": "en/about/brand.html#which-logo-to-use",
+    "href": "en/about/brand.html#which-logo-to-use",
+    "title": "Logo & brand",
+    "section": "Which logo to use",
+    "text": "Which logo to use\nThere are seven logos: three versions of the OSGeo Indonesia logo, the OSGeo Indonesia emblem, and three versions of the OSGeo emblem. Each comes as SVG (scalable, best for print and the web) and PNG. Pick by background:\n\nlight background: the colour version\ndark background or photo: the white (reverse) version\none-colour printing, stamps, engraving: the black version\n\n\n\n\n\n\nOSGeo Indonesia logo, colour Default. Light backgrounds. SVG · PNG\n\n\n\n\n\nOSGeo Indonesia logo, white Dark backgrounds and photos. SVG · PNG\n\n\n\n\n\nOSGeo Indonesia logo, black When colour is not available. SVG · PNG\n\n\n\n\n\nOSGeo Indonesia emblem Square spaces: avatars, favicons, stickers. SVG · PNG\n\n\n\n\n\nOSGeo emblem, colour The foundation’s mark, for OSGeo-wide material. SVG · PNG\n\n\n\n\n\nOSGeo emblem, white Dark backgrounds. SVG · PNG\n\n\n\n\n\nOSGeo emblem, black When colour is not available. SVG · PNG\n\n\nAll files, including the full style guide, are also in the branding folder of the osgeoid repository."
+  },
+  {
+    "objectID": "en/about/brand.html#colours",
+    "href": "en/about/brand.html#colours",
+    "title": "Logo & brand",
+    "section": "Colours",
+    "text": "Colours\n\n\nOSGeo green#4DB05BRGB 77 176 91\n\n\nOSGeo dark green#003A40RGB 0 58 64\n\n\nPut dark green text on OSGeo green, never white: white on green is hard to read (contrast 2.7:1, below the WCAG AA minimum of 4.5:1), while dark green on green passes (4.6:1)."
+  },
+  {
+    "objectID": "en/about/brand.html#fonts",
+    "href": "en/about/brand.html#fonts",
+    "title": "Logo & brand",
+    "section": "Fonts",
+    "text": "Fonts\n\nMiriam Libre (bold) for headings\nSintony (regular) for body text\n\nBoth are free under the SIL Open Font License, and both are in the branding/fonts folder."
+  },
+  {
+    "objectID": "en/about/brand.html#rules-for-using-the-logo",
+    "href": "en/about/brand.html#rules-for-using-the-logo",
+    "title": "Logo & brand",
+    "section": "Rules for using the logo",
+    "text": "Rules for using the logo\nFrom the OSGeo Branding Style Guide:\n\nUse the logo for OSGeo Indonesia activities, not to promote a private business or an individual.\nUse only the files above. Keep the proportions and leave clear space around the logo.\nDo not change the colours, rotate, outline or add shadows, and do not separate the compass from the text.\nDo not place the logo on green or on colours of similar value: use the white version on dark backgrounds instead.\nDo not show the OSGeo logo larger than our own logo.\nMinimum printed size: 25 mm wide for colour, 50 mm for black and white.\nOn photos, darken the photo with a 50% dark green or black layer and place the white logo on top. Compass-point shapes that touch the edge of the frame, with OSGeo green on top, are the brand’s graphic element.\n\nNot sure which file fits? Ask in the Telegram group."
+  },
+  {
+    "objectID": "en/about/osgeoid.html#who-we-are",
+    "href": "en/about/osgeoid.html#who-we-are",
+    "title": "About OSGeo Indonesia",
+    "section": "Who we are",
+    "text": "Who we are\nOSGeo Indonesia (OSGeo ID) is the Indonesian community of the Open Source Geospatial Foundation (OSGeo): people who use, teach and develop open source remote sensing and GIS software in Indonesia. A proposal to become an official OSGeo local chapter was discussed with OSGeo Board members at FOSS4G 2026, and the community is preparing the application (report).\nIndonesia is an archipelago, and its geospatial work spans disaster management, environmental monitoring, urban planning and maritime governance. Open source geospatial tools give agencies, universities, companies and individuals across the country the same capable software, free to use, study and adapt."
+  },
+  {
+    "objectID": "en/about/osgeoid.html#what-we-work-for",
+    "href": "en/about/osgeoid.html#what-we-work-for",
+    "title": "About OSGeo Indonesia",
+    "section": "What we work for",
+    "text": "What we work for\n\nPromote open source geospatial software and open data in Indonesian institutions\nSupport the development and localisation of geospatial tools for Indonesian users\nConnect geospatial professionals, researchers and students across the archipelago\nEducate through open tutorials and workshops, in Bahasa Indonesia and English\nAdvocate for open standards and open data in Indonesia’s geospatial infrastructure"
+  },
+  {
+    "objectID": "en/about/osgeoid.html#history",
+    "href": "en/about/osgeoid.html#history",
+    "title": "About OSGeo Indonesia",
+    "section": "History",
+    "text": "History\n\n2007. The initiative started after a FOSS4G Training for Trainers held at BPPT, where Arnulf Christl, then President of OSGeo, came as a trainer and taught Mapbender.\n4 October 2019. After a long quiet period, OSGeo ID became active again with its first meetup, at the HOT OSM Indonesia office in Jakarta. Four people presented: Yantisa Akhadi, Andy Prasetya, Benny Istanto, and Iqnaul Siregar.\n\n\n\n\nThe first meetup after the re-launch, HOT OSM Indonesia office, Jakarta, 4 October 2019.\n\n\n\n2026. The community runs workshops in Semarang, opens this site to contributors, and takes the proposal for an official chapter to FOSS4G in Hiroshima. See the Blog and Events."
+  },
+  {
+    "objectID": "en/about/osgeoid.html#people",
+    "href": "en/about/osgeoid.html#people",
+    "title": "About OSGeo Indonesia",
+    "section": "People",
+    "text": "People\nWhile OSGeo Indonesia’s application to become an official OSGeo local chapter is in progress, participants at the community’s meetups have agreed, since 2019, that Dr. Firman Hadi leads OSGeo Indonesia as its President.\n\n\n\n\n\n\nDr. Firman Hadi\nPresident, OSGeo Indonesia Department of Geodetic Engineering, Universitas Diponegoro, Semarang. GitHub"
+  },
+  {
+    "objectID": "en/about/osgeoid.html#logo-and-brand",
+    "href": "en/about/osgeoid.html#logo-and-brand",
+    "title": "About OSGeo Indonesia",
+    "section": "Logo and brand",
+    "text": "Logo and brand\nOSGeo Indonesia has its own logo and emblem, built on the OSGeo brand. If you need a logo for an event, a slide deck or a poster, see Logo & brand: every version, ready to download, with the colours, fonts and rules for using them."
+  },
+  {
+    "objectID": "en/about/osgeoid.html#how-we-work",
+    "href": "en/about/osgeoid.html#how-we-work",
+    "title": "About OSGeo Indonesia",
+    "section": "How we work",
+    "text": "How we work\nWe follow the OSGeo Code of Conduct in every activity, online and offline. Decisions and announcements go through the indonesia mailing list, hosted by OSGeo; day-to-day talk happens on Telegram. Everything we publish, including this site, is open on GitHub.\nWant to reach us? See Contact."
+  },
+  {
+    "objectID": "en/community.html#welcome-to-osgeo-indonesia",
+    "href": "en/community.html#welcome-to-osgeo-indonesia",
+    "title": "Community",
+    "section": "Welcome to OSGeo Indonesia",
+    "text": "Welcome to OSGeo Indonesia\nThe OSGeo Indonesia community brings together geospatial professionals, developers, researchers, students, and enthusiasts from across the Indonesian archipelago. Whether you’re a seasoned GIS expert or just getting started, there’s a place for you here."
+  },
+  {
+    "objectID": "en/community.html#how-to-get-involved",
+    "href": "en/community.html#how-to-get-involved",
+    "title": "Community",
+    "section": "How to Get Involved",
+    "text": "How to Get Involved\n\n\n\n\n\n\nJoin the Discussion\nConnect with fellow community members on the indonesia mailing list and our Telegram group. Share knowledge, ask questions, and collaborate on projects.\n\n\n\n\n\n\n\nAttend Events\nJoin our workshops, meetups, and conferences held across Indonesia. From beginner tutorials to advanced technical sessions.\n\n\n\n\n\n\n\nContribute Code\nHelp improve open source geospatial projects. Whether it’s fixing bugs, adding features, writing documentation, or translating - every contribution matters.\n\n\n\n\n\n\n\nMap with Us\nJoin OpenStreetMap mapping activities and humanitarian mapping events. Help improve the map of Indonesia.\n\n\n\n\n\n\n\nGeo for All\nOSGeo’s education initiative. We work with Indonesian universities to bring open source geospatial tools into teaching and research.\n\n\n\n\n\n\n\nSpread the Word\nHelp promote open source geospatial technologies in your organization, community, or university."
+  },
+  {
+    "objectID": "en/community.html#community-channels",
+    "href": "en/community.html#community-channels",
+    "title": "Community",
+    "section": "Community Channels",
+    "text": "Community Channels\nEverything the chapter runs on is open and public - pick whichever suits you:\n\n\n\nChannel\nWhat it’s for\nWhere\n\n\n\n\nMailing list\nOfficial announcements and longer discussions\nlists.osgeo.org/mailman/listinfo/indonesia\n\n\nTelegram\nDay-to-day questions and quick help\nt.me/osgeoid\n\n\nWiki\nChapter documentation, meeting notes, and history\nwiki.osgeo.org/wiki/OSGeoID\n\n\nGitHub\nCode, data, and this website\ngithub.com/osgeoid\n\n\nTwitter/X\nNews and event announcements\n@osgeoid\n\n\n\nThe mailing list is hosted on OSGeo’s own infrastructure and is the channel of record for chapter business. New members are encouraged to subscribe there first."
+  },
+  {
+    "objectID": "en/community.html#regional-communities",
+    "href": "en/community.html#regional-communities",
+    "title": "Community",
+    "section": "Regional Communities",
+    "text": "Regional Communities\nIndonesia’s geospatial open source community spans the entire archipelago. We have active members and contributors in major cities including:\n\nJakarta: Government agencies, NGOs, and the private sector\nBandung: University research groups and tech communities\nYogyakarta: Academic institutions and mapping communities\nSurabaya: Regional government and development organizations\nMakassar: Eastern Indonesia geospatial hub\nDenpasar: Tourism and environmental mapping\nMedan: Sumatra regional community"
+  },
+  {
+    "objectID": "en/community.html#universities",
+    "href": "en/community.html#universities",
+    "title": "Community",
+    "section": "Universities",
+    "text": "Universities\nAcademic partners advancing open source geospatial education and research across Indonesia:\n\nDepartment of Geodetic Engineering, Universitas Diponegoro: Semarang Contact person: Dr. Firman Hadi, S.Si., M.T."
+  },
+  {
+    "objectID": "en/community.html#osgeo-initiatives",
+    "href": "en/community.html#osgeo-initiatives",
+    "title": "Community",
+    "section": "OSGeo initiatives",
+    "text": "OSGeo initiatives\nOSGeo Indonesia takes part in the foundation’s global programmes: the FOSS4G conferences, the Geo for All education network, and OSGeoLive, which we use in workshops. OSGeo has also taken part in Google Summer of Code as a mentoring organisation, a way for Indonesian students to contribute to geospatial projects with guidance from experienced developers. See OSGeo global for an overview."
+  },
+  {
+    "objectID": "en/community.html#code-of-conduct",
+    "href": "en/community.html#code-of-conduct",
+    "title": "Community",
+    "section": "Code of Conduct",
+    "text": "Code of Conduct\nAll OSGeo Indonesia community activities follow the OSGeo Code of Conduct. We are committed to providing a welcoming and inclusive environment for everyone, regardless of gender, gender identity, sexual orientation, disability, physical appearance, body size, race, ethnicity, age, religion, or nationality."
+  },
+  {
+    "objectID": "en/index.html#get-involved",
+    "href": "en/index.html#get-involved",
+    "title": "OSGeo Indonesia",
+    "section": "Get involved",
+    "text": "Get involved\nDeveloper, researcher, student, teacher or mapping enthusiast: there is a place for you in OSGeo Indonesia.\nJoin the community Contact us"
+  },
+  {
+    "objectID": "en/learn/software.html#desktop-applications",
+    "href": "en/learn/software.html#desktop-applications",
+    "title": "Software",
+    "section": "Desktop Applications",
+    "text": "Desktop Applications\n\n\n QGIS\nThe leading open source desktop GIS. Create, edit, visualize, analyze, and publish geospatial information. QGIS is widely adopted across Indonesian government agencies, universities, and NGOs.\nVisit Project →\n\n\n GRASS GIS\nGeographic Resources Analysis Support System. A powerful suite for geospatial data management, image processing, spatial modeling, and visualization with over 500 modules.\nVisit Project →\n\n\n gvSIG\nA desktop GIS application designed for capturing, storing, handling, analyzing, and deploying geographic information. Available in Bahasa Indonesia.\nVisit Project →"
+  },
+  {
+    "objectID": "en/learn/software.html#geospatial-libraries",
+    "href": "en/learn/software.html#geospatial-libraries",
+    "title": "Software",
+    "section": "Geospatial Libraries",
+    "text": "Geospatial Libraries\n\n\n GDAL/OGR\nThe essential translator library for raster and vector geospatial data formats. Supports hundreds of formats and is the backbone of most geospatial software.\nVisit Project →\n\n\nGEOS\nGeometry Engine Open Source. A C/C++ library for computational geometry with a focus on algorithms used in geographic information systems software.\nVisit Project →\n\n\nPROJ\nCartographic projections and coordinate transformations library. Essential for working with Indonesia’s various coordinate reference systems.\nVisit Project →"
+  },
+  {
+    "objectID": "en/learn/software.html#web-mapping",
+    "href": "en/learn/software.html#web-mapping",
+    "title": "Software",
+    "section": "Web Mapping",
+    "text": "Web Mapping\n\n\n GeoServer\nAn open source server for sharing geospatial data. Designed for interoperability, it publishes data from any major spatial data source using open standards (WMS, WFS, WCS).\nVisit Project →\n\n\n MapServer\nA platform for publishing spatial data and interactive mapping applications to the web. Supports OGC standards and runs on all major operating systems.\nVisit Project →\n\n\n OpenLayers\nA high-performance, feature-packed JavaScript library for creating interactive maps on the web. Powers many Indonesian geoportal applications.\nVisit Project →\n\n\nLeaflet\nThe leading open source JavaScript library for mobile-friendly interactive maps. Lightweight and perfect for web mapping applications.\nVisit Project →"
+  },
+  {
+    "objectID": "en/learn/software.html#spatial-databases",
+    "href": "en/learn/software.html#spatial-databases",
+    "title": "Software",
+    "section": "Spatial Databases",
+    "text": "Spatial Databases\n\n\n PostGIS\nSpatial database extender for PostgreSQL. Adds support for geographic objects allowing location queries to be run in SQL. The standard for enterprise geospatial data management.\nVisit Project →\n\n\nSpatiaLite\nA spatial extension for SQLite. A lightweight, self-contained spatial database ideal for mobile and embedded applications.\nVisit Project →"
+  },
+  {
+    "objectID": "en/learn/software.html#content-management-catalogs",
+    "href": "en/learn/software.html#content-management-catalogs",
+    "title": "Software",
+    "section": "Content Management & Catalogs",
+    "text": "Content Management & Catalogs\n\n\n GeoNode\nA web-based platform for developing geospatial information systems and deploying spatial data infrastructures. Used by several Indonesian agencies for data sharing.\nVisit Project →\n\n\n GeoNetwork\nA catalog application to manage spatially referenced resources. Provides metadata editing and search functions and supports OGC standards.\nVisit Project →\n\n\n pycsw\nAn OGC CSW server implementation written in Python. Enables publishing and discovery of geospatial metadata via OGC standards.\nVisit Project →"
+  },
+  {
+    "objectID": "en/learn/software.html#community-projects",
+    "href": "en/learn/software.html#community-projects",
+    "title": "Software",
+    "section": "Community Projects",
+    "text": "Community Projects\n\n\nOpenStreetMap\nThe free, editable map of the world. Indonesia is home to one of the most active OSM communities globally, with significant contributions to humanitarian mapping.\nVisit Project →\n\n\n OSGeoLive\nA self-contained bootable DVD/USB with pre-configured open source geospatial applications. Perfect for workshops and trying out geospatial software.\nVisit Project →"
+  },
+  {
+    "objectID": "en/osgeo.html#foundation",
+    "href": "en/osgeo.html#foundation",
+    "title": "OSGeo global",
+    "section": " The Foundation",
+    "text": "The Foundation\nThe Open Source Geospatial Foundation (OSGeo) is a not-for-profit organisation whose mission is to foster global adoption of open geospatial technology. It gives its projects financial, organisational and legal support, through a United States entity and a Dutch foundation (stichting).\nOSGeo also has local chapters, where members in one country, region or language meet. OSGeo Indonesia is the community for Indonesia; a proposal to become an official chapter was discussed with OSGeo Board members at FOSS4G 2026 (report).\nAbout OSGeo on osgeo.org · Local chapters"
+  },
+  {
+    "objectID": "en/osgeo.html#projects",
+    "href": "en/osgeo.html#projects",
+    "title": "OSGeo global",
+    "section": " Projects",
+    "text": "Projects\nOSGeo lists two kinds of software. OSGeo Projects have been through OSGeo’s mentoring (incubation) process; OSGeo Community projects have joined the foundation without it. Between them they cover desktop GIS, spatial databases, web mapping and the libraries underneath, such as QGIS, GRASS, PostGIS, GDAL and GeoServer.\nOur own software page introduces the tools taught in our tutorials and workshops.\nAll projects on osgeo.org"
+  },
+  {
+    "objectID": "en/osgeo.html#osgeolive",
+    "href": "en/osgeo.html#osgeolive",
+    "title": "OSGeo global",
+    "section": " OSGeoLive",
+    "text": "OSGeoLive\nOSGeoLive is a self-contained bootable distribution of open source geospatial software: a way to try many of the projects without installing each one. It is handy for workshops and teaching.\nOSGeoLive on osgeo.org"
+  },
+  {
+    "objectID": "en/osgeo.html#foss4g",
+    "href": "en/osgeo.html#foss4g",
+    "title": "OSGeo global",
+    "section": " FOSS4G",
+    "text": "FOSS4G\nFOSS4G (Free and Open Source Software for Geospatial) is OSGeo’s annual global conference, held in a different city each year since 2004. Many regions and countries also host smaller FOSS4G events. Members of OSGeo Indonesia took part in FOSS4G 2026 in Hiroshima.\nFOSS4G on osgeo.org"
+  },
+  {
+    "objectID": "en/osgeo.html#geoforall",
+    "href": "en/osgeo.html#geoforall",
+    "title": "OSGeo global",
+    "section": " GeoForAll",
+    "text": "GeoForAll\nGeo for All is OSGeo’s committee for educational outreach. It brings together universities and schools that teach and research with open geospatial software, through a network of Geo for All labs. Indonesian universities are welcome to join.\nGeo for All on osgeo.org"
+  },
+  {
+    "objectID": "en/osgeo.html#membership",
+    "href": "en/osgeo.html#membership",
+    "title": "OSGeo global",
+    "section": " Membership",
+    "text": "Membership\nAnyone can take part in OSGeo. There are three levels, none with a fee:\n\nParticipant: anyone who takes part in OSGeo activities.\nMember: register yourself on the osgeo.org website.\nCharter Member: nominated and voted in by existing Charter Members, who also elect the Board.\n\nMembership rules on osgeo.org"
+  },
+  {
+    "objectID": "en/posts/2026-10-24-foss4g-2026-hiroshima/index.html",
+    "href": "en/posts/2026-10-24-foss4g-2026-hiroshima/index.html",
+    "title": "OSGeo Indonesia at FOSS4G 2026 Hiroshima",
+    "section": "",
+    "text": "At the OSGeo booth, FOSS4G 2026\nFOSS4G 2026, the annual global conference of the Open Source Geospatial Foundation (OSGeo), took place in Hiroshima, Japan, from 30 August to 3 September 2026. Workshops ran at the RCC Cultural Center, and the main conference was held at the International Conference Center Hiroshima in the Hiroshima Peace Memorial Park.\nDr. Firman Hadi of the Department of Geodetic Engineering, Universitas Diponegoro, represented the Indonesian community with two goals: present research at the Academic Track, and bring the proposal for an official OSGeo Indonesia chapter directly to the OSGeo Board."
+  },
+  {
+    "objectID": "en/posts/2026-10-24-foss4g-2026-hiroshima/index.html#toward-an-official-osgeo-indonesia-chapter",
+    "href": "en/posts/2026-10-24-foss4g-2026-hiroshima/index.html#toward-an-official-osgeo-indonesia-chapter",
+    "title": "OSGeo Indonesia at FOSS4G 2026 Hiroshima",
+    "section": "Toward an official OSGeo Indonesia chapter",
+    "text": "Toward an official OSGeo Indonesia chapter\nThe main mission of the trip was to open the formal path to an Indonesian chapter. Firman met with two OSGeo Board members, Vicky Vergara (pgRouting project lead) and Marco Bernasocchi (QGIS.org Chair, creator of QField, and CEO of OPENGIS.ch), to discuss the steps involved. Vicky Vergara will bring the proposal to an OSGeo Board meeting. While we wait for the Board’s decision, this site, osgeo.id, serves as the community’s home.\n\n“Meeting the OSGeo Board in person is an important step toward giving Indonesia’s open source geospatial community an official home at the global level.”"
+  },
+  {
+    "objectID": "en/posts/2026-10-24-foss4g-2026-hiroshima/index.html#academic-track-paper",
+    "href": "en/posts/2026-10-24-foss4g-2026-hiroshima/index.html#academic-track-paper",
+    "title": "OSGeo Indonesia at FOSS4G 2026 Hiroshima",
+    "section": "Academic Track paper",
+    "text": "Academic Track paper\n\n\n\nPresenting at the Academic Track, 2 September 2026\n\n\nOn 2 September, Firman presented “Open-Source Spatiotemporal Traffic Congestion Analysis at City Scale: A Reproducible Python Pipeline Combining PySAL, OSMnx, and Multilevel Modeling” by Firman Hadi, Fauzan Abdullah, Yasser Wahyuddin, and L.M. Sabri.\nThe work is an MIT-licensed Python package that brings together traffic data collection from multiple providers, OpenStreetMap-based road segment matching with stable segment IDs, modular analysis, and multilevel variance decomposition in one reproducible workflow. It was tested on 316 million traffic observations in Jakarta, Bandung, and Semarang, reaching a 99.8% segment match rate across more than 50,000 snapshots, and the full pipeline runs in about fifteen minutes on consumer hardware.\nThe paper is published in The International Archives of the Photogrammetry, Remote Sensing and Spatial Information Sciences, Vol. L-4/W1-2026, pp. 49–56: doi:10.5194/isprs-archives-L-4-W1-2026-49-2026."
+  },
+  {
+    "objectID": "en/posts/2026-10-24-foss4g-2026-hiroshima/index.html#workshops-and-keynotes",
+    "href": "en/posts/2026-10-24-foss4g-2026-hiroshima/index.html#workshops-and-keynotes",
+    "title": "OSGeo Indonesia at FOSS4G 2026 Hiroshima",
+    "section": "Workshops and keynotes",
+    "text": "Workshops and keynotes\n\nGeoAI with City2Graph: a workshop by Yuta Sato (University of Liverpool) on turning urban geospatial data into graphs with GeoPandas, NetworkX, OSMnx, and City2Graph, then clustering city neighbourhoods with Graph Neural Networks in PyTorch Geometric.\nHow Our Community Was Born: Markus Neteler and Prof. Venkatesh Raghavan looked back on more than 20 years of FOSS4G, followed by the OSGeo Board on where the foundation is heading, including the role of local chapters.\nMemory, Technology, and Peace: Prof. Hidenori Watanave (The University of Tokyo) showed how maps, satellite imagery, digital archives, and AI help pass on memories of war and disaster, including the Hiroshima Archive.\nSustaining Open Source: Lander Jiménez Ocio (Mondragon University) presented the worker-owned Mondragon cooperative model as inspiration for keeping open source projects sustainable.\nMapping for a Sustainable World: Dr. Britta Ricker (Utrecht University), followed by a panel with UNHCR, UNDP, UN-SPIDER, UNITAR, and Japan’s IPA on geospatial technology for humanitarian work and disaster risk reduction.\n\n\n\n\nOpening of the conference at Phoenix Hall"
+  },
+  {
+    "objectID": "en/posts/2026-10-24-foss4g-2026-hiroshima/index.html#new-connections",
+    "href": "en/posts/2026-10-24-foss4g-2026-hiroshima/index.html#new-connections",
+    "title": "OSGeo Indonesia at FOSS4G 2026 Hiroshima",
+    "section": "New connections",
+    "text": "New connections\nConversations outside the sessions opened several possible collaborations:\n\nMIERUNE Inc. and Kartoza: QGIS training content and QGIS training certification\nAsian Institute of Technology: doctoral student research with Prof. Sarawut Ninsawat\nNara Medical University: spatial statistics in epidemiology\nLocationMind Inc.: understanding population mobility from mobile device data\nNils Nolde (Valhalla maintainer): open source routing for congestion research\nAzukiMap K.K.: running a business built on FOSS4G"
+  },
+  {
+    "objectID": "en/posts/2026-10-24-foss4g-2026-hiroshima/index.html#whats-next",
+    "href": "en/posts/2026-10-24-foss4g-2026-hiroshima/index.html#whats-next",
+    "title": "OSGeo Indonesia at FOSS4G 2026 Hiroshima",
+    "section": "What’s next",
+    "text": "What’s next\n\nFollow up on the OSGeo Board’s decision, prepare the chapter application, and keep building osgeo.id\nDevelop QGIS training materials and explore certification with Kartoza\nContinue research collaborations started in Hiroshima\nBring what we learned into GIS, remote sensing, and spatial analysis teaching\n\nWant to help build OSGeo Indonesia? Join the community.\nRead the Universitas Diponegoro press release (in Indonesian)."
+  },
+  {
+    "objectID": "en/privacy.html#what-we-collect-directly",
+    "href": "en/privacy.html#what-we-collect-directly",
+    "title": "Privacy",
+    "section": "What we collect directly",
+    "text": "What we collect directly\nNothing. This site has no forms, no accounts and no comments. If you write to us on the mailing list, Telegram or GitHub, that message is held by that service under its own terms, and you can see who reads it there."
+  },
+  {
+    "objectID": "en/privacy.html#google-analytics-only-if-you-agree",
+    "href": "en/privacy.html#google-analytics-only-if-you-agree",
+    "title": "Privacy",
+    "section": "Google Analytics, only if you agree",
+    "text": "Google Analytics, only if you agree\nWe use Google Analytics 4 to count visits and see which pages get read, so we know which tutorials and events are useful.\nOn your first visit a banner asks whether to allow it. Until you accept, the Analytics script is not loaded at all: your browser sends nothing to Google. If you accept, Google sets its own cookies and receives your IP address and the pages you visit, as described in how Google uses information from sites that use its services.\nYou can change your choice at any time with Cookie settings at the bottom of every page. Withdrawing it turns Analytics off and deletes Google’s cookies for this site."
+  },
+  {
+    "objectID": "en/privacy.html#cookies-and-browser-storage",
+    "href": "en/privacy.html#cookies-and-browser-storage",
+    "title": "Privacy",
+    "section": "Cookies and browser storage",
+    "text": "Cookies and browser storage\n\n\n\nName\nSet by\nWhat it does\n\n\n\n\nGoogle Analytics cookies\nGoogle, only after you accept\nCount visits and tell one visit from another (how Google uses cookies)\n\n\nosgeoid-analytics-consent (browser storage)\nthis site\nRemembers whether you allowed Analytics. Stays in your browser.\n\n\nosgeoid-lang-hint-dismissed (browser storage)\nthis site\nRemembers that you closed the “Baca dalam Bahasa Indonesia” hint. Stays in your browser.\n\n\n\nThis site sets no cookies of its own.\nBlocking or clearing cookies will not break anything here, and every page is readable with JavaScript turned off."
+  },
+  {
+    "objectID": "en/privacy.html#everything-else",
+    "href": "en/privacy.html#everything-else",
+    "title": "Privacy",
+    "section": "Everything else",
+    "text": "Everything else\n\nHosting. The site is published with GitHub Pages, so GitHub serves every request and logs it the way any web server does.\nFonts, images and code are served from osgeo.id itself, not from font or script CDNs.\nLinks to other sites are just links. Nothing loads from them until you click.\nLanguage. Opening osgeo.id/ sends you to the Indonesian or English pages using your browser’s language setting, worked out in your browser. Your location is not looked up."
+  },
+  {
+    "objectID": "en/privacy.html#opting-out-everywhere",
+    "href": "en/privacy.html#opting-out-everywhere",
+    "title": "Privacy",
+    "section": "Opting out everywhere",
+    "text": "Opting out everywhere\nGoogle offers a browser add-on that stops Analytics on every site, not only this one. Most content blockers do the same."
+  },
+  {
+    "objectID": "en/privacy.html#your-data-at-google",
+    "href": "en/privacy.html#your-data-at-google",
+    "title": "Privacy",
+    "section": "Your data at Google",
+    "text": "Your data at Google\nIf you accepted Analytics, the data sits with Google, not with us: we only see totals in the Analytics reports. Requests to see or delete it go to Google, through its privacy controls."
+  },
+  {
+    "objectID": "en/privacy.html#children",
+    "href": "en/privacy.html#children",
+    "title": "Privacy",
+    "section": "Children",
+    "text": "Children\nThis site is not aimed at children, and we do not knowingly collect anything from them."
+  },
+  {
+    "objectID": "en/privacy.html#changes",
+    "href": "en/privacy.html#changes",
+    "title": "Privacy",
+    "section": "Changes",
+    "text": "Changes\nIf this page changes, the review date at the top changes with it."
+  },
+  {
+    "objectID": "en/privacy.html#contact",
+    "href": "en/privacy.html#contact",
+    "title": "Privacy",
+    "section": "Contact",
+    "text": "Contact\nQuestions about this page: ask in the Telegram group, on the mailing list, or open an issue on GitHub."
+  },
+  {
+    "objectID": "id/about/brand.html#logo-mana-yang-dipakai",
+    "href": "id/about/brand.html#logo-mana-yang-dipakai",
+    "title": "Logo & branding",
+    "section": "Logo mana yang dipakai",
+    "text": "Logo mana yang dipakai\nAda tujuh logo: tiga versi logo OSGeo Indonesia, emblem OSGeo Indonesia, dan tiga versi emblem OSGeo. Masing-masing tersedia dalam format SVG (bisa diperbesar tanpa pecah, paling baik untuk cetak dan web) dan PNG. Pilih sesuai latarnya:\n\nlatar terang: versi berwarna\nlatar gelap atau foto: versi putih (reverse)\ncetak satu warna, stempel, grafir: versi hitam\n\n\n\n\n\n\nLogo OSGeo Indonesia, berwarna Pilihan utama. Latar terang. SVG · PNG\n\n\n\n\n\nLogo OSGeo Indonesia, putih Latar gelap dan foto. SVG · PNG\n\n\n\n\n\nLogo OSGeo Indonesia, hitam Bila warna tidak tersedia. SVG · PNG\n\n\n\n\n\nEmblem OSGeo Indonesia Ruang persegi: foto profil, favicon, stiker. SVG · PNG\n\n\n\n\n\nEmblem OSGeo, berwarna Lambang milik yayasan, untuk materi OSGeo secara umum. SVG · PNG\n\n\n\n\n\nEmblem OSGeo, putih Latar gelap. SVG · PNG\n\n\n\n\n\nEmblem OSGeo, hitam Bila warna tidak tersedia. SVG · PNG\n\n\nSemua berkas, termasuk panduan gaya lengkapnya, juga tersedia di folder branding repositori osgeoid."
+  },
+  {
+    "objectID": "id/about/brand.html#warna",
+    "href": "id/about/brand.html#warna",
+    "title": "Logo & branding",
+    "section": "Warna",
+    "text": "Warna\n\n\nHijau OSGeo#4DB05BRGB 77 176 91\n\n\nHijau tua OSGeo#003A40RGB 0 58 64\n\n\nDi atas hijau OSGeo, pakai teks hijau tua, jangan putih: teks putih di atas hijau sulit dibaca (kontras 2,7:1, di bawah batas minimum WCAG AA 4,5:1), sedangkan hijau tua di atas hijau lolos (4,6:1)."
+  },
+  {
+    "objectID": "id/about/brand.html#font",
+    "href": "id/about/brand.html#font",
+    "title": "Logo & branding",
+    "section": "Font",
+    "text": "Font\n\nMiriam Libre (tebal) untuk judul\nSintony (reguler) untuk teks isi\n\nKeduanya gratis dengan lisensi SIL Open Font License, dan tersedia di folder branding/fonts."
+  },
+  {
+    "objectID": "id/about/brand.html#aturan-pemakaian-logo",
+    "href": "id/about/brand.html#aturan-pemakaian-logo",
+    "title": "Logo & branding",
+    "section": "Aturan pemakaian logo",
+    "text": "Aturan pemakaian logo\nDari OSGeo Branding Style Guide:\n\nPakai logo untuk kegiatan OSGeo Indonesia, bukan untuk mempromosikan usaha pribadi atau perorangan.\nPakai hanya berkas di atas. Jaga proporsinya dan beri ruang kosong di sekeliling logo.\nJangan mengubah warna, memutar, memberi garis tepi atau bayangan, dan jangan memisahkan kompas dari tulisannya.\nJangan menaruh logo di atas warna hijau atau warna yang setara gelap-terangnya: pakai versi putih di latar gelap.\nJangan menampilkan logo OSGeo lebih besar daripada logo kita sendiri.\nUkuran cetak minimum: lebar 25 mm untuk versi berwarna, 50 mm untuk hitam putih.\nDi atas foto, gelapkan foto dengan lapisan hijau tua atau hitam 50%, lalu taruh logo putih di atasnya. Bentuk mata kompas yang menyentuh tepi bidang, dengan hijau OSGeo di lapisan teratas, adalah elemen grafis identitas ini.\n\nBingung memilih berkas? Tanyakan di grup Telegram."
+  },
+  {
+    "objectID": "id/about/osgeoid.html#siapa-kami",
+    "href": "id/about/osgeoid.html#siapa-kami",
+    "title": "Tentang OSGeo Indonesia",
+    "section": "Siapa kami",
+    "text": "Siapa kami\nOSGeo Indonesia (OSGeo ID) adalah komunitas Indonesia dari Open Source Geospatial Foundation (OSGeo): wadah para pegiat yang memakai, mengajarkan, dan mengembangkan perangkat lunak penginderaan jauh dan GIS sumber terbuka di Indonesia. Usulan untuk menjadi chapter lokal resmi OSGeo telah dibahas dengan anggota Board OSGeo di FOSS4G 2026, dan komunitas sedang menyiapkan pengajuannya (laporannya).\nIndonesia adalah negara kepulauan, dan pekerjaan geospasial di sini mencakup penanggulangan bencana, pemantauan lingkungan, perencanaan kota, hingga tata kelola kelautan. Perangkat geospasial sumber terbuka memberi instansi, universitas, perusahaan, dan perorangan di seluruh negeri akses ke perangkat yang sama andalnya, bebas dipakai, dipelajari, dan disesuaikan."
+  },
+  {
+    "objectID": "id/about/osgeoid.html#yang-kami-perjuangkan",
+    "href": "id/about/osgeoid.html#yang-kami-perjuangkan",
+    "title": "Tentang OSGeo Indonesia",
+    "section": "Yang kami perjuangkan",
+    "text": "Yang kami perjuangkan\n\nMempromosikan perangkat lunak geospasial sumber terbuka dan data terbuka di institusi Indonesia\nMendukung pengembangan dan pelokalan perangkat geospasial untuk pengguna Indonesia\nMenghubungkan profesional geospasial, peneliti, dan mahasiswa di seluruh Nusantara\nMendidik lewat tutorial dan lokakarya terbuka, dalam bahasa Indonesia dan Inggris\nMengadvokasi standar terbuka dan data terbuka dalam infrastruktur geospasial Indonesia"
+  },
+  {
+    "objectID": "id/about/osgeoid.html#sejarah",
+    "href": "id/about/osgeoid.html#sejarah",
+    "title": "Tentang OSGeo Indonesia",
+    "section": "Sejarah",
+    "text": "Sejarah\n\n2007. Inisiatif ini lahir setelah Training for Trainer FOSS4G yang diselenggarakan di BPPT. Saat itu Arnulf Christl, Presiden OSGeo kala itu, turun langsung sebagai pelatih dengan materi Mapbender.\n4 Oktober 2019. Setelah cukup lama vakum, OSGeo ID kembali aktif, ditandai dengan meetup perdana di kantor HOT OSM Indonesia di Jakarta. Empat orang membawakan presentasi: Yantisa Akhadi, Andy Prasetya, Benny Istanto, dan Iqnaul Siregar.\n\n\n\n\nMeetup perdana setelah OSGeo ID kembali aktif, kantor HOT OSM Indonesia, Jakarta, 4 Oktober 2019.\n\n\n\n2026. Komunitas menggelar lokakarya di Semarang, membuka situs ini untuk kontributor, dan membawa usulan chapter resmi ke FOSS4G di Hiroshima. Lihat Blog dan Kegiatan."
+  },
+  {
+    "objectID": "id/about/osgeoid.html#pengurus",
+    "href": "id/about/osgeoid.html#pengurus",
+    "title": "Tentang OSGeo Indonesia",
+    "section": "Pengurus",
+    "text": "Pengurus\nSelama proses pengajuan OSGeo Indonesia sebagai chapter lokal resmi OSGeo masih berjalan, peserta meetup komunitas sejak 2019 telah sepakat menunjuk Dr. Firman Hadi sebagai Ketua OSGeo Indonesia.\n\n\n\n\n\n\nDr. Firman Hadi\nKetua OSGeo Indonesia Departemen Teknik Geodesi, Universitas Diponegoro, Semarang. GitHub"
+  },
+  {
+    "objectID": "id/about/osgeoid.html#logo-dan-branding",
+    "href": "id/about/osgeoid.html#logo-dan-branding",
+    "title": "Tentang OSGeo Indonesia",
+    "section": "Logo dan branding",
+    "text": "Logo dan branding\nOSGeo Indonesia punya logo dan emblem sendiri, yang mengacu pada identitas visual OSGeo. Kalau Anda butuh logo untuk acara, slide presentasi, atau poster, lihat Logo & branding: semua versi siap diunduh, lengkap dengan warna, font, dan aturan pemakaiannya."
+  },
+  {
+    "objectID": "id/about/osgeoid.html#cara-kami-bekerja",
+    "href": "id/about/osgeoid.html#cara-kami-bekerja",
+    "title": "Tentang OSGeo Indonesia",
+    "section": "Cara kami bekerja",
+    "text": "Cara kami bekerja\nKami mengikuti Kode Etik OSGeo dalam setiap kegiatan, daring maupun luring. Keputusan dan pengumuman disampaikan lewat milis indonesia yang dikelola OSGeo; obrolan sehari-hari berlangsung di Telegram. Semua yang kami terbitkan, termasuk situs ini, terbuka di GitHub.\nIngin menghubungi kami? Lihat Kontak."
+  },
+  {
+    "objectID": "id/community.html#selamat-datang-di-osgeo-indonesia",
+    "href": "id/community.html#selamat-datang-di-osgeo-indonesia",
+    "title": "Komunitas",
+    "section": "Selamat Datang di OSGeo Indonesia",
+    "text": "Selamat Datang di OSGeo Indonesia\nKomunitas OSGeo Indonesia menyatukan para profesional geospasial, pengembang, peneliti, mahasiswa, dan peminat dari seluruh kepulauan Indonesia. Baik Anda seorang ahli GIS berpengalaman maupun baru memulai, ada tempat untuk Anda di sini."
+  },
+  {
+    "objectID": "id/community.html#cara-bergabung",
+    "href": "id/community.html#cara-bergabung",
+    "title": "Komunitas",
+    "section": "Cara Bergabung",
+    "text": "Cara Bergabung\n\n\n\n\n\n\nBergabung dalam Diskusi\nTerhubung dengan sesama anggota komunitas di milis indonesia dan grup Telegram kami. Berbagi pengetahuan, bertanya, dan berkolaborasi dalam proyek.\n\n\n\n\n\n\n\nHadiri Acara\nBergabunglah dalam lokakarya, pertemuan, dan konferensi kami yang diadakan di seluruh Indonesia. Dari tutorial pemula hingga sesi teknis lanjutan.\n\n\n\n\n\n\n\nKontribusi Kode\nBantu kembangkan proyek geospasial sumber terbuka. Baik itu memperbaiki bug, menambah fitur, menulis dokumentasi, atau menerjemahkan - setiap kontribusi berarti.\n\n\n\n\n\n\n\nPetakan Bersama Kami\nBergabunglah dalam kegiatan pemetaan OpenStreetMap dan acara pemetaan kemanusiaan. Bantu lengkapi peta Indonesia.\n\n\n\n\n\n\n\nGeo for All\nInisiatif pendidikan OSGeo. Kami bekerja sama dengan universitas di Indonesia untuk membawa perangkat geospasial sumber terbuka ke dalam pengajaran dan penelitian.\n\n\n\n\n\n\n\nSebarkan Informasi\nBantu promosikan teknologi geospasial sumber terbuka di organisasi, komunitas, atau universitas Anda."
+  },
+  {
+    "objectID": "id/community.html#kanal-komunitas",
+    "href": "id/community.html#kanal-komunitas",
+    "title": "Komunitas",
+    "section": "Kanal Komunitas",
+    "text": "Kanal Komunitas\nSemua kanal yang digunakan komunitas ini bersifat terbuka dan publik - pilih yang paling sesuai untuk Anda:\n\n\n\nKanal\nKegunaan\nTautan\n\n\n\n\nMilis\nPengumuman resmi dan diskusi panjang\nlists.osgeo.org/mailman/listinfo/indonesia\n\n\nTelegram\nTanya jawab harian dan bantuan cepat\nt.me/osgeoid\n\n\nWiki\nDokumentasi komunitas, notulen, dan riwayat\nwiki.osgeo.org/wiki/OSGeoID\n\n\nGitHub\nKode, data, dan situs web ini\ngithub.com/osgeoid\n\n\nTwitter/X\nBerita dan pengumuman acara\n@osgeoid\n\n\n\nMilis dikelola di infrastruktur milik OSGeo dan menjadi kanal resmi untuk urusan komunitas. Anggota baru disarankan berlangganan di sana terlebih dahulu."
+  },
+  {
+    "objectID": "id/community.html#komunitas-regional",
+    "href": "id/community.html#komunitas-regional",
+    "title": "Komunitas",
+    "section": "Komunitas Regional",
+    "text": "Komunitas Regional\nKomunitas geospasial sumber terbuka Indonesia tersebar di seluruh Nusantara. Kami memiliki anggota dan kontributor aktif di kota-kota besar termasuk:\n\nJakarta: Instansi pemerintah, LSM, dan sektor swasta\nBandung: Kelompok penelitian universitas dan komunitas teknologi\nYogyakarta: Institusi akademik dan komunitas pemetaan\nSurabaya: Pemerintah daerah dan organisasi pembangunan\nMakassar: Pusat geospasial Indonesia Timur\nDenpasar: Pemetaan pariwisata dan lingkungan\nMedan: Komunitas regional Sumatra"
+  },
+  {
+    "objectID": "id/community.html#universitas",
+    "href": "id/community.html#universitas",
+    "title": "Komunitas",
+    "section": "Universitas",
+    "text": "Universitas\nMitra akademik yang memajukan pendidikan dan penelitian geospasial sumber terbuka di seluruh Indonesia:\n\nDepartemen Teknik Geodesi, Universitas Diponegoro: Semarang Narahubung: Dr. Firman Hadi, S.Si., M.T."
+  },
+  {
+    "objectID": "id/community.html#inisiatif-osgeo",
+    "href": "id/community.html#inisiatif-osgeo",
+    "title": "Komunitas",
+    "section": "Inisiatif OSGeo",
+    "text": "Inisiatif OSGeo\nOSGeo Indonesia ikut serta dalam program global yayasan: konferensi FOSS4G, jaringan pendidikan Geo for All, dan OSGeoLive yang kami pakai di lokakarya. OSGeo juga pernah menjadi organisasi mentor di Google Summer of Code, kesempatan bagi mahasiswa Indonesia untuk berkontribusi pada proyek geospasial dengan bimbingan pengembang berpengalaman. Lihat OSGeo global untuk gambaran lengkapnya."
+  },
+  {
+    "objectID": "id/community.html#kode-etik",
+    "href": "id/community.html#kode-etik",
+    "title": "Komunitas",
+    "section": "Kode Etik",
+    "text": "Kode Etik\nSemua kegiatan komunitas OSGeo Indonesia mengikuti Kode Etik OSGeo. Kami berkomitmen untuk menyediakan lingkungan yang ramah dan inklusif bagi semua orang, tanpa memandang gender, identitas gender, orientasi seksual, disabilitas, penampilan fisik, ukuran tubuh, ras, etnis, usia, agama, atau kebangsaan."
+  },
+  {
+    "objectID": "id/index.html#ayo-terlibat",
+    "href": "id/index.html#ayo-terlibat",
+    "title": "OSGeo Indonesia",
+    "section": "Ayo terlibat",
+    "text": "Ayo terlibat\nPengembang, peneliti, mahasiswa, pengajar, atau penggemar peta: ada tempat untuk Anda di OSGeo Indonesia.\nGabung komunitas Hubungi kami"
+  },
+  {
+    "objectID": "id/learn/software.html#aplikasi-desktop",
+    "href": "id/learn/software.html#aplikasi-desktop",
+    "title": "Perangkat lunak",
+    "section": "Aplikasi Desktop",
+    "text": "Aplikasi Desktop\n\n\n QGIS\nGIS desktop sumber terbuka terkemuka. Buat, edit, visualisasikan, analisis, dan publikasikan informasi geospasial. QGIS telah diadopsi secara luas di instansi pemerintah, universitas, dan LSM Indonesia.\nKunjungi Proyek →\n\n\n GRASS GIS\nGeographic Resources Analysis Support System. Rangkaian perangkat yang andal untuk manajemen data geospasial, pengolahan citra, pemodelan spasial, dan visualisasi dengan lebih dari 500 modul.\nKunjungi Proyek →\n\n\n gvSIG\nAplikasi GIS desktop yang dirancang untuk mengakuisisi, menyimpan, mengelola, menganalisis, dan menyebarkan informasi geografis. Tersedia dalam bahasa Indonesia.\nKunjungi Proyek →"
+  },
+  {
+    "objectID": "id/learn/software.html#pustaka-geospasial",
+    "href": "id/learn/software.html#pustaka-geospasial",
+    "title": "Perangkat lunak",
+    "section": "Pustaka Geospasial",
+    "text": "Pustaka Geospasial\n\n\n GDAL/OGR\nPustaka penerjemah penting untuk format data geospasial raster dan vektor. Mendukung ratusan format dan merupakan tulang punggung sebagian besar perangkat lunak geospasial.\nKunjungi Proyek →\n\n\nGEOS\nGeometry Engine Open Source. Pustaka C/C++ untuk geometri komputasi dengan fokus pada algoritma yang digunakan dalam perangkat lunak sistem informasi geografis.\nKunjungi Proyek →\n\n\nPROJ\nPustaka proyeksi kartografi dan transformasi koordinat. Penting untuk bekerja dengan berbagai sistem referensi koordinat Indonesia.\nKunjungi Proyek →"
+  },
+  {
+    "objectID": "id/learn/software.html#pemetaan-web",
+    "href": "id/learn/software.html#pemetaan-web",
+    "title": "Perangkat lunak",
+    "section": "Pemetaan Web",
+    "text": "Pemetaan Web\n\n\n GeoServer\nServer sumber terbuka untuk berbagi data geospasial. Dirancang untuk interoperabilitas, memublikasikan data dari sumber data spasial utama menggunakan standar terbuka (WMS, WFS, WCS).\nKunjungi Proyek →\n\n\n MapServer\nPlatform untuk memublikasikan data spasial dan aplikasi pemetaan interaktif ke web. Mendukung standar OGC dan berjalan di semua sistem operasi utama.\nKunjungi Proyek →\n\n\n OpenLayers\nPustaka JavaScript berperforma tinggi dan kaya fitur untuk membuat peta interaktif di web. Mendukung banyak aplikasi geoportal Indonesia.\nKunjungi Proyek →\n\n\nLeaflet\nPustaka JavaScript sumber terbuka terkemuka untuk peta interaktif yang ramah perangkat mobile. Ringan dan sempurna untuk aplikasi pemetaan web.\nKunjungi Proyek →"
+  },
+  {
+    "objectID": "id/learn/software.html#basis-data-spasial",
+    "href": "id/learn/software.html#basis-data-spasial",
+    "title": "Perangkat lunak",
+    "section": "Basis Data Spasial",
+    "text": "Basis Data Spasial\n\n\n PostGIS\nEkstensi basis data spasial untuk PostgreSQL. Menambahkan dukungan untuk objek geografis sehingga kueri lokasi dapat dijalankan dalam SQL. Standar untuk manajemen data geospasial enterprise.\nKunjungi Proyek →\n\n\nSpatiaLite\nEkstensi spasial untuk SQLite. Basis data spasial yang ringan dan mandiri, ideal untuk aplikasi mobile dan embedded.\nKunjungi Proyek →"
+  },
+  {
+    "objectID": "id/learn/software.html#manajemen-konten-katalog",
+    "href": "id/learn/software.html#manajemen-konten-katalog",
+    "title": "Perangkat lunak",
+    "section": "Manajemen Konten & Katalog",
+    "text": "Manajemen Konten & Katalog\n\n\n GeoNode\nPlatform berbasis web untuk mengembangkan sistem informasi geospasial dan menyebarkan infrastruktur data spasial. Digunakan oleh beberapa instansi Indonesia untuk berbagi data.\nKunjungi Proyek →\n\n\n GeoNetwork\nAplikasi katalog untuk mengelola sumber daya yang bereferensi spasial. Menyediakan fungsi pengeditan dan pencarian metadata serta mendukung standar OGC.\nKunjungi Proyek →\n\n\n pycsw\nImplementasi server OGC CSW yang ditulis dalam Python. Memungkinkan publikasi dan pencarian metadata geospasial melalui standar OGC.\nKunjungi Proyek →"
+  },
+  {
+    "objectID": "id/learn/software.html#proyek-komunitas",
+    "href": "id/learn/software.html#proyek-komunitas",
+    "title": "Perangkat lunak",
+    "section": "Proyek Komunitas",
+    "text": "Proyek Komunitas\n\n\nOpenStreetMap\nPeta dunia yang bebas dan dapat diedit. Indonesia adalah rumah bagi salah satu komunitas OSM paling aktif di dunia, dengan kontribusi signifikan pada pemetaan kemanusiaan.\nKunjungi Proyek →\n\n\n OSGeoLive\nDVD/USB bootable mandiri dengan aplikasi geospasial sumber terbuka yang telah dikonfigurasi. Sempurna untuk lokakarya dan mencoba perangkat lunak geospasial.\nKunjungi Proyek →"
+  },
+  {
+    "objectID": "id/osgeo.html#foundation",
+    "href": "id/osgeo.html#foundation",
+    "title": "OSGeo global",
+    "section": " Yayasan OSGeo",
+    "text": "Yayasan OSGeo\nOpen Source Geospatial Foundation (OSGeo) adalah organisasi nirlaba dengan misi mendorong pemakaian teknologi geospasial terbuka di seluruh dunia. OSGeo memberi dukungan keuangan, organisasi, dan hukum kepada proyek-proyeknya, melalui badan hukum di Amerika Serikat dan sebuah yayasan (stichting) di Belanda.\nOSGeo juga punya chapter lokal, tempat para anggota di satu negara, wilayah, atau bahasa saling terhubung. OSGeo Indonesia adalah komunitas untuk Indonesia; usulan untuk menjadi chapter resmi telah dibahas dengan anggota Board OSGeo di FOSS4G 2026 (laporannya).\nTentang OSGeo di osgeo.org · Chapter lokal"
+  },
+  {
+    "objectID": "id/osgeo.html#projects",
+    "href": "id/osgeo.html#projects",
+    "title": "OSGeo global",
+    "section": " Proyek",
+    "text": "Proyek\nOSGeo mengelompokkan perangkat lunaknya menjadi dua jenis. OSGeo Project sudah melewati proses pendampingan (inkubasi) OSGeo; proyek OSGeo Community bergabung dengan yayasan tanpa proses itu. Keduanya mencakup GIS desktop, basis data spasial, pemetaan web, dan pustaka yang mendasarinya, seperti QGIS, GRASS, PostGIS, GDAL, dan GeoServer.\nHalaman perangkat lunak kami memperkenalkan perangkat yang diajarkan dalam tutorial dan lokakarya.\nSemua proyek di osgeo.org"
+  },
+  {
+    "objectID": "id/osgeo.html#osgeolive",
+    "href": "id/osgeo.html#osgeolive",
+    "title": "OSGeo global",
+    "section": " OSGeoLive",
+    "text": "OSGeoLive\nOSGeoLive adalah distribusi bootable mandiri berisi perangkat lunak geospasial sumber terbuka: cara mencoba banyak proyek sekaligus tanpa memasangnya satu per satu. Sangat membantu untuk lokakarya dan pengajaran.\nOSGeoLive di osgeo.org"
+  },
+  {
+    "objectID": "id/osgeo.html#foss4g",
+    "href": "id/osgeo.html#foss4g",
+    "title": "OSGeo global",
+    "section": " FOSS4G",
+    "text": "FOSS4G\nFOSS4G (Free and Open Source Software for Geospatial) adalah konferensi global tahunan OSGeo, yang sejak 2004 diadakan di kota berbeda setiap tahun. Banyak wilayah dan negara juga menggelar acara FOSS4G yang lebih kecil. Anggota OSGeo Indonesia ikut serta di FOSS4G 2026 di Hiroshima.\nFOSS4G di osgeo.org"
+  },
+  {
+    "objectID": "id/osgeo.html#geoforall",
+    "href": "id/osgeo.html#geoforall",
+    "title": "OSGeo global",
+    "section": " GeoForAll",
+    "text": "GeoForAll\nGeo for All adalah komite OSGeo untuk bidang pendidikan. Komite ini menghimpun universitas dan sekolah yang mengajar dan meneliti dengan perangkat geospasial terbuka, melalui jaringan laboratorium Geo for All. Universitas di Indonesia dipersilakan bergabung.\nGeo for All di osgeo.org"
+  },
+  {
+    "objectID": "id/osgeo.html#membership",
+    "href": "id/osgeo.html#membership",
+    "title": "OSGeo global",
+    "section": " Keanggotaan",
+    "text": "Keanggotaan\nSiapa pun bisa ikut serta di OSGeo. Ada tiga tingkat, semuanya tanpa biaya:\n\nParticipant: siapa saja yang ikut serta dalam kegiatan OSGeo.\nMember: mendaftar sendiri di situs osgeo.org.\nCharter Member: dicalonkan dan dipilih oleh para Charter Member yang sudah ada, yang juga memilih anggota Board.\n\nAturan keanggotaan di osgeo.org"
+  },
+  {
+    "objectID": "id/posts/2026-10-24-foss4g-2026-hiroshima/index.html",
+    "href": "id/posts/2026-10-24-foss4g-2026-hiroshima/index.html",
+    "title": "OSGeo Indonesia di FOSS4G 2026 Hiroshima",
+    "section": "",
+    "text": "Di booth OSGeo, FOSS4G 2026\nFOSS4G 2026, konferensi global tahunan Open Source Geospatial Foundation (OSGeo), berlangsung di Hiroshima, Jepang, pada 30 Agustus – 3 September 2026. Workshop digelar di RCC Cultural Center, sedangkan konferensi utama diadakan di International Conference Center Hiroshima, di kawasan Hiroshima Peace Memorial Park.\nDr. Firman Hadi dari Departemen Teknik Geodesi Universitas Diponegoro hadir mewakili komunitas Indonesia dengan dua tujuan: mempresentasikan penelitian di Academic Track, dan menyampaikan langsung usulan pembentukan chapter resmi OSGeo Indonesia kepada Board OSGeo."
+  },
+  {
+    "objectID": "id/posts/2026-10-24-foss4g-2026-hiroshima/index.html#menuju-chapter-resmi-osgeo-indonesia",
+    "href": "id/posts/2026-10-24-foss4g-2026-hiroshima/index.html#menuju-chapter-resmi-osgeo-indonesia",
+    "title": "OSGeo Indonesia di FOSS4G 2026 Hiroshima",
+    "section": "Menuju chapter resmi OSGeo Indonesia",
+    "text": "Menuju chapter resmi OSGeo Indonesia\nMisi utama keberangkatan ini adalah membuka jalur resmi pembentukan chapter Indonesia. Firman berdiskusi langsung dengan dua anggota Board OSGeo, Vicky Vergara (pimpinan proyek pgRouting) dan Marco Bernasocchi (Chair QGIS.org, pencipta QField, dan CEO OPENGIS.ch), mengenai langkah-langkah pembentukannya. Vicky Vergara akan membawa usulan ini ke rapat Board OSGeo. Sambil menunggu keputusan Board, situs osgeo.id ini menjadi wadah komunitas.\n\n“Bertemu langsung dengan Dewan OSGeo adalah langkah penting agar komunitas geospasial open-source Indonesia memiliki wadah resmi di tingkat global.”"
+  },
+  {
+    "objectID": "id/posts/2026-10-24-foss4g-2026-hiroshima/index.html#makalah-academic-track",
+    "href": "id/posts/2026-10-24-foss4g-2026-hiroshima/index.html#makalah-academic-track",
+    "title": "OSGeo Indonesia di FOSS4G 2026 Hiroshima",
+    "section": "Makalah Academic Track",
+    "text": "Makalah Academic Track\n\n\n\nPresentasi di Academic Track, 2 September 2026\n\n\nPada 2 September, Firman mempresentasikan makalah “Open-Source Spatiotemporal Traffic Congestion Analysis at City Scale: A Reproducible Python Pipeline Combining PySAL, OSMnx, and Multilevel Modeling” karya Firman Hadi, Fauzan Abdullah, Yasser Wahyuddin, dan L.M. Sabri.\nPenelitian ini menghasilkan paket Python berlisensi MIT yang memadukan pengumpulan data lalu lintas dari beberapa penyedia, pencocokan segmen jalan berbasis OpenStreetMap dengan identitas segmen yang stabil, analisis modular, dan dekomposisi varians multilevel dalam satu alur kerja yang dapat direproduksi. Paket ini diuji pada 316 juta observasi lalu lintas di Jakarta, Bandung, dan Semarang, dengan tingkat pencocokan segmen 99,8% dari lebih dari 50.000 snapshot, dan seluruh alur kerja berjalan sekitar lima belas menit pada komputer biasa.\nMakalah ini terbit di The International Archives of the Photogrammetry, Remote Sensing and Spatial Information Sciences, Vol. L-4/W1-2026, hlm. 49–56: doi:10.5194/isprs-archives-L-4-W1-2026-49-2026."
+  },
+  {
+    "objectID": "id/posts/2026-10-24-foss4g-2026-hiroshima/index.html#workshop-dan-keynote",
+    "href": "id/posts/2026-10-24-foss4g-2026-hiroshima/index.html#workshop-dan-keynote",
+    "title": "OSGeo Indonesia di FOSS4G 2026 Hiroshima",
+    "section": "Workshop dan keynote",
+    "text": "Workshop dan keynote\n\nGeoAI dengan City2Graph: workshop oleh Yuta Sato (University of Liverpool) tentang mengubah data geospasial perkotaan menjadi graf dengan GeoPandas, NetworkX, OSMnx, dan City2Graph, lalu mengelompokkan lingkungan kota dengan Graph Neural Network di PyTorch Geometric.\nHow Our Community Was Born: Markus Neteler dan Prof. Venkatesh Raghavan menengok lebih dari 20 tahun sejarah FOSS4G, dilanjutkan paparan Board OSGeo tentang arah organisasi ke depan, termasuk peran chapter lokal.\nMemory, Technology, and Peace: Prof. Hidenori Watanave (The University of Tokyo) memaparkan pemanfaatan peta, citra satelit, arsip digital, dan kecerdasan artifisial untuk mewariskan memori perang dan bencana, termasuk melalui Hiroshima Archive.\nSustaining Open Source: Lander Jiménez Ocio (Mondragon University) mengangkat model koperasi Mondragon yang dimiliki para pekerjanya sebagai inspirasi keberlanjutan proyek sumber terbuka.\nMapping for a Sustainable World: Dr. Britta Ricker (Utrecht University), dilanjutkan panel bersama UNHCR, UNDP, UN-SPIDER, UNITAR, dan IPA Jepang tentang teknologi geospasial untuk kemanusiaan dan pengurangan risiko bencana.\n\n\n\n\nPembukaan konferensi di Phoenix Hall"
+  },
+  {
+    "objectID": "id/posts/2026-10-24-foss4g-2026-hiroshima/index.html#jejaring-baru",
+    "href": "id/posts/2026-10-24-foss4g-2026-hiroshima/index.html#jejaring-baru",
+    "title": "OSGeo Indonesia di FOSS4G 2026 Hiroshima",
+    "section": "Jejaring baru",
+    "text": "Jejaring baru\nDiskusi di luar sesi resmi membuka sejumlah peluang kolaborasi:\n\nMIERUNE Inc. dan Kartoza: konten pelatihan dan sertifikasi pelatihan QGIS\nAsian Institute of Technology: penelitian mahasiswa doktoral bersama Prof. Sarawut Ninsawat\nNara Medical University: statistik spasial untuk epidemiologi\nLocationMind Inc.: analisis mobilitas penduduk dari data perangkat bergerak\nNils Nolde (maintainer Valhalla): mesin routing sumber terbuka untuk riset kemacetan\nAzukiMap K.K.: model usaha berbasis FOSS4G"
+  },
+  {
+    "objectID": "id/posts/2026-10-24-foss4g-2026-hiroshima/index.html#langkah-selanjutnya",
+    "href": "id/posts/2026-10-24-foss4g-2026-hiroshima/index.html#langkah-selanjutnya",
+    "title": "OSGeo Indonesia di FOSS4G 2026 Hiroshima",
+    "section": "Langkah selanjutnya",
+    "text": "Langkah selanjutnya\n\nMemantau keputusan Board OSGeo, menyiapkan dokumen pengajuan chapter, dan terus mengembangkan osgeo.id\nMenyusun materi pelatihan QGIS dan menjajaki sertifikasi bersama Kartoza\nMelanjutkan kolaborasi riset yang dimulai di Hiroshima\nMembawa ilmu yang diperoleh ke perkuliahan GIS, penginderaan jauh, dan analisis spasial\n\nIngin ikut membangun OSGeo Indonesia? Bergabunglah dengan komunitas.\nBaca siaran pers Universitas Diponegoro."
+  },
+  {
+    "objectID": "id/privacy.html#yang-kami-kumpulkan-sendiri",
+    "href": "id/privacy.html#yang-kami-kumpulkan-sendiri",
+    "title": "Privasi",
+    "section": "Yang kami kumpulkan sendiri",
+    "text": "Yang kami kumpulkan sendiri\nTidak ada. Situs ini tidak punya formulir, akun, atau kolom komentar. Kalau Anda menulis ke kami lewat milis, Telegram, atau GitHub, pesan itu disimpan oleh layanan tersebut dengan ketentuannya sendiri, dan Anda bisa melihat siapa yang membacanya di sana."
+  },
+  {
+    "objectID": "id/privacy.html#google-analytics-hanya-jika-anda-setuju",
+    "href": "id/privacy.html#google-analytics-hanya-jika-anda-setuju",
+    "title": "Privasi",
+    "section": "Google Analytics, hanya jika Anda setuju",
+    "text": "Google Analytics, hanya jika Anda setuju\nKami memakai Google Analytics 4 untuk menghitung kunjungan dan melihat halaman mana yang dibaca, supaya kami tahu tutorial dan kegiatan mana yang berguna.\nPada kunjungan pertama, sebuah banner menanyakan apakah Anda mengizinkannya. Sebelum Anda menerima, skrip Analytics sama sekali tidak dimuat: peramban Anda tidak mengirim apa pun ke Google. Jika Anda menerima, Google memasang cookie-nya sendiri dan menerima alamat IP serta halaman yang Anda kunjungi, seperti dijelaskan dalam cara Google menggunakan informasi dari situs yang memakai layanannya.\nAnda bisa mengubah pilihan kapan saja lewat Pengaturan cookie di bagian bawah setiap halaman. Menarik izin akan mematikan Analytics dan menghapus cookie Google untuk situs ini."
+  },
+  {
+    "objectID": "id/privacy.html#cookie-dan-penyimpanan-peramban",
+    "href": "id/privacy.html#cookie-dan-penyimpanan-peramban",
+    "title": "Privasi",
+    "section": "Cookie dan penyimpanan peramban",
+    "text": "Cookie dan penyimpanan peramban\n\n\n\nNama\nDipasang oleh\nFungsinya\n\n\n\n\nCookie Google Analytics\nGoogle, hanya setelah Anda menerima\nMenghitung kunjungan dan membedakan satu kunjungan dari yang lain (cara Google memakai cookie)\n\n\nosgeoid-analytics-consent (penyimpanan peramban)\nsitus ini\nMengingat apakah Anda mengizinkan Analytics. Tetap di peramban Anda.\n\n\nosgeoid-lang-hint-dismissed (penyimpanan peramban)\nsitus ini\nMengingat bahwa Anda menutup petunjuk “Baca dalam Bahasa Indonesia”. Tetap di peramban Anda.\n\n\n\nSitus ini tidak memasang cookie sendiri.\nMemblokir atau menghapus cookie tidak merusak apa pun di sini, dan setiap halaman tetap bisa dibaca tanpa JavaScript."
+  },
+  {
+    "objectID": "id/privacy.html#hal-lainnya",
+    "href": "id/privacy.html#hal-lainnya",
+    "title": "Privasi",
+    "section": "Hal lainnya",
+    "text": "Hal lainnya\n\nHosting. Situs ini diterbitkan dengan GitHub Pages, jadi GitHub melayani setiap permintaan dan mencatatnya seperti server web pada umumnya.\nFont, gambar, dan kode disajikan dari osgeo.id sendiri, bukan dari CDN font atau skrip.\nTautan ke situs lain hanyalah tautan. Tidak ada yang dimuat dari sana sampai Anda mengekliknya.\nBahasa. Membuka osgeo.id/ mengarahkan Anda ke halaman berbahasa Indonesia atau Inggris berdasarkan pengaturan bahasa peramban, dan diproses langsung di peramban Anda. Lokasi Anda tidak dilacak."
+  },
+  {
+    "objectID": "id/privacy.html#menolak-di-semua-situs",
+    "href": "id/privacy.html#menolak-di-semua-situs",
+    "title": "Privasi",
+    "section": "Menolak di semua situs",
+    "text": "Menolak di semua situs\nGoogle menyediakan pengaya peramban yang menghentikan Analytics di semua situs, bukan hanya di sini. Kebanyakan pemblokir konten melakukan hal yang sama."
+  },
+  {
+    "objectID": "id/privacy.html#data-anda-di-google",
+    "href": "id/privacy.html#data-anda-di-google",
+    "title": "Privasi",
+    "section": "Data Anda di Google",
+    "text": "Data Anda di Google\nJika Anda menerima Analytics, datanya tersimpan di Google, bukan di kami: kami hanya melihat angka total di laporan Analytics. Permintaan untuk melihat atau menghapusnya diajukan ke Google, lewat kontrol privasinya."
+  },
+  {
+    "objectID": "id/privacy.html#anak-anak",
+    "href": "id/privacy.html#anak-anak",
+    "title": "Privasi",
+    "section": "Anak-anak",
+    "text": "Anak-anak\nSitus ini tidak ditujukan untuk anak-anak, dan kami tidak dengan sengaja mengumpulkan apa pun dari mereka."
+  },
+  {
+    "objectID": "id/privacy.html#perubahan",
+    "href": "id/privacy.html#perubahan",
+    "title": "Privasi",
+    "section": "Perubahan",
+    "text": "Perubahan\nJika halaman ini berubah, tanggal tinjauan di atas ikut berubah."
+  },
+  {
+    "objectID": "id/privacy.html#kontak",
+    "href": "id/privacy.html#kontak",
+    "title": "Privasi",
+    "section": "Kontak",
+    "text": "Kontak\nPertanyaan tentang halaman ini: tanyakan di grup Telegram, di milis, atau buka issue di GitHub."
   }
 ]

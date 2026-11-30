@@ -1,8 +1,10 @@
 # Bawaan untuk setiap tulisan kontributor di direktori ini.
-# Lihat catatan di posts/_metadata.yml — blok judul Quarto dinyalakan kembali
-# di sini karena di situlah nama penulis dan tanggal ditampilkan.
+# Halaman statis punya banner .page-header sendiri, jadi _quarto.yml mematikan
+# blok judul Quarto untuk seluruh situs (title-block-style: none). Tulisan
+# membutuhkannya untuk judul, nama penulis, dan tanggal, jadi dinyalakan lagi
+# di sini.
 title-block-style: default
-title-block-banner: "#2E7D32"
+title-block-banner: "#003A40"
 title-block-banner-color: white
 
 toc: true
@@ -10,11 +12,3 @@ toc-location: right
 page-layout: article
 
 date-format: "D MMMM YYYY"
-
-format:
-  html:
-    include-in-header:
-      - text: |
-          <style>
-            #title-block-header { display: block !important; }
-          </style>

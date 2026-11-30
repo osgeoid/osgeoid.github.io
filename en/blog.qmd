@@ -1,0 +1,46 @@
+---
+title: "Blog"
+pagetitle: "Blog"
+description: "News, event reports, tips and tricks, and map showcases from the Indonesian open source geospatial community."
+listing:
+  id: posts
+  contents: posts
+  type: default
+  sort: "date desc"
+  fields: [image, date, title, author, description, categories, reading-time]
+  categories: true
+  sort-ui: [date, title, author]
+  filter-ui: true
+  feed: true
+  page-size: 12
+# Old address: the section was News at /news.html.
+aliases:
+  - ../news.html
+---
+
+::: {.page-header}
+# Blog
+News, tips and maps from the Indonesian open source geospatial community
+:::
+
+::: {.section-block}
+::: {.content-container}
+
+Written by members, signed by their authors. Use the categories on the right to filter:
+
+- **news** and **announcement**: what is happening in the community
+- **event-report**: notes from workshops, meetups and conferences
+- **tips-and-tricks**: a quick technique, shortcut or fix that fits in one post. Full step-by-step tutorials have their own site under [Learn](learn/tutorials.qmd)
+- **map-showcase**: a map you made with open source tools, and how you made it
+
+**Want to write?** Anyone can, in English or Bahasa Indonesia. See the
+[contributing guide](https://github.com/osgeoid/osgeoid.github.io/blob/master/CONTRIBUTING.md):
+you keep the byline, and the full edit history of every post is public on
+[GitHub](https://github.com/osgeoid/osgeoid.github.io/commits/master/en/posts).
+
+
+::: {#posts}
+:::
+
+:::
+:::

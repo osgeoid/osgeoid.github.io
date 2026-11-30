@@ -1,0 +1,133 @@
+---
+title: "Logo & branding"
+pagetitle: "Logo & branding"
+description: "Logo, warna, dan font OSGeo Indonesia, siap diunduh, lengkap dengan aturan pemakaiannya."
+---
+
+<!-- Sumber berkas: osgeoid/branding (repositori organisasi), disalin ke
+     assets/brand/logo/. Aturan merangkum OSGeo Branding Style Guide
+     (styleguide-osgeo.pdf di folder yang sama), halaman 3, 9, dan 11-17. -->
+
+::: {.page-header}
+# Logo & branding
+Logo, warna, dan font kami, siap dipakai untuk acara, slide, dan poster.
+:::
+
+::: {.section-block}
+::: {.content-container}
+
+## Logo mana yang dipakai
+
+Ada tujuh logo: tiga versi logo OSGeo Indonesia, emblem OSGeo Indonesia, dan tiga versi emblem OSGeo. Masing-masing tersedia dalam format **SVG** (bisa diperbesar tanpa pecah, paling baik untuk cetak dan web) dan **PNG**. Pilih sesuai latarnya:
+
+- latar terang: versi **berwarna**
+- latar gelap atau foto: versi **putih** (reverse)
+- cetak satu warna, stempel, grafir: versi **hitam**
+
+::: {.brand-grid}
+
+::: {.brand-card}
+::: {.brand-preview}
+![](../../assets/brand/logo/osgeoid-logo-color.svg){alt="Logo OSGeo Indonesia, berwarna"}
+:::
+**Logo OSGeo Indonesia, berwarna**<br>
+Pilihan utama. Latar terang.<br>
+[SVG](../../assets/brand/logo/osgeoid-logo-color.svg){download=""} · [PNG](../../assets/brand/logo/osgeoid-logo-color.png){download=""}
+:::
+
+::: {.brand-card}
+::: {.brand-preview .dark}
+![](../../assets/brand/logo/osgeoid-logo-white.svg){alt="Logo OSGeo Indonesia, putih"}
+:::
+**Logo OSGeo Indonesia, putih**<br>
+Latar gelap dan foto.<br>
+[SVG](../../assets/brand/logo/osgeoid-logo-white.svg){download=""} · [PNG](../../assets/brand/logo/osgeoid-logo-white.png){download=""}
+:::
+
+::: {.brand-card}
+::: {.brand-preview}
+![](../../assets/brand/logo/osgeoid-logo-bw.svg){alt="Logo OSGeo Indonesia, hitam"}
+:::
+**Logo OSGeo Indonesia, hitam**<br>
+Bila warna tidak tersedia.<br>
+[SVG](../../assets/brand/logo/osgeoid-logo-bw.svg){download=""} · [PNG](../../assets/brand/logo/osgeoid-logo-bw.png){download=""}
+:::
+
+::: {.brand-card}
+::: {.brand-preview}
+![](../../assets/brand/logo/osgeoid-emblem-circle.svg){alt="Emblem OSGeo Indonesia"}
+:::
+**Emblem OSGeo Indonesia**<br>
+Ruang persegi: foto profil, favicon, stiker.<br>
+[SVG](../../assets/brand/logo/osgeoid-emblem-circle.svg){download=""} · [PNG](../../assets/brand/logo/osgeoid-emblem-circle.png){download=""}
+:::
+
+::: {.brand-card}
+::: {.brand-preview}
+![](../../assets/brand/logo/osgeo-emblem-color.svg){alt="Emblem OSGeo, berwarna"}
+:::
+**Emblem OSGeo, berwarna**<br>
+Lambang milik yayasan, untuk materi OSGeo secara umum.<br>
+[SVG](../../assets/brand/logo/osgeo-emblem-color.svg){download=""} · [PNG](../../assets/brand/logo/osgeo-emblem-color.png){download=""}
+:::
+
+::: {.brand-card}
+::: {.brand-preview .dark}
+![](../../assets/brand/logo/osgeo-emblem-white.svg){alt="Emblem OSGeo, putih"}
+:::
+**Emblem OSGeo, putih**<br>
+Latar gelap.<br>
+[SVG](../../assets/brand/logo/osgeo-emblem-white.svg){download=""} · [PNG](../../assets/brand/logo/osgeo-emblem-white.png){download=""}
+:::
+
+::: {.brand-card}
+::: {.brand-preview}
+![](../../assets/brand/logo/osgeo-emblem-bw.svg){alt="Emblem OSGeo, hitam"}
+:::
+**Emblem OSGeo, hitam**<br>
+Bila warna tidak tersedia.<br>
+[SVG](../../assets/brand/logo/osgeo-emblem-bw.svg){download=""} · [PNG](../../assets/brand/logo/osgeo-emblem-bw.png){download=""}
+:::
+
+:::
+
+Semua berkas, termasuk panduan gaya lengkapnya, juga tersedia di
+[folder `branding` repositori osgeoid](https://github.com/osgeoid/osgeoid/tree/master/branding).
+
+## Warna
+
+::: {.swatch-row}
+::: {.swatch style="background:#4DB05B; color:#003A40;"}
+**Hijau OSGeo**<br>`#4DB05B`<br>RGB 77 176 91
+:::
+::: {.swatch style="background:#003A40; color:#ffffff;"}
+**Hijau tua OSGeo**<br>`#003A40`<br>RGB 0 58 64
+:::
+:::
+
+Di atas hijau OSGeo, pakai teks hijau tua, jangan putih: teks putih di atas hijau sulit dibaca (kontras 2,7:1, di bawah batas minimum WCAG AA 4,5:1), sedangkan hijau tua di atas hijau lolos (4,6:1).
+
+## Font
+
+- **Miriam Libre** (tebal) untuk judul
+- **Sintony** (reguler) untuk teks isi
+
+Keduanya gratis dengan lisensi SIL Open Font License, dan tersedia di
+[folder `branding/fonts`](https://github.com/osgeoid/osgeoid/tree/master/branding/fonts).
+
+## Aturan pemakaian logo
+
+Dari OSGeo Branding Style Guide:
+
+- Pakai logo untuk kegiatan OSGeo Indonesia, bukan untuk mempromosikan usaha pribadi atau perorangan.
+- Pakai hanya berkas di atas. Jaga proporsinya dan beri ruang kosong di sekeliling logo.
+- Jangan mengubah warna, memutar, memberi garis tepi atau bayangan, dan jangan memisahkan kompas dari tulisannya.
+- Jangan menaruh logo di atas warna hijau atau warna yang setara gelap-terangnya: pakai versi putih di latar gelap.
+- Jangan menampilkan logo OSGeo lebih besar daripada logo kita sendiri.
+- Ukuran cetak minimum: lebar 25 mm untuk versi berwarna, 50 mm untuk hitam putih.
+- Di atas foto, gelapkan foto dengan lapisan hijau tua atau hitam 50%, lalu taruh logo putih di atasnya. Bentuk mata kompas yang menyentuh tepi bidang, dengan hijau OSGeo di lapisan teratas, adalah elemen grafis identitas ini.
+
+Bingung memilih berkas? Tanyakan di [grup Telegram](https://t.me/osgeoid).
+
+:::
+:::

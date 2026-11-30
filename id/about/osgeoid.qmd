@@ -1,0 +1,78 @@
+---
+title: "Tentang OSGeo Indonesia"
+pagetitle: "Tentang"
+# Old address before the About pages moved to id/about/ (2026-11), and the
+# folder address id/about/; both keep shared links working.
+aliases:
+  - ../about.html
+  - index.html
+description: "Siapa kami, apa yang kami perjuangkan, dan bagaimana OSGeo Indonesia bermula."
+---
+
+::: {.page-header}
+# Tentang OSGeo Indonesia
+Siapa kami, apa yang kami perjuangkan, dan bagaimana komunitas ini bermula.
+:::
+
+::: {.section-block}
+::: {.content-container}
+
+## Siapa kami
+
+OSGeo Indonesia (OSGeo ID) adalah komunitas Indonesia dari [Open Source Geospatial Foundation (OSGeo)](../osgeo.qmd): wadah para pegiat yang memakai, mengajarkan, dan mengembangkan perangkat lunak penginderaan jauh dan GIS sumber terbuka di Indonesia. Usulan untuk menjadi chapter lokal resmi OSGeo telah dibahas dengan anggota Board OSGeo di FOSS4G 2026, dan komunitas sedang menyiapkan pengajuannya ([laporannya](../posts/2026-10-24-foss4g-2026-hiroshima/index.qmd)).
+
+Indonesia adalah negara kepulauan, dan pekerjaan geospasial di sini mencakup penanggulangan bencana, pemantauan lingkungan, perencanaan kota, hingga tata kelola kelautan. Perangkat geospasial sumber terbuka memberi instansi, universitas, perusahaan, dan perorangan di seluruh negeri akses ke perangkat yang sama andalnya, bebas dipakai, dipelajari, dan disesuaikan.
+
+## Yang kami perjuangkan
+
+- **Mempromosikan** perangkat lunak geospasial sumber terbuka dan data terbuka di institusi Indonesia
+- **Mendukung** pengembangan dan pelokalan perangkat geospasial untuk pengguna Indonesia
+- **Menghubungkan** profesional geospasial, peneliti, dan mahasiswa di seluruh Nusantara
+- **Mendidik** lewat tutorial dan lokakarya terbuka, dalam bahasa Indonesia dan Inggris
+- **Mengadvokasi** standar terbuka dan data terbuka dalam infrastruktur geospasial Indonesia
+
+## Sejarah
+
+<!-- Sumber: osgeoid/README.md di repositori organisasi osgeoid. -->
+
+**2007.** Inisiatif ini lahir setelah Training for Trainer FOSS4G yang diselenggarakan di BPPT. Saat itu Arnulf Christl, Presiden OSGeo kala itu, turun langsung sebagai pelatih dengan materi Mapbender.
+
+**4 Oktober 2019.** Setelah cukup lama vakum, OSGeo ID kembali aktif, ditandai dengan meetup perdana di kantor HOT OSM Indonesia di Jakarta. Empat orang membawakan presentasi: [Yantisa Akhadi](https://id.linkedin.com/in/yantisa), [Andy Prasetya](https://id.linkedin.com/in/andy-prasetya-40662ba5), [Benny Istanto](https://www.linkedin.com/in/bennyistanto), dan [Iqnaul Siregar](https://id.linkedin.com/in/iqnaul).
+
+::: {.community-photo}
+![Meetup perdana setelah OSGeo ID kembali aktif, kantor HOT OSM Indonesia, Jakarta, 4 Oktober 2019.](../../assets/photos/meetup-2019.webp){fig-alt="Sekitar dua puluh orang berdiri bersama dan tersenyum ke kamera di sebuah ruang rapat, di sekitar meja berisi laptop dan kotak pizza."}
+:::
+
+**2026.** Komunitas menggelar lokakarya di Semarang, membuka situs ini untuk kontributor, dan membawa usulan chapter resmi ke FOSS4G di Hiroshima. Lihat [Blog](../blog.qmd) dan [Kegiatan](../events.qmd).
+
+## Pengurus
+
+Selama proses pengajuan OSGeo Indonesia sebagai chapter lokal resmi OSGeo masih berjalan, peserta meetup komunitas sejak 2019 telah sepakat menunjuk [Dr. Firman Hadi](https://id.linkedin.com/in/jalmiburung) sebagai Ketua OSGeo Indonesia.
+
+::: {.card-grid .few}
+
+::: {.feature-card}
+::: {.card-icon}
+[]{.bi .bi-person aria-hidden="true"}
+:::
+
+### Dr. Firman Hadi
+**Ketua OSGeo Indonesia**<br>
+Departemen Teknik Geodesi, Universitas Diponegoro, Semarang.
+[GitHub](https://github.com/firmanhadi)
+:::
+
+:::
+
+## Logo dan branding
+
+OSGeo Indonesia punya logo dan emblem sendiri, yang mengacu pada identitas visual OSGeo. Kalau Anda butuh logo untuk acara, slide presentasi, atau poster, lihat [Logo & branding](brand.qmd): semua versi siap diunduh, lengkap dengan warna, font, dan aturan pemakaiannya.
+
+## Cara kami bekerja
+
+Kami mengikuti [Kode Etik OSGeo](https://www.osgeo.org/code_of_conduct/) dalam setiap kegiatan, daring maupun luring. Keputusan dan pengumuman disampaikan lewat [milis `indonesia`](https://lists.osgeo.org/mailman/listinfo/indonesia) yang dikelola OSGeo; obrolan sehari-hari berlangsung di [Telegram](https://t.me/osgeoid). Semua yang kami terbitkan, termasuk situs ini, terbuka di [GitHub](https://github.com/osgeoid).
+
+Ingin menghubungi kami? Lihat [Kontak](contact.qmd).
+
+:::
+:::

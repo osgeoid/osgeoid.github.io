@@ -17,23 +17,60 @@ Live at **[osgeo.id](https://osgeo.id)** · bilingual English / Bahasa Indonesia
 ## How the site is built
 
 [Quarto](https://quarto.org/) renders the `.qmd` sources to `docs/`, which is
-what GitHub Pages serves. The rendered output is committed to the repo — there
+what GitHub Pages serves. The rendered output is committed to the repo: there
 is no CI build step, so **you must render before you push**.
 
 ```
-index.qmd  about.qmd  projects.qmd  community.qmd  events.qmd  contact.qmd   # English
-id/*.qmd                                                                     # Bahasa Indonesia
-_quarto.yml          site config, navbar, footer
-custom.scss          theme (cosmo + chapter overrides)
-lang-switcher.html   geo-redirect + Indonesian navbar labels
-docs/                rendered site — GitHub Pages source
+index.qmd            root page: sends visitors to id/ or en/ by browser language
+en/                  English: index, community, events, blog, osgeo
+en/about/            About menu: osgeoid (OSGeo Indonesia), brand, contact
+en/learn/            Learn menu: tutorials (cards from tutorials-list.yml), software, contribute
+en/posts/            English blog posts
+id/                  Bahasa Indonesia, mirroring en/ path for path
+_quarto.yml          site config, bilingual navbar, footer
+assets/css/          theme (custom.scss: brand colours, compass-point banners) and fonts.css
+assets/i18n.lua      render-time language pairing (fails the render on a broken pair)
+assets/listing/      card template for the tutorial listings
+assets/brand/logo/   all OSGeo Indonesia and OSGeo logos (copied from osgeoid/branding)
+assets/html/         lang-switcher.html (EN/ID toggle, language hint), events-filter.html
+                     (hides past events) and consent.html (Google Analytics, loaded
+                     only after consent; see en/privacy.qmd)
+docs/                rendered site: GitHub Pages source
 ```
+
+### Languages
+
+English pages live under `en/` and Indonesian pages under `id/` at the same
+path (`en/about/osgeoid.qmd` and `id/about/osgeoid.qmd`). Pages in a navbar
+dropdown sit in a folder named after the menu (`about/`, `learn/`), each file
+named after its menu item; the folder address (`/en/learn/`) redirects to the
+first item. Addresses that existed before the move (`/about.html`,
+`/news.html`, `/posts/...`) redirect to their new place through `aliases:` in
+each page's front matter. The navbar's EN/ID toggle goes to the
+counterpart of the page being read. `assets/i18n.lua` finds it at render time:
+
+- the mirrored path, if it exists; or
+- the file named by `translation:` in the front matter, for pages whose paths
+  differ (posts use their own slug per language). Both files must name each
+  other, or the render stops with an error;
+- with no counterpart, the toggle goes to the other language's section index
+  (posts to Blog, `learn/...` to Tutorials) or home page.
+
+Navbar labels need no translation script: each label is written in both
+languages in `_quarto.yml` and CSS shows the one matching the page language.
+
+### Tutorials
+
+Each tutorial is its own repository in the `osgeoid` organisation and is served
+at `https://osgeo.id/<repo>/`. The Learn page only lists them, from
+`en/learn/tutorials-list.yml` and `id/learn/tutorials-list.yml`. See
+[`en/learn/contribute.qmd`](en/learn/contribute.qmd).
 
 ### Editing
 
-1. Install [Quarto](https://quarto.org/docs/get-started/) (built with 1.9.x).
+1. Install [Quarto](https://quarto.org/docs/get-started/) (last built with 1.11.9).
 2. Edit the `.qmd` files. **Every English page has an Indonesian counterpart
-   under `id/` — change both.**
+   under `id/`: change both.**
 3. Preview locally:
    ```sh
    quarto preview
@@ -50,7 +87,7 @@ Pages redeploys from `master` `/docs` on push.
 
 `CNAME` at the repo root is the source of truth for the custom domain. It is
 declared under `project.resources` in `_quarto.yml` so `quarto render` copies it
-into `docs/` — without that, Quarto cleans the output directory, deletes
+into `docs/`: without that, Quarto cleans the output directory, deletes
 `docs/CNAME`, and the custom domain gets dropped on the next deploy.
 
 ## Git commit standard (Emoji-Log)

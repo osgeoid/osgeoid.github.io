@@ -1,21 +1,25 @@
 <!DOCTYPE html>
-<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="id" xml:lang="id"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.9.38">
+<meta name="generator" content="quarto-1.11.9">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
+<meta name="description" content="Komunitas Indonesia untuk perangkat lunak geospasial sumber terbuka, data terbuka, dan pendidikan terbuka.">
 
-<title>OSGeo Indonesia - Yayasan Geospasial Sumber Terbuka – OSGeo Indonesia</title>
+<title>OSGeo Indonesia: komunitas geospasial sumber terbuka – OSGeo Indonesia</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
 */
-code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
-div.columns{display: flex; gap: min(4vw, 1.5em);}
-div.column{flex: auto; overflow-x: auto;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
 div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
 ul.task-list{list-style: none;}
 ul.task-list li input[type="checkbox"] {
@@ -23,6 +27,7 @@ ul.task-list li input[type="checkbox"] {
   margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
   vertical-align: middle;
 }
+.display.math{display: block; text-align: center; margin: 0.5rem auto;}
 </style>
 
 
@@ -33,16 +38,20 @@ ul.task-list li input[type="checkbox"] {
 <script src="../site_libs/quarto-search/fuse.min.js"></script>
 <script src="../site_libs/quarto-search/quarto-search.js"></script>
 <meta name="quarto:offset" content="../">
+<link href="../assets/brand/osgeoid-emblem-circle.png" rel="icon" type="image/png">
+<script src="../site_libs/quarto-listing/list.min.js"></script>
+<script src="../site_libs/quarto-listing/quarto-listing.js"></script>
 <script src="../site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
 <script src="../site_libs/quarto-html/popper.min.js"></script>
 <script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-72d419ff3098bed28caa40f05ae0464f.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-4bdee1bb1922e22996eb2238ac28481f.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -55,97 +64,293 @@ ul.task-list li input[type="checkbox"] {
     "/",
     "s"
   ],
-  "show-item-context": false,
   "language": {
-    "search-no-results-text": "No results",
-    "search-matching-documents-text": "matching documents",
-    "search-copy-link-title": "Copy link to search",
-    "search-hide-matches-text": "Hide additional matches",
-    "search-more-match-text": "more match in this document",
-    "search-more-matches-text": "more matches in this document",
-    "search-clear-button-title": "Clear",
+    "search-no-results-text": "Tidak ada hasil",
+    "search-matching-documents-text": "dokumen cocok",
+    "search-copy-link-title": "Salin tautan untuk mencari",
+    "search-hide-matches-text": "Sembunyikan kecocokan lainnya",
+    "search-more-match-text": "kecocokan lainnya di dokumen ini",
+    "search-more-matches-text": "kecocokan lainnya di dokumen ini",
+    "search-clear-button-title": "Hapus",
     "search-text-placeholder": "",
-    "search-detached-cancel-button-title": "Cancel",
-    "search-submit-button-title": "Submit",
-    "search-label": "Search"
+    "search-detached-cancel-button-title": "Batal",
+    "search-submit-button-title": "Kirim",
+    "search-label": "Mencari"
   }
 }</script>
+<script>
+
+  window.document.addEventListener("DOMContentLoaded", function (_event) {
+    const listingTargetEl = window.document.querySelector('#listing-home-tutorials .list');
+    if (!listingTargetEl) {
+      // No listing discovered, do not attach.
+      return; 
+    }
+
+    const options = {
+      valueNames: ['listing-title','listing-description','listing-tools','listing-categories','listing-level','listing-languages','listing-maintainer','listing-repo','listing-status','listing-lang',{ data: ['index'] },{ data: ['categories'] }],
+      
+      searchColumns: ["listing-title","listing-description","listing-tools","listing-categories","listing-level","listing-languages","listing-maintainer","listing-repo","listing-status","listing-lang"],
+    };
+
+    window['quarto-listings'] = window['quarto-listings'] || {};
+    window['quarto-listings']['listing-home-tutorials'] = new List('listing-home-tutorials', options);
+
+    if (window['quarto-listing-loaded']) {
+      window['quarto-listing-loaded']();
+    }
+  });
+  
+
+  window.document.addEventListener("DOMContentLoaded", function (_event) {
+    const listingTargetEl = window.document.querySelector('#listing-home-news .list');
+    if (!listingTargetEl) {
+      // No listing discovered, do not attach.
+      return; 
+    }
+
+    const options = {
+      valueNames: ['listing-image','listing-date','listing-title','listing-description','listing-author',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-file-modified-sort'] }],
+      
+      searchColumns: ["listing-title","listing-author","listing-date","listing-image","listing-description"],
+    };
+
+    window['quarto-listings'] = window['quarto-listings'] || {};
+    window['quarto-listings']['listing-home-news'] = new List('listing-home-news', options);
+
+    if (window['quarto-listing-loaded']) {
+      window['quarto-listing-loaded']();
+    }
+  });
+  </script>
+<meta name="osgeoid:translation" content="../en/index.html">
+<link rel="alternate" hreflang="id" href="https://osgeo.id/id/index.html">
+<link rel="alternate" hreflang="en" href="https://osgeo.id/en/index.html">
+<link rel="alternate" hreflang="x-default" href="https://osgeo.id/en/index.html">
 
 
-<link rel="stylesheet" href="../styles.css">
+<link rel="stylesheet" href="../assets/css/fonts.css">
 </head>
 
-<body class="nav-fixed quarto-light">
+<body class="nav-fixed quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top">
-    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark" aria-label="Situs web">
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
     <a href="../index.html" class="navbar-brand navbar-brand-logo">
-    <img src="../images/osgeo-id-logo.jpeg" alt="" class="navbar-logo light-content">
-    <img src="../images/osgeo-id-logo.jpeg" alt="" class="navbar-logo dark-content">
-    </a>
-    <a class="navbar-brand" href="../index.html">
-    <span class="navbar-title">OSGeo Indonesia</span>
+    <img src="../assets/brand/osgeoid-logo-color.svg" alt="OSGeo Indonesia" class="navbar-logo light-content">
+    <img src="../assets/brand/osgeoid-logo-color.svg" alt="OSGeo Indonesia" class="navbar-logo dark-content">
     </a>
   </div>
-            <div id="quarto-search" class="" title="Search"></div>
-          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Alihkan navigasi" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
   <span class="navbar-toggler-icon"></span>
 </button>
           <div class="collapse navbar-collapse" id="navbarCollapse">
             <ul class="navbar-nav navbar-nav-scroll me-auto">
   <li class="nav-item">
-    <a class="nav-link" href="../index.html"> 
-<span class="menu-text">Home</span></a>
-  </li>  
-  <li class="nav-item">
-    <a class="nav-link" href="../about.html"> 
-<span class="menu-text">About</span></a>
-  </li>  
-  <li class="nav-item">
-    <a class="nav-link" href="../projects.html"> 
-<span class="menu-text">Projects</span></a>
-  </li>  
-  <li class="nav-item">
-    <a class="nav-link" href="../community.html"> 
-<span class="menu-text">Community</span></a>
-  </li>  
-  <li class="nav-item">
-    <a class="nav-link" href="../events.html"> 
-<span class="menu-text">Events</span></a>
-  </li>  
-  <li class="nav-item">
-    <a class="nav-link" href="../news.html"> 
-<span class="menu-text">News</span></a>
-  </li>  
-  <li class="nav-item">
-    <a class="nav-link" href="../contact.html"> 
-<span class="menu-text">Contact</span></a>
-  </li>  
-</ul>
-            <ul class="navbar-nav navbar-nav-scroll ms-auto">
-  <li class="nav-item">
-    <a class="nav-link" href="../index.html"> 
-<span class="menu-text">🇬🇧 EN</span></a>
+    <a class="nav-link" href="../en/index.html"> 
+<span class="menu-text"><span class="en-only">Home</span></span></a>
   </li>  
   <li class="nav-item">
     <a class="nav-link active" href="../id/index.html" aria-current="page"> 
-<span class="menu-text">🇮🇩 ID</span></a>
+<span class="menu-text"><span class="id-only">Beranda</span></span></a>
+  </li>  
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-span-classen-onlyaboutspan" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text"><span class="en-only">About</span></span>
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-span-classen-onlyaboutspan">    
+        <li>
+    <a class="dropdown-item" href="../en/about/osgeoid.html">
+ <span class="dropdown-text">OSGeo Indonesia</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../en/about/brand.html">
+ <span class="dropdown-text">Logo &amp; brand</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../en/about/contact.html">
+ <span class="dropdown-text">Contact</span></a>
+  </li>  
+    </ul>
+  </li>
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-span-classid-onlytentangspan" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text"><span class="id-only">Tentang</span></span>
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-span-classid-onlytentangspan">    
+        <li>
+    <a class="dropdown-item" href="../id/about/osgeoid.html">
+ <span class="dropdown-text">OSGeo Indonesia</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../id/about/brand.html">
+ <span class="dropdown-text">Logo &amp; branding</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../id/about/contact.html">
+ <span class="dropdown-text">Kontak</span></a>
+  </li>  
+    </ul>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link" href="../en/community.html"> 
+<span class="menu-text"><span class="en-only">Community</span></span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../id/community.html"> 
+<span class="menu-text"><span class="id-only">Komunitas</span></span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../en/events.html"> 
+<span class="menu-text"><span class="en-only">Events</span></span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../id/events.html"> 
+<span class="menu-text"><span class="id-only">Kegiatan</span></span></a>
+  </li>  
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-span-classen-onlylearnspan" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text"><span class="en-only">Learn</span></span>
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-span-classen-onlylearnspan">    
+        <li>
+    <a class="dropdown-item" href="../en/learn/tutorials.html">
+ <span class="dropdown-text">Tutorials</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../en/learn/software.html">
+ <span class="dropdown-text">Software</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../en/learn/contribute.html">
+ <span class="dropdown-text">Add a tutorial</span></a>
+  </li>  
+    </ul>
+  </li>
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-span-classid-onlybelajarspan" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text"><span class="id-only">Belajar</span></span>
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-span-classid-onlybelajarspan">    
+        <li>
+    <a class="dropdown-item" href="../id/learn/tutorials.html">
+ <span class="dropdown-text">Tutorial</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../id/learn/software.html">
+ <span class="dropdown-text">Perangkat lunak</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../id/learn/contribute.html">
+ <span class="dropdown-text">Menambahkan tutorial</span></a>
+  </li>  
+    </ul>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link" href="../en/blog.html"> 
+<span class="menu-text"><span class="en-only">Blog</span></span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../id/blog.html"> 
+<span class="menu-text"><span class="id-only">Blog</span></span></a>
+  </li>  
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-span-classen-onlyosgeospan" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text"><span class="en-only">OSGeo</span></span>
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-span-classen-onlyosgeospan">    
+        <li>
+    <a class="dropdown-item" href="../en/osgeo.html">
+ <span class="dropdown-text">OSGeo global</span></a>
+  </li>  
+        <li><hr class="dropdown-divider"></li>
+        <li>
+    <a class="dropdown-item" href="../en/osgeo.html#foundation">
+ <span class="dropdown-text">The Foundation</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../en/osgeo.html#projects">
+ <span class="dropdown-text">Projects</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../en/osgeo.html#osgeolive">
+ <span class="dropdown-text">OSGeoLive</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../en/osgeo.html#foss4g">
+ <span class="dropdown-text">FOSS4G</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../en/osgeo.html#geoforall">
+ <span class="dropdown-text">GeoForAll</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../en/osgeo.html#membership">
+ <span class="dropdown-text">Membership</span></a>
+  </li>  
+    </ul>
+  </li>
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-span-classid-onlyosgeospan" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text"><span class="id-only">OSGeo</span></span>
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-span-classid-onlyosgeospan">    
+        <li>
+    <a class="dropdown-item" href="../id/osgeo.html">
+ <span class="dropdown-text">OSGeo global</span></a>
+  </li>  
+        <li><hr class="dropdown-divider"></li>
+        <li>
+    <a class="dropdown-item" href="../id/osgeo.html#foundation">
+ <span class="dropdown-text">Yayasan OSGeo</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../id/osgeo.html#projects">
+ <span class="dropdown-text">Proyek</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../id/osgeo.html#osgeolive">
+ <span class="dropdown-text">OSGeoLive</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../id/osgeo.html#foss4g">
+ <span class="dropdown-text">FOSS4G</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../id/osgeo.html#geoforall">
+ <span class="dropdown-text">GeoForAll</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../id/osgeo.html#membership">
+ <span class="dropdown-text">Keanggotaan</span></a>
+  </li>  
+    </ul>
+  </li>
+</ul>
+            <ul class="navbar-nav navbar-nav-scroll ms-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="../id/index.html"> 
+<span class="menu-text"><span class="en-only lang-toggle" lang="id"><span aria-hidden="true">ID</span><span class="visually-hidden">Bahasa Indonesia</span></span></span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../en/index.html"> 
+<span class="menu-text"><span class="id-only lang-toggle" lang="en"><span aria-hidden="true">EN</span><span class="visually-hidden">English</span></span></span></a>
   </li>  
   <li class="nav-item compact">
-    <a class="nav-link" href="https://github.com/osgeoid/osgeoid.github.io"> <i class="bi bi-github" role="img">
+    <a class="nav-link" href="https://github.com/osgeoid"> <i class="bi bi-github" role="img" aria-label="GitHub">
 </i> 
 <span class="menu-text"></span></a>
   </li>  
   <li class="nav-item compact">
-    <a class="nav-link" href="https://twitter.com/osgeoid"> <i class="bi bi-twitter" role="img">
+    <a class="nav-link" href="https://t.me/osgeoid"> <i class="bi bi-telegram" role="img" aria-label="Telegram">
 </i> 
 <span class="menu-text"></span></a>
   </li>  
   <li class="nav-item compact">
-    <a class="nav-link" href="https://t.me/osgeoid"> <i class="bi bi-telegram" role="img">
+    <a class="nav-link" href="https://twitter.com/osgeoid"> <i class="bi bi-twitter-x" role="img" aria-label="X (Twitter)">
 </i> 
 <span class="menu-text"></span></a>
   </li>  
@@ -153,6 +358,7 @@ ul.task-list li input[type="checkbox"] {
           </div> <!-- /navcollapse -->
             <div class="quarto-navbar-tools">
 </div>
+            <div id="quarto-search" class="" title="Mencari"></div>
       </div> <!-- /container-fluid -->
     </nav>
 </header>
@@ -162,88 +368,85 @@ ul.task-list li input[type="checkbox"] {
 <!-- margin-sidebar -->
     
 <!-- main -->
-<main class="content column-page" id="quarto-document-content">
+<main class="content column-page" id="quarto-document-content" tabindex="-1"><header id="title-block-header" class="quarto-title-block"><h1 class="title display-7">OSGeo Indonesia</h1></header>
 
-<header id="title-block-header" class="quarto-title-block default">
-<div class="quarto-title">
-<h1 class="title">OSGeo Indonesia</h1>
-</div>
-
-
-
-<div class="quarto-title-meta column-page">
-
-    
-  
-    
-  </div>
-  
+<header id="title-block-header">
 
 
 </header>
 
 
-<section id="osgeo-indonesia" class="level1 hero-banner">
+<div class="hero-banner hero-photo">
+<div class="hero-title">
+<p><img src="../assets/brand/osgeoid-emblem-circle.svg" class="hero-emblem img-fluid" alt=""></p>
+<section id="osgeo-indonesia" class="level1">
 <h1>OSGeo Indonesia</h1>
-<div class="tagline">
-<p>Kompas Geospasial Sumber Terbuka Anda di Indonesia</p>
-</div>
-<p>Memberdayakan komunitas geospasial Indonesia melalui perangkat lunak sumber terbuka, data terbuka, dan pendidikan terbuka.</p>
-<p><a href="../id/projects.html" class="btn-hero">Jelajahi Proyek</a> <a href="../id/community.html" class="btn-hero-outline">Gabung Komunitas</a></p>
 </section>
+</div>
+<div class="tagline">
+<p>Kompas geospasial sumber terbuka Anda di Indonesia</p>
+</div>
+<p>Komunitas di seluruh Nusantara yang memakai, mengajarkan, dan mengembangkan perangkat lunak geospasial sumber terbuka: QGIS, GRASS, PostGIS, GDAL, dan lainnya.</p>
+<p><a href="../id/learn/tutorials.html" class="btn-hero">Mulai belajar</a> <a href="../id/community.html" class="btn-hero-outline">Gabung komunitas</a></p>
+<div class="hero-credit">
+<p>Gunung Gede-Pangrango, Jawa Barat · Contains modified Copernicus Sentinel data 2023</p>
+</div>
+</div>
 <div class="section-block bg-light">
 <div class="content-container">
 <div class="section-title">
-<p>Apa itu OSGeo Indonesia?</p>
+<p>Apa yang kami lakukan</p>
 </div>
 <div class="section-subtitle">
-<p>Kami adalah chapter lokal Indonesia dari Open Source Geospatial Foundation (OSGeo), yang berdedikasi untuk mempromosikan dan mendukung pengembangan teknologi geospasial sumber terbuka di seluruh Nusantara.</p>
+<p>OSGeo Indonesia menghadirkan program <a href="../id/osgeo.html">Open Source Geospatial Foundation</a> di Indonesia, dalam bahasa Indonesia dan sesuai kebutuhan di sini.</p>
 </div>
-<div class="grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 2rem;">
+<div class="card-grid">
 <div class="feature-card">
 <div class="card-icon">
-<p>🌍</p>
+<p><span class="bi bi-mortarboard" aria-hidden="true"></span></p>
 </div>
-<section id="gis-sumber-terbuka" class="level3">
-<h3 class="anchored" data-anchor-id="gis-sumber-terbuka">GIS Sumber Terbuka</h3>
-<p>Mempromosikan perangkat GIS sumber terbuka yang andal seperti QGIS, GRASS GIS, dan PostGIS untuk pemetaan dan analisis spasial di seluruh Indonesia.</p>
+<section id="belajar-bersama" class="level3">
+<h3 class="anchored" data-anchor-id="belajar-bersama">Belajar bersama</h3>
+<p>Tutorial dan materi lokakarya yang ditulis anggota, mulai dari langkah pertama di QGIS sampai analisis berbasis skrip dengan GRASS dan Python. <a href="../id/learn/tutorials.html">Lihat tutorial</a>.</p>
 </section>
 </div>
 <div class="feature-card">
 <div class="card-icon">
-<p>👥</p>
+<p><span class="bi bi-people" aria-hidden="true"></span></p>
 </div>
-<section id="membangun-komunitas" class="level3">
-<h3 class="anchored" data-anchor-id="membangun-komunitas">Membangun Komunitas</h3>
-<p>Menghubungkan para profesional geospasial, peneliti, mahasiswa, dan peminat di seluruh kepulauan Indonesia.</p>
+<section id="bertemu-dan-berbagi" class="level3">
+<h3 class="anchored" data-anchor-id="bertemu-dan-berbagi">Bertemu dan berbagi</h3>
+<p>Lokakarya, meetup, dan laporan konferensi yang diselenggarakan relawan di berbagai kota di Indonesia. <a href="../id/events.html">Lihat kegiatan</a>.</p>
 </section>
 </div>
 <div class="feature-card">
 <div class="card-icon">
-<p>📚</p>
+<p><span class="bi bi-code-slash" aria-hidden="true"></span></p>
 </div>
-<section id="pendidikan-pelatihan" class="level3">
-<h3 class="anchored" data-anchor-id="pendidikan-pelatihan">Pendidikan &amp; Pelatihan</h3>
-<p>Menyediakan lokakarya, tutorial, dan sumber daya untuk membangun kapasitas geospasial menggunakan perangkat sumber terbuka.</p>
+<section id="terbuka-sejak-awal" class="level3">
+<h3 class="anchored" data-anchor-id="terbuka-sejak-awal">Terbuka sejak awal</h3>
+<p>Semua yang kami buat terbuka: situs ini, tutorialnya, dan kodenya. Siapa pun boleh mengusulkan perubahan atau <a href="../id/learn/contribute.html">menambahkan tutorial</a>.</p>
 </section>
 </div>
 </div>
 </div>
 </div>
-<div class="stats-section">
+<div class="facts-strip">
 <div class="content-container">
-<div class="grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem;">
-<div class="stat-item">
-<p><span class="stat-number">34</span> <span class="stat-label">Provinsi Terjangkau</span></p>
+<!-- Sumber: 2007 dan 2019 dari osgeoid/README.md (repositori organisasi);
+     2026 dari tulisan id/posts/2026-10-24-foss4g-2026-hiroshima.
+     Blok statistik lama (34 provinsi, 500+ anggota, 5+ lokakarya,
+     3+ mitra universitas) dikeluarkan karena tidak ada sumbernya;
+     tampilkan lagi angka hanya jika sumbernya ada. -->
+<div class="card-grid">
+<div class="fact-item">
+<p><span class="fact-number">2007</span> <span class="fact-label">OSGeo ID dimulai, setelah Training for Trainer FOSS4G di BPPT</span></p>
 </div>
-<div class="stat-item">
-<p><span class="stat-number">500+</span> <span class="stat-label">Anggota Komunitas</span></p>
+<div class="fact-item">
+<p><span class="fact-number">2019</span> <span class="fact-label">Komunitas aktif kembali lewat meetup perdana, Jakarta, 4 Oktober</span></p>
 </div>
-<div class="stat-item">
-<p><span class="stat-number">5+</span> <span class="stat-label">Lokakarya Diselenggarakan</span></p>
-</div>
-<div class="stat-item">
-<p><span class="stat-number">3+</span> <span class="stat-label">Mitra Universitas</span></p>
+<div class="fact-item">
+<p><span class="fact-number">2026</span> <span class="fact-label">Usulan chapter resmi dibahas dengan anggota Board OSGeo di FOSS4G Hiroshima</span></p>
 </div>
 </div>
 </div>
@@ -251,46 +454,54 @@ ul.task-list li input[type="checkbox"] {
 <div class="section-block">
 <div class="content-container">
 <div class="section-title">
-<p>Proyek Unggulan</p>
+<p>Belajar</p>
 </div>
 <div class="section-subtitle">
-<p>Perangkat geospasial sumber terbuka yang mendukung infrastruktur pemetaan dan data spasial Indonesia.</p>
+<p>Tutorial mandiri, masing-masing dikelola seorang anggota komunitas di repositorinya sendiri.</p>
 </div>
-<div class="grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(350px, 1fr)); gap: 1.5rem;">
-<section id="qgis" class="level4 project-card">
-<h4 class="anchored" data-anchor-id="qgis">QGIS</h4>
-<p>Sistem informasi geografis sumber terbuka untuk membuat, mengedit, memvisualisasikan, dan menganalisis data geospasial. Banyak digunakan di instansi pemerintah dan universitas Indonesia.</p>
-</section>
-<section id="postgis" class="level4 project-card">
-<h4 class="anchored" data-anchor-id="postgis">PostGIS</h4>
-<p>Ekstensi basis data spasial untuk PostgreSQL. Mendukung banyak infrastruktur data geospasial dan layanan pemetaan web di Indonesia.</p>
-</section>
-<section id="geoserver" class="level4 project-card">
-<h4 class="anchored" data-anchor-id="geoserver">GeoServer</h4>
-<p>Server sumber terbuka untuk berbagi data geospasial. Digunakan untuk mempublikasikan data spasial Indonesia melalui standar OGC.</p>
-</section>
-<section id="openstreetmap" class="level4 project-card">
-<h4 class="anchored" data-anchor-id="openstreetmap">OpenStreetMap</h4>
-<p>Peta dunia yang bebas dan dapat diedit. Indonesia memiliki salah satu komunitas OSM paling aktif di dunia.</p>
-</section>
-<section id="gdalogr" class="level4 project-card">
-<h4 class="anchored" data-anchor-id="gdalogr">GDAL/OGR</h4>
-<p>Pustaka penerjemah penting untuk format data geospasial raster dan vektor, mendukung ratusan format.</p>
-</section>
-<section id="geonode" class="level4 project-card">
-<h4 class="anchored" data-anchor-id="geonode">GeoNode</h4>
-<p>Platform berbasis web untuk mengembangkan sistem informasi geospasial dan menyebarkan infrastruktur data spasial.</p>
-</section>
+<div id="listing-home-tutorials" class="quarto-listing quarto-listing-container-custom">
+
+<div class="tutorial-grid list">
+
+<article class="tutorial-card" data-index="0" data-categories="R1JBU1MlMkNQeXRob24lMkNJa2xpbQ==">
+  <div class="tutorial-card-head">
+    <span class="tutorial-status">Terbit</span>
+    <h3 class="anchored"><a href="https://osgeo.id/pygrass-climate-analysis/id/">Analisis iklim dengan PyGRASS</a></h3>
+  </div>
+  <div class="tutorial-card-body">
+    <p>Analisis iklim dari awal sampai akhir di GRASS yang dijalankan dari Python dengan pygrass: evapotranspirasi acuan (ASCE) dari AgERA5, diverifikasi terhadap ET0 FAO-56 bawaan AgERA5, lalu menghitung Evaporative Demand Drought Index (EDDI).
+</p>
+    <dl class="tutorial-meta">
+      <dt>Perangkat</dt><dd><span class="tool-tag">GRASS</span><span class="tool-tag">Python</span><span class="tool-tag">pygrass</span><span class="tool-tag">Jupyter</span></dd>
+      <dt>Tingkat</dt><dd>Menengah</dd>
+      <dt>Bahasa</dt><dd>Inggris, Bahasa Indonesia</dd>
+      
+      <dt>Pengelola</dt><dd>Benny Istanto</dd>
+    </dl>
+    
+    <div class="tutorial-card-foot">
+      <a class="btn-brand" href="https://osgeo.id/pygrass-climate-analysis/id/">Buka tutorial</a>
+      <a href="https://github.com/osgeoid/pygrass-climate-analysis">Kode sumber</a>
+    </div>
+    
+  </div>
+</article>
+
+</div>
+<div class="listing-no-matching d-none">Tidak ada yang cocok</div>
+</div>
+<div class="section-actions">
+<p><a href="../id/learn/tutorials.html" class="btn-brand-outline">Semua tutorial</a></p>
 </div>
 </div>
 </div>
 <div class="section-block bg-green">
 <div class="content-container">
 <div class="section-title">
-<p>Acara Mendatang</p>
+<p>Kegiatan mendatang</p>
 </div>
 <div class="section-subtitle">
-<p>Bergabunglah dalam lokakarya, pertemuan, dan konferensi di seluruh Indonesia.</p>
+<p>Lokakarya, meetup, dan konferensi di seluruh Indonesia.</p>
 </div>
 <div class="event-item" data-end="2026-10-27">
 <div class="event-date">
@@ -306,190 +517,464 @@ ul.task-list li input[type="checkbox"] {
 <p><span class="month">NOV</span> <span class="day">21</span></p>
 </div>
 <section id="lokakarya-qgis-semarang" class="level4 event-info">
-<h4 class="anchored" data-anchor-id="lokakarya-qgis-semarang">Lokakarya QGIS — Semarang</h4>
+<h4 class="anchored" data-anchor-id="lokakarya-qgis-semarang">Lokakarya QGIS, Semarang</h4>
 <p>Lokakarya QGIS praktik langsung pada pekan PostGIS Day, untuk pemula dan siapa pun yang ingin beralih dari GIS berbayar ke sumber terbuka.</p>
 </section>
 </div>
-<p><a href="../id/events.html" class="btn-hero" style="background-color: #2E7D32; color: white; border-color: #2E7D32;">Lihat Semua Acara →</a></p>
+<div id="no-upcoming-events" class="no-events" style="display: none;">
+<p>Belum ada kegiatan yang dijadwalkan. Lokakarya dan meetup baru diumumkan lewat <a href="https://lists.osgeo.org/mailman/listinfo/indonesia">milis</a> dan <a href="https://t.me/osgeoid">grup Telegram</a> kami.</p>
+</div>
+<div class="section-actions">
+<p><a href="../id/events.html" class="btn-brand-outline">Semua kegiatan</a></p>
 </div>
 </div>
-<section id="ayo-bergabung" class="level2 cta-section">
-<h2 class="anchored" data-anchor-id="ayo-bergabung">Ayo Bergabung</h2>
-<p>Baik Anda seorang pengembang, peneliti, mahasiswa, atau peminat pemetaan — ada tempat untuk Anda di komunitas OSGeo Indonesia.</p>
-<p><a href="../id/community.html" class="btn-hero">Gabung Komunitas</a> <a href="../id/contact.html" class="btn-hero-outline">Hubungi Kami</a></p>
+</div>
+<div class="section-block">
+<div class="content-container">
+<div class="section-title">
+<p>Dari blog</p>
+</div>
+<div id="listing-home-news" class="quarto-listing quarto-listing-container-grid">
+<div class="list grid quarto-listing-cols-3">
+<div class="g-col-1" data-index="0" data-categories="bGFwb3Jhbi1hY2FyYSUyQ2Zvc3M0ZyUyQ2tvbXVuaXRhcw==" data-listing-date-sort="1792774800000" data-listing-file-modified-sort="1796022572606" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="583">
+<a href="../id/posts/2026-10-24-foss4g-2026-hiroshima/index.html" class="quarto-grid-link no-external-icon">
+<div class="quarto-grid-item card h-100 card-left">
+<p class="card-img-top">
+<img loading="lazy" src="../id/posts/2026-10-24-foss4g-2026-hiroshima/foss4g-2026-osgeo-booth.jpg" class="thumbnail-image card-img" style="height: 180px;">
+</p>
+<div class="card-body post-contents">
+<h5 class="no-anchor card-title listing-title">
+OSGeo Indonesia di FOSS4G 2026 Hiroshima
+</h5>
+<div class="card-text listing-description">
+<p>Presentasi makalah, langkah menuju chapter resmi OSGeo Indonesia, dan jejaring baru dari FOSS4G 2026 di Hiroshima, Jepang.</p>
+</div>
+<div class="card-attribution card-text-small justify">
+<div class="listing-author">
+Dr.&nbsp;Firman Hadi
+</div>
+<div class="listing-date">
+24 Okt 2026
+</div>
+</div>
+</div>
+</div></a>
+</div>
+<div class="g-col-1" data-index="1" data-categories="cGVuZ3VtdW1hbiUyQ3FnaXM=" data-listing-date-sort="1792774800000" data-listing-file-modified-sort="1796022572622" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="216">
+<a href="../id/posts/2026-10-24-workshop-mergin-maps/index.html" class="quarto-grid-link no-external-icon">
+<div class="quarto-grid-item card h-100 card-left">
+<p class="card-img-top">
+<img loading="lazy" src="../id/posts/2026-10-24-workshop-mergin-maps/poster.jpg" class="thumbnail-image card-img" style="height: 180px;">
+</p>
+<div class="card-body post-contents">
+<h5 class="no-anchor card-title listing-title">
+Workshop: Mergin Maps oleh OSGeo.ID di FIT ISI &amp; GEODETA 2026
+</h5>
+<div class="card-text listing-description">
+<p>Workshop praktis Mergin Maps, gratis untuk peserta FIT ISI &amp; GEODETA 2026 - Selasa, 27 Oktober 2026, pukul 13.00 WIB di Semarang.</p>
+</div>
+<div class="card-attribution card-text-small justify">
+<div class="listing-author">
+OSGeo Indonesia
+</div>
+<div class="listing-date">
+24 Okt 2026
+</div>
+</div>
+</div>
+</div></a>
+</div>
+<div class="g-col-1" data-index="2" data-categories="cGVuZ3VtdW1hbiUyQ2tvbXVuaXRhcw==" data-listing-date-sort="1788454800000" data-listing-file-modified-sort="1796022572606" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="351">
+<a href="../id/posts/2026-09-04-kontribusi-situs/index.html" class="quarto-grid-link no-external-icon">
+<div class="quarto-grid-item card h-100 card-left">
+<div class="listing-item-img-placeholder card-img-top" style="height: 180px;">&nbsp;</div>
+<div class="card-body post-contents">
+<h5 class="no-anchor card-title listing-title">
+Menulis untuk osgeo.id: situs komunitas kini terbuka bagi kontributor
+</h5>
+<div class="card-text listing-description">
+<p>Situs web kini memiliki bagian Berita. Siapa pun di komunitas dapat mengirim tulisan, tetap tercantum sebagai penulis, dan namanya tercatat dalam riwayat publik situs ini.</p>
+</div>
+<div class="card-attribution card-text-small justify">
+<div class="listing-author">
+Firman Hadi
+</div>
+<div class="listing-date">
+4 Sep 2026
+</div>
+</div>
+</div>
+</div></a>
+</div>
+</div>
+<div class="listing-no-matching d-none">Tidak ada yang cocok</div>
+</div>
+<div class="section-actions">
+<p><a href="../id/blog.html" class="btn-brand-outline">Semua tulisan</a></p>
+</div>
+</div>
+</div>
+<section id="ayo-terlibat" class="level2 cta-section">
+<h2 class="anchored" data-anchor-id="ayo-terlibat">Ayo terlibat</h2>
+<p>Pengembang, peneliti, mahasiswa, pengajar, atau penggemar peta: ada tempat untuk Anda di OSGeo Indonesia.</p>
+<p><a href="../id/community.html" class="btn-hero">Gabung komunitas</a> <a href="../id/about/contact.html" class="btn-hero-outline">Hubungi kami</a></p>
 </section>
+
 
 
 
 </main> <!-- /main -->
 <script>
-// Auto-redirect Indonesian visitors to /id/ pages (once per session)
+// EN/ID language toggle and an optional language hint.
+//
+// The counterpart of each page is worked out at render time by assets/i18n.lua
+// and written into the page head as <meta name="osgeoid:translation"> (a real
+// translation) or <meta name="osgeoid:fallback"> (no translation: the other
+// language's section index or home page). This script only copies that link
+// onto the navbar toggle. Without JavaScript the toggle still works: it then
+// goes to the other language's home page, which is its href in _quarto.yml.
+//
+// Navbar labels need no script: each label carries both languages and CSS
+// shows the one matching <html lang>, see "Bilingual labels" in custom.scss.
+//
+// No third-party requests. The hint banner uses the browser's own language
+// setting (navigator.languages) and is shown only on English pages to readers
+// whose browser prefers Indonesian. Dismissing it is remembered in this
+// browser only.
 (function () {
-  var path = window.location.pathname;
-  var isOnEnglish = !path.includes("/id/");
-  var alreadyChecked = sessionStorage.getItem("lang-checked");
+  var isId = document.documentElement.lang === "id";
+  var t = document.querySelector('meta[name="osgeoid:translation"]');
+  var f = document.querySelector('meta[name="osgeoid:fallback"]');
+  var target = t ? t.getAttribute("content") : (f ? f.getAttribute("content") : null);
 
-  // Only the top-level pages have a guaranteed 1:1 Indonesian counterpart.
-  // Posts do not: they are written independently in each language, so a post
-  // has no Indonesian equivalent to redirect to. Sending a reader from a
-  // shared post link to /id/index.html would lose the article they clicked,
-  // so anything not in this list is left alone.
-  var translatable = [
-    "index.html", "about.html", "projects.html",
-    "community.html", "events.html", "news.html", "contact.html"
-  ];
+  var toggles = document.querySelectorAll(".lang-toggle");
+  Array.prototype.forEach.call(toggles, function (span) {
+    var a = span.closest("a");
+    if (!a || !target) return;
+    a.setAttribute("href", target);
+    a.setAttribute("hreflang", isId ? "en" : "id");
+    if (!t) {
+      a.setAttribute("title", isId
+        ? "This page has no English version yet: go to the English section"
+        : "Halaman ini belum ada dalam Bahasa Indonesia: buka bagian berbahasa Indonesia");
+    }
+  });
 
-  if (isOnEnglish && !alreadyChecked) {
-    sessionStorage.setItem("lang-checked", "true");
+  // Language hint, English pages only.
+  if (isId || !target) return;
+  var prefs = (navigator.languages && navigator.languages.length)
+    ? navigator.languages : [navigator.language || ""];
+  var prefersId = String(prefs[0] || "").toLowerCase().indexOf("id") === 0;
+  if (!prefersId) return;
 
-    // Posts live in subfolders as posts/<slug>/index.html, whose filename alone
-    // would match "index.html" above — so only top-level paths qualify.
-    var rel = path.replace(/^\/+/, "");
-    if (rel.indexOf("/") !== -1) return;
+  var KEY = "osgeoid-lang-hint-dismissed";
+  try { if (localStorage.getItem(KEY)) return; } catch (e) { /* storage blocked */ }
 
-    var page = rel || "index.html";
-
-    if (translatable.indexOf(page) === -1) return;
-
-    fetch("https://ipapi.co/json/")
-      .then(function (r) { return r.json(); })
-      .then(function (data) {
-        if (data.country_code === "ID") {
-          window.location.replace(window.location.origin + "/id/" + page);
-        }
-      })
-      .catch(function () { /* silently fail, stay on English */ });
-  }
+  var bar = document.createElement("div");
+  bar.className = "lang-hint";
+  bar.setAttribute("role", "region");
+  bar.setAttribute("aria-label", "Pilihan bahasa");
+  bar.setAttribute("lang", "id");
+  bar.innerHTML =
+    '<span class="lang-hint-text"></span> ' +
+    '<a class="lang-hint-go" hreflang="id"></a>' +
+    '<button type="button" class="lang-hint-close" aria-label="Tutup">&times;</button>';
+  bar.querySelector(".lang-hint-text").textContent = t
+    ? "Halaman ini tersedia dalam Bahasa Indonesia."
+    : "Situs ini juga tersedia dalam Bahasa Indonesia.";
+  var go = bar.querySelector(".lang-hint-go");
+  go.textContent = "Baca dalam Bahasa Indonesia";
+  go.setAttribute("href", target);
+  bar.querySelector(".lang-hint-close").addEventListener("click", function () {
+    try { localStorage.setItem(KEY, "1"); } catch (e) { /* storage blocked */ }
+    bar.remove();
+  });
+  var main = document.getElementById("quarto-content") || document.body.firstChild;
+  main.parentNode.insertBefore(bar, main);
 })();
+</script>
+<script>
 
-// Rewrite navbar links on Indonesian pages
-window.addEventListener("load", function () {
-  var path = window.location.pathname;
-  var isIndonesian = path.includes("/id/");
+// Hide events whose last day has passed, and sort what remains soonest-first.
 
-  if (!isIndonesian) return;
+//
 
-  var labels = {
-    "Home": "Beranda",
-    "About": "Tentang",
-    "Projects": "Proyek",
-    "Community": "Komunitas",
-    "Events": "Acara",
-    "News": "Berita",
-    "Contact": "Kontak"
-  };
+// This runs in the reader's browser rather than at render time on purpose.
 
-  var pages = ["index.html", "about.html", "projects.html", "community.html", "events.html", "news.html", "contact.html"];
+// The site has no scheduled build - docs/ is rendered and committed by hand -
 
-  function rewriteNav() {
-    var navLinks = document.querySelectorAll(".navbar-nav .nav-link");
-    navLinks.forEach(function (link) {
-      var href = (link.getAttribute("href") || "").trim();
-      var span = link.querySelector(".menu-text");
-      if (!span) return;
+// so anything decided during `quarto render` would be frozen at the moment of
 
-      var text = span.textContent.trim();
+// the last push and go stale as soon as a date passed. Evaluating on page load
 
-      // Skip language switcher links
-      if (text.indexOf("EN") !== -1 || text.indexOf("ID") !== -1) return;
+// means the list is correct on every visit without anyone touching the repo.
 
-      // Translate menu labels
-      if (labels[text]) {
-        span.textContent = labels[text];
+//
+
+// Authoring contract (see the comment block in events.qmd):
+
+//   <div class="event-item" data-end="YYYY-MM-DD">  ← last day the event runs
+
+// An event with no data-end, or an unparseable one, is always shown: failing
+
+// visible is right here, since silently swallowing a real event is far worse
+
+// than showing a stale one.
+
+(function () {
+
+  function run() {
+
+    var items = document.querySelectorAll(".event-item[data-end], .event-item");
+
+    if (!items.length) return;
+
+
+
+    // Local midnight today. Comparing date-only avoids an event vanishing
+
+    // during the morning of the day it is actually happening.
+
+    var now = new Date();
+
+    var today = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+
+
+
+    var upcoming = [];
+
+    var container = null;
+
+
+
+    Array.prototype.forEach.call(items, function (el) {
+
+      if (!container) container = el.parentNode;
+
+
+
+      var raw = (el.getAttribute("data-end") || "").trim();
+
+      if (!raw) { upcoming.push({ el: el, time: Infinity }); return; }
+
+
+
+      var parts = raw.split("-");
+
+      if (parts.length !== 3) { upcoming.push({ el: el, time: Infinity }); return; }
+
+
+
+      var y = parseInt(parts[0], 10);
+
+      var m = parseInt(parts[1], 10);
+
+      var d = parseInt(parts[2], 10);
+
+      if (isNaN(y) || isNaN(m) || isNaN(d)) {
+
+        upcoming.push({ el: el, time: Infinity });
+
+        return;
+
       }
 
-      // Rewrite links to Indonesian versions
-      pages.forEach(function (page) {
-        if (href === "../" + page || href.endsWith("/" + page)) {
-          var newHref = href.replace(page, "id/" + page);
-          if (newHref.indexOf("/id/id/") === -1) {
-            link.setAttribute("href", newHref);
-          }
-        }
+
+
+      // Construct in local time; `new Date("YYYY-MM-DD")` parses as UTC and
+
+      // would shift the day for readers in Indonesia (UTC+7 to +9).
+
+      var end = new Date(y, m - 1, d);
+
+
+
+      if (end < today) {
+
+        el.style.display = "none";
+
+        el.setAttribute("data-past", "true");
+
+      } else {
+
+        upcoming.push({ el: el, time: end.getTime() });
+
+      }
+
+    });
+
+
+
+    // Soonest first. Undated entries sort last (time = Infinity).
+
+    if (container) {
+
+      upcoming
+
+        .sort(function (a, b) { return a.time - b.time; })
+
+        .forEach(function (item) { container.appendChild(item.el); });
+
+    }
+
+
+
+    // Empty state, authored in the page so it is translated per language.
+
+    var empty = document.getElementById("no-upcoming-events");
+
+    if (empty) {
+
+      empty.style.display = upcoming.length ? "none" : "";
+
+      if (container && !upcoming.length) container.appendChild(empty);
+
+    }
+
+  }
+
+
+
+  if (document.readyState === "loading") {
+
+    document.addEventListener("DOMContentLoaded", run);
+
+  } else {
+
+    run();
+
+  }
+
+})();
+
+</script>
+
+<script>
+// Google Analytics 4 (G-GB1EXR5QLQ), loaded only after the visitor agrees.
+//
+// Until the visitor clicks "Allow", nothing is requested from Google: the
+// gtag.js script is only added to the page by loadAnalytics() below. The
+// choice is kept in this browser's storage under osgeoid-analytics-consent
+// ("granted" or "denied"); if storage is blocked, the banner simply asks again
+// on the next page. "Cookie settings" in the footer reopens the banner, and
+// withdrawing consent turns Analytics off and removes Google's _ga cookies.
+//
+// Why not Quarto's own options: google-analytics loads gtag.js before the
+// visitor chooses, and the cookie-consent library has no Bahasa Indonesia and
+// its default text mentions targeted ads, which this site does not have.
+//
+// What this collects and why: en/privacy.qmd and id/privacy.qmd.
+(function () {
+  var GA_ID = "G-GB1EXR5QLQ";
+  var KEY = "osgeoid-analytics-consent";
+  var isId = document.documentElement.lang === "id";
+  var T = isId ? {
+    label: "Persetujuan statistik pengunjung",
+    text: "Boleh kami menghitung kunjungan Anda? Dengan izin Anda, Google Analytics mencatat halaman yang dibaca, supaya kami tahu materi mana yang berguna. Tidak ada yang dikirim ke Google tanpa persetujuan Anda.",
+    allow: "Izinkan",
+    deny: "Tidak, terima kasih",
+    more: "Privasi",
+    href: "/id/privacy.html"
+  } : {
+    label: "Visitor statistics consent",
+    text: "May we count your visit? With your OK, Google Analytics records which pages are read, so we know what is useful. Nothing is sent to Google unless you agree.",
+    allow: "Allow",
+    deny: "No thanks",
+    more: "Privacy",
+    href: "/en/privacy.html"
+  };
+
+  function getChoice() {
+    try { return localStorage.getItem(KEY); } catch (e) { return null; }
+  }
+  function setChoice(v) {
+    try { localStorage.setItem(KEY, v); } catch (e) { /* storage blocked */ }
+  }
+
+  var loaded = false;
+  function loadAnalytics() {
+    if (loaded) return;
+    loaded = true;
+    window["ga-disable-" + GA_ID] = false;
+    window.dataLayer = window.dataLayer || [];
+    window.gtag = function () { window.dataLayer.push(arguments); };
+    window.gtag("js", new Date());
+    window.gtag("config", GA_ID);
+    var s = document.createElement("script");
+    s.async = true;
+    s.src = "https://www.googletagmanager.com/gtag/js?id=" + GA_ID;
+    document.head.appendChild(s);
+  }
+
+  function removeGaCookies() {
+    // Google's official per-property switch, then expire every _ga cookie on
+    // this host and its parent domains.
+    window["ga-disable-" + GA_ID] = true;
+    var parts = location.hostname.split(".");
+    var domains = [""];
+    for (var i = 0; i < parts.length - 1; i++) {
+      domains.push("; domain=." + parts.slice(i).join("."));
+    }
+    document.cookie.split(";").forEach(function (c) {
+      var name = c.split("=")[0].trim();
+      if (name.indexOf("_ga") !== 0) return;
+      domains.forEach(function (d) {
+        document.cookie = name + "=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/" + d;
       });
     });
   }
 
-  rewriteNav();
-  setTimeout(rewriteNav, 500);
-});
-</script>
-<script>
-// Hide events whose last day has passed, and sort what remains soonest-first.
-//
-// This runs in the reader's browser rather than at render time on purpose.
-// The site has no scheduled build — docs/ is rendered and committed by hand —
-// so anything decided during `quarto render` would be frozen at the moment of
-// the last push and go stale as soon as a date passed. Evaluating on page load
-// means the list is correct on every visit without anyone touching the repo.
-//
-// Authoring contract (see the comment block in events.qmd):
-//   <div class="event-item" data-end="YYYY-MM-DD">  ← last day the event runs
-// An event with no data-end, or an unparseable one, is always shown: failing
-// visible is right here, since silently swallowing a real event is far worse
-// than showing a stale one.
-(function () {
-  function run() {
-    var items = document.querySelectorAll(".event-item[data-end], .event-item");
-    if (!items.length) return;
-
-    // Local midnight today. Comparing date-only avoids an event vanishing
-    // during the morning of the day it is actually happening.
-    var now = new Date();
-    var today = new Date(now.getFullYear(), now.getMonth(), now.getDate());
-
-    var upcoming = [];
-    var container = null;
-
-    Array.prototype.forEach.call(items, function (el) {
-      if (!container) container = el.parentNode;
-
-      var raw = (el.getAttribute("data-end") || "").trim();
-      if (!raw) { upcoming.push({ el: el, time: Infinity }); return; }
-
-      var parts = raw.split("-");
-      if (parts.length !== 3) { upcoming.push({ el: el, time: Infinity }); return; }
-
-      var y = parseInt(parts[0], 10);
-      var m = parseInt(parts[1], 10);
-      var d = parseInt(parts[2], 10);
-      if (isNaN(y) || isNaN(m) || isNaN(d)) {
-        upcoming.push({ el: el, time: Infinity });
-        return;
-      }
-
-      // Construct in local time; `new Date("YYYY-MM-DD")` parses as UTC and
-      // would shift the day for readers in Indonesia (UTC+7 to +9).
-      var end = new Date(y, m - 1, d);
-
-      if (end < today) {
-        el.style.display = "none";
-        el.setAttribute("data-past", "true");
-      } else {
-        upcoming.push({ el: el, time: end.getTime() });
-      }
+  var banner = null;
+  function showBanner() {
+    if (banner) { banner.querySelector("button").focus(); return; }
+    banner = document.createElement("div");
+    banner.className = "consent-banner";
+    banner.setAttribute("role", "region");
+    banner.setAttribute("aria-label", T.label);
+    banner.innerHTML =
+      '<p class="consent-text"></p>' +
+      '<div class="consent-actions">' +
+      '<button type="button" class="consent-allow"></button>' +
+      '<button type="button" class="consent-deny"></button>' +
+      '<a class="consent-more"></a>' +
+      '</div>';
+    banner.querySelector(".consent-text").textContent = T.text;
+    banner.querySelector(".consent-allow").textContent = T.allow;
+    banner.querySelector(".consent-deny").textContent = T.deny;
+    var more = banner.querySelector(".consent-more");
+    more.textContent = T.more;
+    more.setAttribute("href", T.href);
+    banner.querySelector(".consent-allow").addEventListener("click", function () {
+      setChoice("granted");
+      loadAnalytics();
+      close();
     });
-
-    // Soonest first. Undated entries sort last (time = Infinity).
-    if (container) {
-      upcoming
-        .sort(function (a, b) { return a.time - b.time; })
-        .forEach(function (item) { container.appendChild(item.el); });
-    }
-
-    // Empty state, authored in the page so it is translated per language.
-    var empty = document.getElementById("no-upcoming-events");
-    if (empty) {
-      empty.style.display = upcoming.length ? "none" : "";
-      if (container && !upcoming.length) container.appendChild(empty);
-    }
+    banner.querySelector(".consent-deny").addEventListener("click", function () {
+      var wasLoaded = loaded;
+      setChoice("denied");
+      removeGaCookies();
+      close();
+      // gtag.js cannot be unloaded; a reload makes sure it is gone.
+      if (wasLoaded) location.reload();
+    });
+    document.body.appendChild(banner);
+  }
+  function close() {
+    if (banner) { banner.remove(); banner = null; }
   }
 
-  if (document.readyState === "loading") {
-    document.addEventListener("DOMContentLoaded", run);
-  } else {
-    run();
-  }
+  // Footer link (see page-footer in _quarto.yml). Quarto writes the footer
+  // after this script, so listen on the document rather than the link.
+  document.addEventListener("click", function (ev) {
+    var a = ev.target.closest && ev.target.closest(".consent-settings");
+    if (!a) return;
+    ev.preventDefault();
+    showBanner();
+  });
+
+  var choice = getChoice();
+  if (choice === "granted") loadAnalytics();
+  else if (choice !== "denied") showBanner();
 })();
 </script>
 <script id="quarto-html-after-body" type="application/javascript">
@@ -517,12 +1002,12 @@ window.addEventListener("load", function () {
       // flash "checked"
       button.classList.add('code-copy-button-checked');
       var currentTitle = button.getAttribute("title");
-      button.setAttribute("title", "Copied!");
+      button.setAttribute("title", "Disalin!");
       let tooltip;
       if (window.bootstrap) {
         button.setAttribute("data-bs-toggle", "tooltip");
         button.setAttribute("data-bs-placement", "left");
-        button.setAttribute("data-bs-title", "Copied!");
+        button.setAttribute("data-bs-title", "Disalin!");
         tooltip = new bootstrap.Tooltip(button, 
           { trigger: "manual", 
             customClass: "code-copy-button-tooltip",
@@ -570,7 +1055,8 @@ window.addEventListener("load", function () {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
       // Inspect non-navigation links and adorn them if external
-     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
       for (var i=0; i<links.length; i++) {
         const link = links[i];
         if (!isInternal(link.href)) {
@@ -579,8 +1065,69 @@ window.addEventListener("load", function () {
           if (link.dataset.originalHref !== undefined) {
             link.href = link.dataset.originalHref;
           }
+          if (!link.classList.contains('no-external-icon')) {
+          }
         }
       }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
     function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
       const config = {
         allowHTML: true,
@@ -594,6 +1141,7 @@ window.addEventListener("load", function () {
         interactiveBorder: 10,
         theme: 'quarto',
         placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
       };
       if (contentFn) {
         config.content = contentFn;
@@ -756,44 +1304,54 @@ window.addEventListener("load", function () {
           const lineIds = lines.map((line) => {
             return targetCell + "-" + line;
           })
-          let top = null;
-          let height = null;
-          let parent = null;
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
           if (lineIds.length > 0) {
-              //compute the position of the single el (top and bottom and make a div)
-              const el = window.document.getElementById(lineIds[0]);
-              top = el.offsetTop;
-              height = el.offsetHeight;
-              parent = el.parentElement.parentElement;
-            if (lineIds.length > 1) {
-              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
-              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
-              height = bottom - top;
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
             }
-            if (top !== null && height !== null && parent !== null) {
-              // cook up a div (if necessary) and position it 
-              let div = window.document.getElementById("code-annotation-line-highlight");
-              if (div === null) {
-                div = window.document.createElement("div");
-                div.setAttribute("id", "code-annotation-line-highlight");
-                div.style.position = 'absolute';
-                parent.appendChild(div);
-              }
-              div.style.top = top - 2 + "px";
-              div.style.height = height + 4 + "px";
-              div.style.left = 0;
-              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
-              if (gutterDiv === null) {
-                gutterDiv = window.document.createElement("div");
-                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
-                gutterDiv.style.position = 'absolute';
-                const codeCell = window.document.getElementById(targetCell);
-                const gutter = codeCell.querySelector('.code-annotation-gutter');
-                gutter.appendChild(gutterDiv);
-              }
-              gutterDiv.style.top = top - 2 + "px";
-              gutterDiv.style.height = height + 4 + "px";
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
             }
+            placeBand(gutterDiv, el, lastEl);
             selectedAnnoteEl = annoteEl;
           }
         };
@@ -892,18 +1450,21 @@ window.addEventListener("load", function () {
     }
   });
   </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Kode yang dapat digulir","output":"Keluaran yang dapat digulir"};
+  </script>
 </div> <!-- /content -->
 <footer class="footer">
   <div class="nav-footer">
     <div class="nav-footer-left">
-      &nbsp;
-    </div>   
+<p><span class="t-en">OSGeo Indonesia: the Indonesian open source geospatial community.</span><span class="t-id">OSGeo Indonesia: komunitas geospasial sumber terbuka Indonesia.</span><br> <span class="t-en">Part of the</span><span class="t-id">Bagian dari ekosistem</span> <a href="https://www.osgeo.org/">Open Source Geospatial Foundation</a>.</p>
+</div>   
     <div class="nav-footer-center">
-<p>© 2026 OSGeo Indonesia Local Chapter. All rights reserved.<br> Part of the <a href="https://www.osgeo.org/" style="color: #81C784;">Open Source Geospatial Foundation</a></p>
-<div class="toc-actions"><ul><li><a href="https://github.com/osgeoid/osgeoid.github.io/edit/master/id/index.qmd" class="toc-action"><i class="bi bi-github"></i>Edit this page</a></li><li><a href="https://github.com/osgeoid/osgeoid.github.io/blob/master/id/index.qmd" class="toc-action"><i class="bi empty"></i>View source</a></li><li><a href="https://github.com/osgeoid/osgeoid.github.io/issues/new" class="toc-action"><i class="bi empty"></i>Report an issue</a></li></ul></div></div>
-    <div class="nav-footer-right">
       &nbsp;
-    </div>
+    <div class="toc-actions"><ul><li><a href="https://github.com/osgeoid/osgeoid.github.io/edit/master/id/index.qmd" class="toc-action"><i class="bi bi-github"></i>Sunting laman ini</a></li><li><a href="https://github.com/osgeoid/osgeoid.github.io/blob/master/id/index.qmd" class="toc-action"><i class="bi empty"></i>Lihat sumber</a></li><li><a href="https://github.com/osgeoid/osgeoid.github.io/issues/new" class="toc-action"><i class="bi empty"></i>Laporkan isu</a></li></ul></div></div>
+    <div class="nav-footer-right">
+<p><span class="footer-icons"><a href="https://lists.osgeo.org/mailman/listinfo/indonesia" title="Mailing list / Milis"><i class="bi bi-envelope" aria-hidden="true"></i><span class="visually-hidden"><span class="t-en">Mailing list</span><span class="t-id">Milis</span></span></a><a href="https://t.me/osgeoid" title="Telegram"><i class="bi bi-telegram" aria-hidden="true"></i><span class="visually-hidden">Telegram</span></a><a href="https://github.com/osgeoid" title="GitHub"><i class="bi bi-github" aria-hidden="true"></i><span class="visually-hidden">GitHub</span></a><a href="https://twitter.com/osgeoid" title="X (Twitter)"><i class="bi bi-twitter-x" aria-hidden="true"></i><span class="visually-hidden">X (Twitter)</span></a><a href="https://wiki.osgeo.org/wiki/OSGeoID" title="OSGeo Wiki"><i class="bi bi-book" aria-hidden="true"></i><span class="visually-hidden">OSGeo Wiki</span></a></span><br> <span class="footer-legal"><a class="t-en" href="../en/privacy.html">Privacy</a><a class="t-id" href="../id/privacy.html">Privasi</a> · <a href="#" class="consent-settings"><span class="t-en">Cookie settings</span><span class="t-id">Pengaturan cookie</span></a></span></p>
+</div>
   </div>
 </footer>
 

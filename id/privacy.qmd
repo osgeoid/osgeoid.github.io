@@ -1,0 +1,80 @@
+---
+title: "Privasi"
+pagetitle: "Privasi"
+description: "Apa yang dikumpulkan osgeo.id, satu-satunya layanan pihak ketiga yang dipakai, dan cara menolaknya."
+---
+
+<!-- Fakta di halaman ini dicek terhadap situs hasil render pada 2026-11-30:
+     satu-satunya skrip pihak ketiga adalah Google Analytics, yang ditahan oleh
+     banner persetujuan (assets/html/consent.html), yang baru menambahkan
+     skripnya setelah "Izinkan" diklik; situs ini tidak memasang cookie
+     sendiri, dan kunci penyimpanan perambannya adalah
+     osgeoid-analytics-consent (consent.html) dan osgeoid-lang-hint-dismissed
+     (assets/html/lang-switcher.html). Cek ulang setiap kali menambah embed,
+     formulir, atau skrip eksternal. -->
+
+::: {.page-header}
+# Privasi
+Apa yang dikumpulkan situs ini, dan siapa lagi yang terlibat.
+:::
+
+::: {.section-block}
+::: {.content-container}
+
+Singkatnya: OSGeo Indonesia tidak menyimpan basis data pengunjung, tidak menjual apa pun, dan tidak punya daftar surel sendiri di situs ini. Satu-satunya layanan pihak ketiga adalah Google Analytics, dan layanan itu tetap mati sampai Anda menyetujuinya.
+
+*Terakhir ditinjau 30 November 2026.*
+
+## Yang kami kumpulkan sendiri
+
+Tidak ada. Situs ini tidak punya formulir, akun, atau kolom komentar. Kalau Anda menulis ke kami lewat milis, Telegram, atau GitHub, pesan itu disimpan oleh layanan tersebut dengan ketentuannya sendiri, dan Anda bisa melihat siapa yang membacanya di sana.
+
+## Google Analytics, hanya jika Anda setuju
+
+Kami memakai [Google Analytics 4](https://policies.google.com/privacy?hl=id) untuk menghitung kunjungan dan melihat halaman mana yang dibaca, supaya kami tahu tutorial dan kegiatan mana yang berguna.
+
+Pada kunjungan pertama, sebuah banner menanyakan apakah Anda mengizinkannya. Sebelum Anda menerima, skrip Analytics sama sekali tidak dimuat: peramban Anda tidak mengirim apa pun ke Google. Jika Anda menerima, Google memasang cookie-nya sendiri dan menerima alamat IP serta halaman yang Anda kunjungi, seperti dijelaskan dalam [cara Google menggunakan informasi dari situs yang memakai layanannya](https://policies.google.com/technologies/partner-sites?hl=id).
+
+Anda bisa mengubah pilihan kapan saja lewat **Pengaturan cookie** di bagian bawah setiap halaman. Menarik izin akan mematikan Analytics dan menghapus cookie Google untuk situs ini.
+
+## Cookie dan penyimpanan peramban
+
+| Nama | Dipasang oleh | Fungsinya |
+|---|---|---|
+| Cookie Google Analytics | Google, hanya setelah Anda menerima | Menghitung kunjungan dan membedakan satu kunjungan dari yang lain ([cara Google memakai cookie](https://policies.google.com/technologies/cookies?hl=id)) |
+| `osgeoid-analytics-consent` (penyimpanan peramban) | situs ini | Mengingat apakah Anda mengizinkan Analytics. Tetap di peramban Anda. |
+| `osgeoid-lang-hint-dismissed` (penyimpanan peramban) | situs ini | Mengingat bahwa Anda menutup petunjuk "Baca dalam Bahasa Indonesia". Tetap di peramban Anda. |
+
+Situs ini tidak memasang cookie sendiri.
+
+Memblokir atau menghapus cookie tidak merusak apa pun di sini, dan setiap halaman tetap bisa dibaca tanpa JavaScript.
+
+## Hal lainnya
+
+- **Hosting.** Situs ini diterbitkan dengan [GitHub Pages](https://docs.github.com/en/pages), jadi GitHub melayani setiap permintaan dan mencatatnya seperti server web pada umumnya.
+- **Font, gambar, dan kode** disajikan dari osgeo.id sendiri, bukan dari CDN font atau skrip.
+- **Tautan** ke situs lain hanyalah tautan. Tidak ada yang dimuat dari sana sampai Anda mengekliknya.
+- **Bahasa.** Membuka `osgeo.id/` mengarahkan Anda ke halaman berbahasa Indonesia atau Inggris berdasarkan pengaturan bahasa peramban, dan diproses langsung di peramban Anda. Lokasi Anda tidak dilacak.
+
+## Menolak di semua situs
+
+Google menyediakan [pengaya peramban](https://tools.google.com/dlpage/gaoptout?hl=id) yang menghentikan Analytics di semua situs, bukan hanya di sini. Kebanyakan pemblokir konten melakukan hal yang sama.
+
+## Data Anda di Google
+
+Jika Anda menerima Analytics, datanya tersimpan di Google, bukan di kami: kami hanya melihat angka total di laporan Analytics. Permintaan untuk melihat atau menghapusnya diajukan ke Google, lewat [kontrol privasinya](https://myaccount.google.com/data-and-privacy?hl=id).
+
+## Anak-anak
+
+Situs ini tidak ditujukan untuk anak-anak, dan kami tidak dengan sengaja mengumpulkan apa pun dari mereka.
+
+## Perubahan
+
+Jika halaman ini berubah, tanggal tinjauan di atas ikut berubah.
+
+## Kontak
+
+Pertanyaan tentang halaman ini: tanyakan di [grup Telegram](https://t.me/osgeoid), di [milis](https://lists.osgeo.org/mailman/listinfo/indonesia), atau [buka issue](https://github.com/osgeoid/osgeoid.github.io/issues) di GitHub.
+
+:::
+:::

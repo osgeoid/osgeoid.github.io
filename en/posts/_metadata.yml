@@ -1,0 +1,15 @@
+# Defaults for every contributor post in this directory.
+#
+# Static pages have their own .page-header banner, so _quarto.yml turns
+# Quarto's title block off site-wide (title-block-style: none). Posts want it:
+# it renders the title, author byline and date. Switched back on here.
+title-block-style: default
+title-block-banner: "#003A40"
+title-block-banner-color: white
+
+toc: true
+toc-location: right
+page-layout: article
+
+# Show the author and both dates on every post.
+date-format: "D MMMM YYYY"

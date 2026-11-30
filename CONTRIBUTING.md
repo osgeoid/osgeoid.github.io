@@ -8,7 +8,7 @@ repository's history.
 
 ## What we publish
 
-Event reports, tutorials, project updates, conference notes, community news —
+News, event reports, tips and tricks, map showcases, project updates, conference notes:
 anything useful to people doing open source geospatial work in Indonesia.
 
 English and Bahasa Indonesia are both welcome. Write in whichever comes more
@@ -18,7 +18,7 @@ later translates it, both of you are credited.
 ## The short version
 
 1. Fork <https://github.com/osgeoid/osgeoid.github.io>
-2. Create a folder: `posts/YYYY-MM-DD-short-title/` (or `id/posts/…` for a
+2. Create a folder: `en/posts/YYYY-MM-DD-short-title/` (or `id/posts/…` for a
    post in Bahasa Indonesia)
 3. Add `index.qmd` inside it, using the template below
 4. Put any images in that same folder and reference them by filename
@@ -29,19 +29,19 @@ render it. If the build breaks, we will tell you what to fix.
 
 ## Post template
 
-Copy this into `posts/YYYY-MM-DD-short-title/index.qmd`:
+Copy this into `en/posts/YYYY-MM-DD-short-title/index.qmd`:
 
 ```yaml
 ---
 title: "Your title"
 description: |
-  One or two sentences. This shows on the News listing and in link previews.
+  One or two sentences. This shows on the Blog listing and in link previews.
 author:
   - name: Your Name
     url: https://github.com/yourusername      # optional
     affiliation: Your university or org       # optional
 date: 2026-09-04
-categories: [tutorial, qgis]
+categories: [tips-and-tricks, qgis]
 ---
 
 Write here in Markdown.
@@ -62,6 +62,7 @@ Normal paragraphs. **Bold**, *italic*, [links](https://osgeo.id).
 | `author` | yes | See multiple authors below. |
 | `date` | yes | `YYYY-MM-DD`. The date you wrote it. |
 | `categories` | recommended | Lowercase. Reuse existing ones where they fit. |
+| `translation` | if translated | Path of the same post in the other language, e.g. `id/posts/2026-09-04-kontribusi-situs/index.qmd` (or the `en/posts/...` path, from an Indonesian post). Add it to **both** posts; the EN/ID toggle then switches between them. |
 
 ### Multiple authors
 
@@ -79,14 +80,23 @@ author:
 
 Reuse these where they fit rather than inventing near-duplicates:
 
-`tutorial` · `event-report` · `announcement` · `community` · `qgis` ·
+Post types: `news` · `announcement` · `event-report` · `tips-and-tricks` · `map-showcase`
+(Indonesian posts: `berita` · `pengumuman` · `laporan-acara` · `tips-dan-trik` · `karya-peta`).
+
+Topics: `community` · `qgis` ·
 `postgis` · `openstreetmap` · `remote-sensing` · `foss4g` · `geo-for-all`
+
+## Tutorials
+
+Longer, self-paced tutorials are published as their own repositories under
+the `osgeoid` organisation and listed on the Learn page. See
+[Add a tutorial](https://osgeo.id/en/learn/contribute.html).
 
 ## Not comfortable with git?
 
 That is fine, and it is not a barrier to being published here.
 
-Write the post however you normally write — a document, an email, a message —
+Write the post however you normally write (a document, an email, a message)
 and send it to the
 [mailing list](https://lists.osgeo.org/mailman/listinfo/indonesia) or the
 [Telegram group](https://t.me/osgeoid). Someone will help you turn it into a
@@ -98,16 +108,16 @@ a co-author.
 Three layers, all public:
 
 1. **On the page.** The `author` field renders under the post title and on the
-   News listing.
+   Blog listing.
 2. **In git.** Your commit carries your name and GitHub account. `git log` and
    the repository's contributor graph show it permanently. This is why we ask
-   you to open the pull request yourself when you can — it is what puts your
+   you to open the pull request yourself when you can: it is what puts your
    account on the record.
 3. **On every page.** *Edit this page*, *View source*, and *Report an issue*
    links point at the exact source file on GitHub, so any reader can see the
    full authorship and change history of what they are reading.
 
-Corrections and improvements to someone else's post are welcome — open a pull
+Corrections and improvements to someone else's post are welcome: open a pull
 request. The original author keeps the byline; you appear in the history as
 the person who made that change.
 
@@ -115,7 +125,7 @@ the person who made that change.
 
 Every page on the site has an **Edit this page** link in its sidebar. It opens
 that file directly in GitHub's editor and will offer to create the pull request
-for you. For typos and small corrections this is the entire workflow — no fork,
+for you. For typos and small corrections this is the entire workflow: no fork,
 no clone.
 
 ## Reviewing and publishing
@@ -128,14 +138,14 @@ We are not fussy about prose style. Things that will get comments:
 - anything that conflicts with the
   [OSGeo Code of Conduct](https://www.osgeo.org/code_of_conduct/)
 
-Merged posts appear on <https://osgeo.id/news.html> once the site is rebuilt.
+Merged posts appear on <https://osgeo.id/en/blog.html> (or <https://osgeo.id/id/blog.html>) once the site is rebuilt.
 
 ## Building locally (optional)
 
 Only needed if you want to preview your own work:
 
 ```sh
-# install Quarto from https://quarto.org/docs/get-started/  (built with 1.9.x)
+# install Quarto from https://quarto.org/docs/get-started/  (last built with 1.11.9)
 quarto preview          # live preview at localhost
 quarto render           # writes docs/
 ```
@@ -170,5 +180,5 @@ kirim ke [milis](https://lists.osgeo.org/mailman/listinfo/indonesia) atau
 [grup Telegram](https://t.me/osgeoid). Akan ada yang membantu memasukkannya, dan
 nama Anda tetap sebagai penulis.
 
-Setiap halaman punya tautan **Edit this page** untuk perbaikan kecil — cukup
+Setiap halaman punya tautan **Edit this page** untuk perbaikan kecil: cukup
 klik, sunting di GitHub, dan pull request dibuatkan otomatis.

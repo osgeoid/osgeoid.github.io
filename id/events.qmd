@@ -1,30 +1,30 @@
 ---
-title: "Acara"
-pagetitle: "Acara - OSGeo Indonesia"
+title: "Kegiatan"
+pagetitle: "Kegiatan"
 ---
 
 ::: {.page-header}
-# Acara
+# Kegiatan
 Lokakarya, pertemuan, dan konferensi di seluruh Indonesia
 :::
 
 ::: {.section-block}
 ::: {.content-container}
 
-## Acara Mendatang
+## Kegiatan Mendatang
 
 <!--
-  Setiap acara memuat data-end="YYYY-MM-DD" — hari TERAKHIR acara berlangsung.
+  Setiap acara memuat data-end="YYYY-MM-DD" - hari TERAKHIR acara berlangsung.
   Acara otomatis disembunyikan dari bagian ini setelah tanggal tersebut lewat,
   dan diurutkan dari yang paling dekat, dihitung di peramban pembaca
-  (lihat events-filter.html).
+  (lihat assets/html/events-filter.html).
 
   Untuk acara satu hari, data-end adalah hari itu sendiri. Untuk acara beberapa
   hari, gunakan hari terakhir agar tetap tampil selama masih berlangsung. Acara
   tanpa data-end akan selalu ditampilkan.
 
   Untuk menambah acara, salin salah satu blok. Tidak perlu menghapus apa pun
-  saat acara lewat; pindahkan ke Acara Sebelumnya kapan pun sempat.
+  saat acara lewat; pindahkan ke Kegiatan Sebelumnya kapan pun sempat.
 -->
 
 ::: {.event-item data-end="2026-10-27"}
@@ -38,7 +38,7 @@ Lokakarya, pertemuan, dan konferensi di seluruh Indonesia
 **Tanggal:** Selasa, 27 Oktober 2026, pukul 13.00 WIB – selesai
 
 Pemetaan lapangan kolaboratif dengan Mergin Maps dan QGIS. Bagian dari
-FIT ISI & GEODETA 2026 — gratis untuk peserta.
+FIT ISI & GEODETA 2026 - gratis untuk peserta.
 :::
 :::
 
@@ -48,7 +48,7 @@ FIT ISI & GEODETA 2026 — gratis untuk peserta.
 [21]{.day}
 :::
 ::: {.event-info}
-#### Lokakarya QGIS — Semarang
+#### Lokakarya QGIS - Semarang
 **Lokasi:** Semarang, Indonesia
 **Tanggal:** Sabtu, 21 November 2026
 
@@ -66,48 +66,48 @@ Informasi pendaftaran akan diumumkan melalui
 ::: {#no-upcoming-events .no-events style="display: none;"}
 Belum ada acara yang dijadwalkan saat ini. Lokakarya dan pertemuan baru
 diumumkan melalui [milis](https://lists.osgeo.org/mailman/listinfo/indonesia)
-dan [grup Telegram](https://t.me/osgeoid) kami — dan jika Anda ingin menjadi
-tuan rumah, [hubungi kami](contact.qmd).
+dan [grup Telegram](https://t.me/osgeoid) kami - dan jika Anda ingin menjadi
+tuan rumah, [hubungi kami](about/contact.qmd).
 :::
 
-## Acara Sebelumnya
+## Kegiatan Sebelumnya
 
 ### 2026
 
-- **[FOSS4G Hiroshima 2026](posts/2026-10-24-foss4g-2026-hiroshima/index.qmd)** — Hiroshima, Jepang, 30 Agustus – 3 September (delegasi OSGeo Indonesia)
-- **Mapathon OpenStreetMap** — Daring / Berbagai Lokasi, 25 Agustus
-- **FOSS4G Asia 2026** — Juni
-- **Pertemuan OSGeo Indonesia** — Bandung, Mei
-- **Lokakarya QGIS** — Jakarta, April
+- **[FOSS4G Hiroshima 2026](posts/2026-10-24-foss4g-2026-hiroshima/index.qmd)**: Hiroshima, Jepang, 30 Agustus – 3 September (delegasi OSGeo Indonesia)
+- **Mapathon OpenStreetMap**: Daring / Berbagai Lokasi, 25 Agustus
+- **FOSS4G Asia 2026**: Juni
+- **Pertemuan OSGeo Indonesia**: Bandung, Mei
+- **Lokakarya QGIS**: Jakarta, April
 
 ### 2025
 
-- **FOSS4G 2025** — Auckland, Selandia Baru (delegasi OSGeo Indonesia)
-- **Seri Lokakarya QGIS** — Jakarta, Bandung, Surabaya
-- **Pertemuan Tahunan OSGeo Indonesia** — Yogyakarta
-- **Mapathon OpenStreetMap Kemanusiaan** — Daring, partisipasi nasional
+- **FOSS4G 2025**: Auckland, Selandia Baru (delegasi OSGeo Indonesia)
+- **Seri Lokakarya QGIS**: Jakarta, Bandung, Surabaya
+- **Pertemuan Tahunan OSGeo Indonesia**: Yogyakarta
+- **Mapathon OpenStreetMap Kemanusiaan**: Daring, partisipasi nasional
 
 ### 2024
 
-- **FOSS4G Asia 2024** — Partisipasi komunitas
-- **Lokakarya Pelatihan GeoNode** — Jakarta
-- **Hari Data Terbuka Indonesia** — Berbagai kota
-- **Perayaan Hari GIS Universitas** — Universitas mitra di seluruh Indonesia
+- **FOSS4G Asia 2024**: Partisipasi komunitas
+- **Lokakarya Pelatihan GeoNode**: Jakarta
+- **Hari Data Terbuka Indonesia**: Berbagai kota
+- **Perayaan Hari GIS Universitas**: Universitas mitra di seluruh Indonesia
 
 ### 2019
 
-- **[Meet up Perdana OSGeo ID](https://twitter.com/osgeoid/status/1180163569993650176)** — 4 Oktober 2019, pertemuan komunitas pertama chapter
+- **[Meet up Perdana OSGeo ID](https://twitter.com/osgeoid/status/1180163569993650176)**: 4 Oktober 2019, pertemuan komunitas pertama OSGeo Indonesia
 
-## Selenggarakan Acara
+## Selenggarakan Kegiatan
 
 Tertarik menyelenggarakan acara OSGeo Indonesia di kota atau institusi Anda? Kami menyediakan:
 
 - Materi dan kurikulum lokakarya
-- Koneksi pembicara dan pelatih
-- Promosi melalui saluran komunitas kami
+- Jejaring pembicara dan pelatih
+- Promosi melalui kanal komunitas kami
 - Branding dan dukungan OSGeo
 
-[Hubungi kami](contact.qmd) untuk mendiskusikan penyelenggaraan acara.
+[Hubungi kami](about/contact.qmd) untuk mendiskusikan penyelenggaraan acara.
 
 :::
 :::

@@ -1,0 +1,69 @@
+<script>
+// EN/ID language toggle and an optional language hint.
+//
+// The counterpart of each page is worked out at render time by assets/i18n.lua
+// and written into the page head as <meta name="osgeoid:translation"> (a real
+// translation) or <meta name="osgeoid:fallback"> (no translation: the other
+// language's section index or home page). This script only copies that link
+// onto the navbar toggle. Without JavaScript the toggle still works: it then
+// goes to the other language's home page, which is its href in _quarto.yml.
+//
+// Navbar labels need no script: each label carries both languages and CSS
+// shows the one matching <html lang>, see "Bilingual labels" in custom.scss.
+//
+// No third-party requests. The hint banner uses the browser's own language
+// setting (navigator.languages) and is shown only on English pages to readers
+// whose browser prefers Indonesian. Dismissing it is remembered in this
+// browser only.
+(function () {
+  var isId = document.documentElement.lang === "id";
+  var t = document.querySelector('meta[name="osgeoid:translation"]');
+  var f = document.querySelector('meta[name="osgeoid:fallback"]');
+  var target = t ? t.getAttribute("content") : (f ? f.getAttribute("content") : null);
+
+  var toggles = document.querySelectorAll(".lang-toggle");
+  Array.prototype.forEach.call(toggles, function (span) {
+    var a = span.closest("a");
+    if (!a || !target) return;
+    a.setAttribute("href", target);
+    a.setAttribute("hreflang", isId ? "en" : "id");
+    if (!t) {
+      a.setAttribute("title", isId
+        ? "This page has no English version yet: go to the English section"
+        : "Halaman ini belum ada dalam Bahasa Indonesia: buka bagian berbahasa Indonesia");
+    }
+  });
+
+  // Language hint, English pages only.
+  if (isId || !target) return;
+  var prefs = (navigator.languages && navigator.languages.length)
+    ? navigator.languages : [navigator.language || ""];
+  var prefersId = String(prefs[0] || "").toLowerCase().indexOf("id") === 0;
+  if (!prefersId) return;
+
+  var KEY = "osgeoid-lang-hint-dismissed";
+  try { if (localStorage.getItem(KEY)) return; } catch (e) { /* storage blocked */ }
+
+  var bar = document.createElement("div");
+  bar.className = "lang-hint";
+  bar.setAttribute("role", "region");
+  bar.setAttribute("aria-label", "Pilihan bahasa");
+  bar.setAttribute("lang", "id");
+  bar.innerHTML =
+    '<span class="lang-hint-text"></span> ' +
+    '<a class="lang-hint-go" hreflang="id"></a>' +
+    '<button type="button" class="lang-hint-close" aria-label="Tutup">&times;</button>';
+  bar.querySelector(".lang-hint-text").textContent = t
+    ? "Halaman ini tersedia dalam Bahasa Indonesia."
+    : "Situs ini juga tersedia dalam Bahasa Indonesia.";
+  var go = bar.querySelector(".lang-hint-go");
+  go.textContent = "Baca dalam Bahasa Indonesia";
+  go.setAttribute("href", target);
+  bar.querySelector(".lang-hint-close").addEventListener("click", function () {
+    try { localStorage.setItem(KEY, "1"); } catch (e) { /* storage blocked */ }
+    bar.remove();
+  });
+  var main = document.getElementById("quarto-content") || document.body.firstChild;
+  main.parentNode.insertBefore(bar, main);
+})();
+</script>

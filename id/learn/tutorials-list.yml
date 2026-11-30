@@ -1,0 +1,21 @@
+# Kartu tutorial untuk halaman Belajar (id/learn/tutorials.qmd) dan beranda.
+# Satu entri per tutorial. Daftar berbahasa Inggris ada di en/learn/tutorials-list.yml:
+# tambahkan setiap tutorial ke keduanya, dengan teks dalam bahasa masing-masing.
+# Penjelasan setiap isian: id/learn/contribute.qmd, bagian "Kartu tutorial".
+
+- title: "Analisis iklim dengan PyGRASS"
+  description: >
+    Analisis iklim dari awal sampai akhir di GRASS yang dijalankan dari Python
+    dengan pygrass: evapotranspirasi acuan (ASCE) dari AgERA5, diverifikasi
+    terhadap ET0 FAO-56 bawaan AgERA5, lalu menghitung Evaporative Demand Drought
+    Index (EDDI).
+  tools: [GRASS, Python, pygrass, Jupyter]
+  categories: [GRASS, Python, Iklim]
+  level: Menengah
+  languages: "Inggris, Bahasa Indonesia"
+  # time: dikosongkan sampai pengelola memberi perkiraan waktu.
+  maintainer: "Benny Istanto"
+  path: https://osgeo.id/pygrass-climate-analysis/id/
+  repo: https://github.com/osgeoid/pygrass-climate-analysis
+  status: "Terbit"
+  lang: id

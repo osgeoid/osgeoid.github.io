@@ -1,0 +1,175 @@
+---
+title: "Perangkat lunak"
+pagetitle: "Perangkat lunak"
+description: "Perangkat lunak geospasial sumber terbuka yang dipakai dalam tutorial dan lokakarya kami."
+# Dulu halaman ini ada di /id/projects.html; tautan lama tetap berfungsi.
+aliases:
+  - ../projects.html
+---
+
+
+::: {.page-header}
+# Perangkat lunak geospasial sumber terbuka
+Perangkat yang diajarkan dalam tutorial dan lokakarya kami. Sebagian besar adalah proyek OSGeo, dan semuanya bebas dipakai, dipelajari, dan dibagikan.
+:::
+
+::: {.section-block}
+::: {.content-container}
+
+## Aplikasi Desktop
+
+::: {.card-grid .wide}
+
+::: {.project-card}
+#### ![](../../assets/symbols/qgis.svg){alt=""} QGIS
+GIS desktop sumber terbuka terkemuka. Buat, edit, visualisasikan, analisis, dan publikasikan informasi geospasial. QGIS telah diadopsi secara luas di instansi pemerintah, universitas, dan LSM Indonesia.
+
+[Kunjungi Proyek →](https://qgis.org)
+:::
+
+::: {.project-card}
+#### ![](../../assets/symbols/grass-gis.svg){alt=""} GRASS GIS
+Geographic Resources Analysis Support System. Rangkaian perangkat yang andal untuk manajemen data geospasial, pengolahan citra, pemodelan spasial, dan visualisasi dengan lebih dari 500 modul.
+
+[Kunjungi Proyek →](https://grass.osgeo.org)
+:::
+
+::: {.project-card}
+#### ![](../../assets/symbols/gvsig.svg){alt=""} gvSIG
+Aplikasi GIS desktop yang dirancang untuk mengakuisisi, menyimpan, mengelola, menganalisis, dan menyebarkan informasi geografis. Tersedia dalam bahasa Indonesia.
+
+[Kunjungi Proyek →](http://www.gvsig.com)
+:::
+
+:::
+
+## Pustaka Geospasial
+
+::: {.card-grid .wide}
+
+::: {.project-card}
+#### ![](../../assets/symbols/gdal.svg){alt=""} GDAL/OGR
+Pustaka penerjemah penting untuk format data geospasial raster dan vektor. Mendukung ratusan format dan merupakan tulang punggung sebagian besar perangkat lunak geospasial.
+
+[Kunjungi Proyek →](https://gdal.org)
+:::
+
+::: {.project-card}
+#### GEOS
+Geometry Engine Open Source. Pustaka C/C++ untuk geometri komputasi dengan fokus pada algoritma yang digunakan dalam perangkat lunak sistem informasi geografis.
+
+[Kunjungi Proyek →](https://libgeos.org)
+:::
+
+::: {.project-card}
+#### PROJ
+Pustaka proyeksi kartografi dan transformasi koordinat. Penting untuk bekerja dengan berbagai sistem referensi koordinat Indonesia.
+
+[Kunjungi Proyek →](https://proj.org)
+:::
+
+:::
+
+## Pemetaan Web
+
+::: {.card-grid .wide}
+
+::: {.project-card}
+#### ![](../../assets/symbols/geoserver.svg){alt=""} GeoServer
+Server sumber terbuka untuk berbagi data geospasial. Dirancang untuk interoperabilitas, memublikasikan data dari sumber data spasial utama menggunakan standar terbuka (WMS, WFS, WCS).
+
+[Kunjungi Proyek →](https://geoserver.org)
+:::
+
+::: {.project-card}
+#### ![](../../assets/symbols/mapserver.svg){alt=""} MapServer
+Platform untuk memublikasikan data spasial dan aplikasi pemetaan interaktif ke web. Mendukung standar OGC dan berjalan di semua sistem operasi utama.
+
+[Kunjungi Proyek →](https://mapserver.org)
+:::
+
+::: {.project-card}
+#### ![](../../assets/symbols/openlayers.svg){alt=""} OpenLayers
+Pustaka JavaScript berperforma tinggi dan kaya fitur untuk membuat peta interaktif di web. Mendukung banyak aplikasi geoportal Indonesia.
+
+[Kunjungi Proyek →](https://openlayers.org)
+:::
+
+::: {.project-card}
+#### Leaflet
+Pustaka JavaScript sumber terbuka terkemuka untuk peta interaktif yang ramah perangkat mobile. Ringan dan sempurna untuk aplikasi pemetaan web.
+
+[Kunjungi Proyek →](https://leafletjs.com)
+:::
+
+:::
+
+## Basis Data Spasial
+
+::: {.card-grid .wide}
+
+::: {.project-card}
+#### ![](../../assets/symbols/postgis.svg){alt=""} PostGIS
+Ekstensi basis data spasial untuk PostgreSQL. Menambahkan dukungan untuk objek geografis sehingga kueri lokasi dapat dijalankan dalam SQL. Standar untuk manajemen data geospasial enterprise.
+
+[Kunjungi Proyek →](https://postgis.net)
+:::
+
+::: {.project-card}
+#### SpatiaLite
+Ekstensi spasial untuk SQLite. Basis data spasial yang ringan dan mandiri, ideal untuk aplikasi mobile dan embedded.
+
+[Kunjungi Proyek →](https://www.gaia-gis.it/fossil/libspatialite)
+:::
+
+:::
+
+## Manajemen Konten & Katalog
+
+::: {.card-grid .wide}
+
+::: {.project-card}
+#### ![](../../assets/symbols/geonode.svg){alt=""} GeoNode
+Platform berbasis web untuk mengembangkan sistem informasi geospasial dan menyebarkan infrastruktur data spasial. Digunakan oleh beberapa instansi Indonesia untuk berbagi data.
+
+[Kunjungi Proyek →](https://geonode.org)
+:::
+
+::: {.project-card}
+#### ![](../../assets/symbols/geonetwork.svg){alt=""} GeoNetwork
+Aplikasi katalog untuk mengelola sumber daya yang bereferensi spasial. Menyediakan fungsi pengeditan dan pencarian metadata serta mendukung standar OGC.
+
+[Kunjungi Proyek →](https://geonetwork-opensource.org)
+:::
+
+::: {.project-card}
+#### ![](../../assets/symbols/pycsw.svg){alt=""} pycsw
+Implementasi server OGC CSW yang ditulis dalam Python. Memungkinkan publikasi dan pencarian metadata geospasial melalui standar OGC.
+
+[Kunjungi Proyek →](https://pycsw.org)
+:::
+
+:::
+
+## Proyek Komunitas
+
+::: {.card-grid .wide}
+
+::: {.project-card}
+#### OpenStreetMap
+Peta dunia yang bebas dan dapat diedit. Indonesia adalah rumah bagi salah satu komunitas OSM paling aktif di dunia, dengan kontribusi signifikan pada pemetaan kemanusiaan.
+
+[Kunjungi Proyek →](https://www.openstreetmap.org)
+:::
+
+::: {.project-card}
+#### ![](../../assets/symbols/osgeolive.svg){alt=""} OSGeoLive
+DVD/USB bootable mandiri dengan aplikasi geospasial sumber terbuka yang telah dikonfigurasi. Sempurna untuk lokakarya dan mencoba perangkat lunak geospasial.
+
+[Kunjungi Proyek →](https://live.osgeo.org)
+:::
+
+:::
+
+:::
+:::

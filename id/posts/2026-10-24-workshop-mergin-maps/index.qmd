@@ -1,11 +1,12 @@
 ---
 title: "Workshop: Mergin Maps oleh OSGeo.ID di FIT ISI & GEODETA 2026"
 description: |
-  Workshop praktis Mergin Maps, gratis untuk peserta FIT ISI & GEODETA 2026 —
+  Workshop praktis Mergin Maps, gratis untuk peserta FIT ISI & GEODETA 2026 -
   Selasa, 27 Oktober 2026, pukul 13.00 WIB di Semarang.
 author:
   - name: OSGeo Indonesia
 date: 2026-10-24
+translation: en/posts/2026-10-24-mergin-maps-workshop/index.qmd
 categories: [pengumuman, qgis]
 image: poster.jpg
 ---
@@ -29,10 +30,10 @@ Workshop ini **gratis untuk peserta terdaftar FIT ISI & GEODETA 2026**.
 ## Tentang Mergin Maps
 
 [Mergin Maps](https://merginmaps.com/) adalah platform pengumpulan data
-lapangan sumber terbuka yang dibangun di atas [QGIS](https://qgis.org/). Anda
+lapangan sumber terbuka berbasis [QGIS](https://qgis.org/). Anda
 merancang proyek di QGIS, menyinkronkannya ke cloud, lalu mengumpulkan data di
 lapangan dengan aplikasi seluler Mergin Maps di Android atau iOS. Perubahan dari
-setiap anggota tim tersinkron otomatis, sehingga seluruh tim bekerja dengan
+setiap anggota tim tersinkronisasi secara otomatis, sehingga seluruh tim bekerja dengan
 peta yang sama dan selalu terkini.
 
 ## Materi workshop
@@ -45,12 +46,12 @@ peta yang sama dan selalu terkini.
 
 ## Siapa yang sebaiknya ikut
 
-Surveyor, mahasiswa geodesi dan geomatika, praktisi SIG, dan siapa saja yang
+Surveyor, mahasiswa geodesi dan geomatika, praktisi GIS, dan siapa saja yang
 mengumpulkan data spasial di lapangan. Bawa laptop dengan QGIS terpasang dan
-ponsel dengan aplikasi Mergin Maps.
+ponsel dengan aplikasi Mergin Maps yang sudah terpasang.
 
 ## Ada pertanyaan?
 
 Bergabunglah di [grup Telegram](https://t.me/osgeoid) kami atau
-[hubungi kami](../../contact.qmd). Lihat semua acara mendatang di halaman
-[Acara](../../events.qmd).
+[hubungi kami](../../about/contact.qmd). Lihat semua acara mendatang di halaman
+[Kegiatan](../../events.qmd).
