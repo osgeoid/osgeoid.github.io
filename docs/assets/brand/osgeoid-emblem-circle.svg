@@ -1,12 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <svg
-   xmlns:dc="http://purl.org/dc/elements/1.1/"
-   xmlns:cc="http://creativecommons.org/ns#"
-   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
-   xmlns:svg="http://www.w3.org/2000/svg"
-   xmlns="http://www.w3.org/2000/svg"
-   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
-   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
    version="1.1"
    id="svg833"
    xml:space="preserve"
@@ -17,10 +10,17 @@
    inkscape:version="1.0.2 (e86c8708, 2021-01-15)"
    inkscape:export-filename="/Users/bennyistanto/Documents/BI/Volunteering/OSGeoID/branding/logo/osgeo-emblem-circle.png"
    inkscape:export-xdpi="300.15067"
-   inkscape:export-ydpi="300.15067"><metadata
+   inkscape:export-ydpi="300.15067"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:dc="http://purl.org/dc/elements/1.1/"><metadata
      id="metadata839"><rdf:RDF><cc:Work
          rdf:about=""><dc:format>image/svg+xml</dc:format><dc:type
-           rdf:resource="http://purl.org/dc/dcmitype/StillImage" /><dc:title></dc:title></cc:Work></rdf:RDF></metadata><defs
+           rdf:resource="http://purl.org/dc/dcmitype/StillImage" /><dc:title /></cc:Work></rdf:RDF></metadata><defs
      id="defs837" /><sodipodi:namedview
      pagecolor="#ffffff"
      bordercolor="#666666"
@@ -40,7 +40,10 @@
      inkscape:window-x="0"
      inkscape:window-y="25"
      inkscape:window-maximized="0"
-     inkscape:current-layer="g861" /><g
+     inkscape:current-layer="g861"
+     inkscape:showpageshadow="2"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1" /><g
      id="g841"
      inkscape:groupmode="layer"
      inkscape:label="ink_ext_XXXXXX"
@@ -72,11 +75,9 @@
          style="fill:#4dbe5e;fill-opacity:1;fill-rule:nonzero;stroke:none"
          id="path859" /><g
          id="g861"
-         transform="scale(10)"><text
+         transform="scale(10)"><path
+           d="M 1.326,0 H 6.29 C 6.494,0 6.647,-0.153 6.647,-0.357 V -1.53 c 0,-0.204 -0.153,-0.357 -0.357,-0.357 H 4.845 v -8.381 H 6.29 c 0.204,0 0.357,-0.153 0.357,-0.357 v -1.173 c 0,-0.204 -0.153,-0.357 -0.357,-0.357 H 1.326 c -0.204,0 -0.357,0.153 -0.357,0.357 v 1.173 c 0,0.204 0.153,0.357 0.357,0.357 h 1.445 v 8.381 H 1.326 c -0.204,0 -0.357,0.153 -0.357,0.357 v 1.173 C 0.969,-0.153 1.122,0 1.326,0 Z m 8.381013,0 h 3.332 c 2.652,0 4.692,-2.074 4.692,-4.743 v -2.669 c 0,-2.669 -2.04,-4.743 -4.692,-4.743 h -3.332 c -0.408,0 -0.731,0.323 -0.731,0.731 v 10.693 c 0,0.408 0.323,0.731 0.731,0.731 z m 1.343,-1.989 v -8.177 h 1.904 c 1.496,0 2.703,1.207 2.703,2.703 v 2.754 c 0,1.513 -1.207,2.72 -2.703,2.72 z"
+           id="text865"
+           style="font-weight:bold;font-size:17px;font-family:'Miriam Libre';-inkscape-font-specification:MiriamLibre-Bold;fill:#ffffff"
            transform="matrix(1,0,0,-1,95.8316,26.623)"
-           style="font-variant:normal;font-weight:bold;font-size:17px;font-family:'Miriam Libre';-inkscape-font-specification:MiriamLibre-Bold;writing-mode:lr-tb;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none"
-           id="text865"><tspan
-             x="0"
-             y="0"
-             sodipodi:role="line"
-             id="tspan863">ID</tspan></text></g></g></g></svg>
+           aria-label="ID" /></g></g></g></svg>
