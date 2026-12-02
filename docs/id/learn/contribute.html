@@ -377,7 +377,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <ul>
 <li>punya <strong>pengelolanya sendiri</strong>, daftar issue sendiri, dan jadwal rilis sendiri;</li>
 <li><strong>tidak perlu mengubah kode situs ini</strong> untuk tayang, cukup ditambahkan kartunya di <a href="../../id/learn/tutorials.html">halaman Belajar</a>;</li>
-<li>boleh dibuat dengan perangkat apa pun yang menghasilkan situs statis. Kami menyarankan <a href="https://quarto.org/">Quarto</a>, yang juga dipakai situs ini dan bisa langsung merender notebook Jupyter.</li>
+<li>boleh dibuat dengan perangkat apa pun yang menghasilkan situs statis. Kami menyarankan <a href="https://quarto.org/">Quarto</a>, yang juga dipakai situs ini dan bisa langsung merender notebook Jupyter. <a href="https://osgeo.id/tutorial-template/">Templat tutorial</a> kami adalah situs Quarto siap pakai yang bisa menjadi <a href="#template">titik awal Anda</a>.</li>
 </ul>
 </section>
 <section id="yang-kami-cari" class="level2">
@@ -395,12 +395,31 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <h2 class="anchored" data-anchor-id="langkah-langkah">Langkah-langkah</h2>
 <ol type="1">
 <li><strong>Ajukan idenya.</strong> Kirim garis besar singkat (topik, perangkat, sasaran pembaca, bahasa) ke <a href="https://lists.osgeo.org/mailman/listinfo/indonesia">milis</a>, <a href="https://t.me/osgeoid">grup Telegram</a>, atau sebagai <a href="https://github.com/osgeoid/osgeoid.github.io/issues">issue di repositori situs ini</a>. Dengan begitu tidak ada dua orang yang menulis hal yang sama.</li>
-<li><strong>Dapatkan repositori.</strong> Pemilik (owner) organisasi <code>osgeoid</code> membuatkan repositori dan memberi Anda akses tulis, atau Anda memindahkan (transfer) repositori milik Anda ke organisasi. Nama repositori menjadi alamatnya, jadi pilihlah dengan cermat (lihat <a href="#naming">Penamaan</a>).</li>
-<li><strong>Tulis dan terbitkan.</strong> Bangun situsnya lalu aktifkan GitHub Pages di pengaturan repositori (dari folder sebuah branch, misalnya <code>docs/</code>, atau lewat workflow GitHub Actions). Untuk Quarto, isi <code>site-url: https://osgeo.id/&lt;repo&gt;/</code> di <code>_quarto.yml</code>.</li>
+<li><strong>Dapatkan repositori.</strong> Pemilik (owner) organisasi <code>osgeoid</code> membuatkan repositori dan memberi Anda akses tulis, atau Anda memindahkan (transfer) repositori milik Anda ke organisasi. Keduanya bisa dibuat dari <a href="#template">templat</a>. Nama repositori menjadi alamatnya, jadi pilihlah dengan cermat (lihat <a href="#naming">Penamaan</a>).</li>
+<li><strong>Tulis dan terbitkan.</strong> Jika memakai templat, ikuti <a href="#template">Mulai dari templat</a>. Jika memakai susunan sendiri, bangun situsnya lalu aktifkan GitHub Pages di pengaturan repositori (dari folder sebuah branch, misalnya <code>docs/</code>, atau lewat workflow GitHub Actions); untuk Quarto, isi <code>site-url: https://osgeo.id/&lt;repo&gt;/</code> di <code>_quarto.yml</code>.</li>
 <li><strong>Minta tinjauan.</strong> Seorang anggota lain mencoba tutorialnya dari awal dan melaporkan bagian yang membuatnya tersendat. Perbaiki temuannya.</li>
 <li><strong>Tambahkan kartunya.</strong> Buka pull request di <a href="https://github.com/osgeoid/osgeoid.github.io"><code>osgeoid.github.io</code></a> yang menambahkan entri ke <code>en/learn/tutorials-list.yml</code> dan <code>id/learn/tutorials-list.yml</code> (lihat <a href="#the-card">Kartu tutorial</a>). Maintainer akan merender situs dan melakukan merge.</li>
 </ol>
 <p>Tutorial boleh didaftarkan sebelum selesai: kosongkan <code>path</code> dan isi <code>status</code>, maka kartunya tampil sebagai sedang disiapkan.</p>
+</section>
+<section id="template" class="level2">
+<h2 class="anchored" data-anchor-id="template">Mulai dari templat</h2>
+<p><a href="https://osgeo.id/tutorial-template/">Templat tutorial</a> adalah situs tutorial dwibahasa yang sudah berfungsi, dengan gaya osgeo.id. Anda menulis bab sebagai notebook Jupyter atau halaman biasa; templat mengurus menu, pengalih bahasa EN/ID, pemeriksaan, dan penerbitannya. Pemakaiannya tidak wajib. Lihat <a href="https://osgeo.id/tutorial-template/">contoh yang sudah tayang</a> dan <a href="https://github.com/osgeoid/tutorial-template">repositorinya</a>.</p>
+<p>Anda memerlukan Git, conda (atau mamba), dan <a href="https://quarto.org/docs/get-started/">Quarto</a> 1.11 atau lebih baru.</p>
+<ol type="1">
+<li><p>Di <a href="https://github.com/osgeoid/tutorial-template">halaman GitHub templat</a>, pilih <strong>Use this template &gt; Create a new repository</strong>, lalu clone repositori baru Anda.</p></li>
+<li><p>Jalankan penyiapan sekali saja. Skrip ini menanyakan judul dalam kedua bahasa dan repositorinya, lalu menuliskannya di semua tempat yang memerlukannya. Jika Anda memulai di akun sendiri dan akan memindahkan repositorinya nanti, jawab dengan <code>osgeoid/&lt;repo&gt;</code> agar tautannya sesuai dengan alamat akhirnya.</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="ex">python</span> tools/init_tutorial.py</span></code></pre></div><button title="Salin ke Papan Klip" class="code-copy-button"><i class="bi"></i></button></div>
+<p>Tambahkan <code>--remove-examples</code> untuk menghapus dua bab contoh. Sebaiknya baca dulu bab kedua: <a href="https://osgeo.id/tutorial-template/en/02-writing-a-chapter.html">Writing a chapter</a> (dalam bahasa Inggris) menjelaskan gaya penulisannya.</p></li>
+<li><p>Buat dan aktifkan environment, lalu tambahkan paket yang diperlukan bab-bab Anda ke <code>environment.yml</code>.</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb2"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="ex">conda</span> env create <span class="at">-f</span> environment.yml</span>
+<span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a><span class="ex">conda</span> activate tutorial</span></code></pre></div><button title="Salin ke Papan Klip" class="code-copy-button"><i class="bi"></i></button></div></li>
+<li><p>Mulai sebuah bab dan lihat pratinjau situsnya sambil menulis. Nomornya adalah urutan bab dalam tutorial: pakai <code>01</code> jika bab contoh sudah dihapus, atau <code>03</code> jika masih ada. Hapus <code>--lang id</code> dari perintah pertama untuk menulis dalam bahasa Inggris lebih dulu.</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb3"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="ex">python</span> tools/new_chapter.py 01 data <span class="st">"Mengambil data"</span> <span class="at">--lang</span> id</span>
+<span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a><span class="ex">python</span> tools/site.py preview</span></code></pre></div><button title="Salin ke Papan Klip" class="code-copy-button"><i class="bi"></i></button></div></li>
+<li><p>Di <strong>Settings &gt; Pages</strong> repositori, atur <strong>Source</strong> menjadi <strong>GitHub Actions</strong> sekali saja. Setelah itu, setiap push ke <code>main</code> memeriksa dan menerbitkan situsnya.</p></li>
+</ol>
+<p><a href="https://github.com/osgeoid/tutorial-template/blob/main/README.id.md">README templat</a> menjelaskan setiap bagiannya, dan <a href="https://github.com/osgeoid/tutorial-template/blob/main/CONTRIBUTING.id.md">panduan kontribusinya</a> membahas cara menulis, menerjemahkan, dan memeriksa bab.</p>
 </section>
 <section id="naming" class="level2">
 <h2 class="anchored" data-anchor-id="naming">Penamaan</h2>
@@ -412,19 +431,19 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <section id="the-card" class="level2">
 <h2 class="anchored" data-anchor-id="the-card">Kartu tutorial</h2>
 <p>Setiap entri di <code>en/learn/tutorials-list.yml</code> (Inggris) dan <code>id/learn/tutorials-list.yml</code> (bahasa Indonesia) menjadi satu kartu:</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1"><pre class="sourceCode yaml code-with-copy"><code class="sourceCode yaml"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="kw">-</span><span class="at"> </span><span class="fu">title</span><span class="kw">:</span><span class="at"> </span><span class="st">"Analisis iklim dengan PyGRASS"</span></span>
-<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="fu">  description</span><span class="kw">: </span><span class="ch">&gt;</span></span>
-<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a>    Satu atau dua kalimat: apa yang bisa dilakukan pembaca setelah selesai.</span>
-<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a><span class="at">  </span><span class="fu">tools</span><span class="kw">:</span><span class="at"> </span><span class="kw">[</span><span class="at">GRASS</span><span class="kw">,</span><span class="at"> Python</span><span class="kw">,</span><span class="at"> pygrass</span><span class="kw">]</span><span class="co">     # tampil sebagai label</span></span>
-<span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a><span class="at">  </span><span class="fu">categories</span><span class="kw">:</span><span class="at"> </span><span class="kw">[</span><span class="at">GRASS</span><span class="kw">,</span><span class="at"> Python</span><span class="kw">]</span><span class="co">         # dipakai kotak penyaring</span></span>
-<span id="cb1-6"><a href="#cb1-6" aria-hidden="true" tabindex="-1"></a><span class="at">  </span><span class="fu">level</span><span class="kw">:</span><span class="at"> Menengah</span><span class="co">                     # Pemula, Menengah, atau Mahir</span></span>
-<span id="cb1-7"><a href="#cb1-7" aria-hidden="true" tabindex="-1"></a><span class="at">  </span><span class="fu">languages</span><span class="kw">:</span><span class="at"> </span><span class="st">"Inggris, Bahasa Indonesia"</span></span>
-<span id="cb1-8"><a href="#cb1-8" aria-hidden="true" tabindex="-1"></a><span class="at">  </span><span class="fu">time</span><span class="kw">:</span><span class="at"> </span><span class="st">"Sekitar 6 jam"</span></span>
-<span id="cb1-9"><a href="#cb1-9" aria-hidden="true" tabindex="-1"></a><span class="at">  </span><span class="fu">maintainer</span><span class="kw">:</span><span class="at"> </span><span class="st">"Nama Anda"</span></span>
-<span id="cb1-10"><a href="#cb1-10" aria-hidden="true" tabindex="-1"></a><span class="at">  </span><span class="fu">path</span><span class="kw">:</span><span class="at"> https://osgeo.id/repo-anda/</span><span class="co">   # kosongkan sampai terbit</span></span>
-<span id="cb1-11"><a href="#cb1-11" aria-hidden="true" tabindex="-1"></a><span class="at">  </span><span class="fu">repo</span><span class="kw">:</span><span class="at"> https://github.com/osgeoid/repo-anda</span></span>
-<span id="cb1-12"><a href="#cb1-12" aria-hidden="true" tabindex="-1"></a><span class="at">  </span><span class="fu">status</span><span class="kw">:</span><span class="at"> </span><span class="st">"Sedang disiapkan"</span><span class="co">          # opsional, tampil sebagai lencana</span></span>
-<span id="cb1-13"><a href="#cb1-13" aria-hidden="true" tabindex="-1"></a><span class="at">  </span><span class="fu">lang</span><span class="kw">:</span><span class="at"> id</span><span class="co">                            # id di id/learn/, en di en/learn/</span></span></code></pre></div><button title="Salin ke Papan Klip" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb4"><pre class="sourceCode yaml code-with-copy"><code class="sourceCode yaml"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a><span class="kw">-</span><span class="at"> </span><span class="fu">title</span><span class="kw">:</span><span class="at"> </span><span class="st">"Analisis iklim dengan PyGRASS"</span></span>
+<span id="cb4-2"><a href="#cb4-2" aria-hidden="true" tabindex="-1"></a><span class="fu">  description</span><span class="kw">: </span><span class="ch">&gt;</span></span>
+<span id="cb4-3"><a href="#cb4-3" aria-hidden="true" tabindex="-1"></a>    Satu atau dua kalimat: apa yang bisa dilakukan pembaca setelah selesai.</span>
+<span id="cb4-4"><a href="#cb4-4" aria-hidden="true" tabindex="-1"></a><span class="at">  </span><span class="fu">tools</span><span class="kw">:</span><span class="at"> </span><span class="kw">[</span><span class="at">GRASS</span><span class="kw">,</span><span class="at"> Python</span><span class="kw">,</span><span class="at"> pygrass</span><span class="kw">]</span><span class="co">     # tampil sebagai label</span></span>
+<span id="cb4-5"><a href="#cb4-5" aria-hidden="true" tabindex="-1"></a><span class="at">  </span><span class="fu">categories</span><span class="kw">:</span><span class="at"> </span><span class="kw">[</span><span class="at">GRASS</span><span class="kw">,</span><span class="at"> Python</span><span class="kw">]</span><span class="co">         # dipakai kotak penyaring</span></span>
+<span id="cb4-6"><a href="#cb4-6" aria-hidden="true" tabindex="-1"></a><span class="at">  </span><span class="fu">level</span><span class="kw">:</span><span class="at"> Menengah</span><span class="co">                     # Pemula, Menengah, atau Mahir</span></span>
+<span id="cb4-7"><a href="#cb4-7" aria-hidden="true" tabindex="-1"></a><span class="at">  </span><span class="fu">languages</span><span class="kw">:</span><span class="at"> </span><span class="st">"Inggris, Bahasa Indonesia"</span></span>
+<span id="cb4-8"><a href="#cb4-8" aria-hidden="true" tabindex="-1"></a><span class="at">  </span><span class="fu">time</span><span class="kw">:</span><span class="at"> </span><span class="st">"Sekitar 6 jam"</span></span>
+<span id="cb4-9"><a href="#cb4-9" aria-hidden="true" tabindex="-1"></a><span class="at">  </span><span class="fu">maintainer</span><span class="kw">:</span><span class="at"> </span><span class="st">"Nama Anda"</span></span>
+<span id="cb4-10"><a href="#cb4-10" aria-hidden="true" tabindex="-1"></a><span class="at">  </span><span class="fu">path</span><span class="kw">:</span><span class="at"> https://osgeo.id/repo-anda/</span><span class="co">   # kosongkan sampai terbit</span></span>
+<span id="cb4-11"><a href="#cb4-11" aria-hidden="true" tabindex="-1"></a><span class="at">  </span><span class="fu">repo</span><span class="kw">:</span><span class="at"> https://github.com/osgeoid/repo-anda</span></span>
+<span id="cb4-12"><a href="#cb4-12" aria-hidden="true" tabindex="-1"></a><span class="at">  </span><span class="fu">status</span><span class="kw">:</span><span class="at"> </span><span class="st">"Sedang disiapkan"</span><span class="co">          # opsional, tampil sebagai lencana</span></span>
+<span id="cb4-13"><a href="#cb4-13" aria-hidden="true" tabindex="-1"></a><span class="at">  </span><span class="fu">lang</span><span class="kw">:</span><span class="at"> id</span><span class="co">                            # id di id/learn/, en di en/learn/</span></span></code></pre></div><button title="Salin ke Papan Klip" class="code-copy-button"><i class="bi"></i></button></div>
 <table class="caption-top table">
 <colgroup>
 <col style="width: 33%">
@@ -499,7 +518,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </section>
 <section id="isi-repositori-tutorial" class="level2">
 <h2 class="anchored" data-anchor-id="isi-repositori-tutorial">Isi repositori tutorial</h2>
-<p>Daftar periksa singkat untuk repositorinya:</p>
+<p>Daftar periksa singkat untuk repositorinya. <a href="#template">Templat</a> sudah menyediakan README, lisensi (MIT untuk kode, CC BY 4.0 untuk teks), <code>environment.yml</code>, dan tautan kembali ke osgeo.id; catatan data dan versi paket perlu Anda isi sendiri.</p>
 <ul>
 <li><code>README.md</code>: apa yang diajarkan, untuk siapa, cara menjalankannya, dan siapa pengelolanya.</li>
 <li><code>LICENSE</code>: lisensi untuk teks dan kode.</li>

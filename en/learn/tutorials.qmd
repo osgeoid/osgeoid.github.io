@@ -55,7 +55,7 @@ Hands-on sessions run by members in cities across Indonesia. [See events](../eve
 :::
 
 ### Write a tutorial
-Know a tool well? Publish a tutorial at `osgeo.id/<name>/` and keep it as your own project. [How to add a tutorial](contribute.qmd).
+Know a tool well? Publish a tutorial at `osgeo.id/<name>/` and keep it as your own project. [How to add a tutorial](contribute.qmd), or [start from our template](contribute.qmd#template).
 :::
 
 :::

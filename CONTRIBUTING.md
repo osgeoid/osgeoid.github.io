@@ -90,7 +90,10 @@ Topics: `community` · `qgis` ·
 
 Longer, self-paced tutorials are published as their own repositories under
 the `osgeoid` organisation and listed on the Learn page. See
-[Add a tutorial](https://osgeo.id/en/learn/contribute.html).
+[Add a tutorial](https://osgeo.id/en/learn/contribute.html). To start quickly, use
+the [tutorial template](https://github.com/osgeoid/tutorial-template): a bilingual
+Quarto site with checks and publishing set up
+([live example](https://osgeo.id/tutorial-template/)).
 
 ## Not comfortable with git?
 
@@ -179,6 +182,10 @@ Anda **tidak perlu** memasang Quarto. Maintainer yang akan merender situsnya.
 kirim ke [milis](https://lists.osgeo.org/mailman/listinfo/indonesia) atau
 [grup Telegram](https://t.me/osgeoid). Akan ada yang membantu memasukkannya, dan
 nama Anda tetap sebagai penulis.
+
+**Ingin menulis tutorial?** Mulailah dari
+[templat tutorial](https://github.com/osgeoid/tutorial-template) dan ikuti
+[Menambahkan tutorial](https://osgeo.id/id/learn/contribute.html).
 
 Setiap halaman punya tautan **Edit this page** untuk perbaikan kecil: cukup
 klik, sunting di GitHub, dan pull request dibuatkan otomatis.

@@ -377,7 +377,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <ul>
 <li>has its <strong>own maintainer(s)</strong>, issues and release pace;</li>
 <li>needs <strong>no change to this site’s code</strong> to go live, only a card on the <a href="../../en/learn/tutorials.html">Learn page</a>;</li>
-<li>can use any tool that produces a static website. We recommend <a href="https://quarto.org/">Quarto</a>, which this site also uses and which renders Jupyter notebooks directly.</li>
+<li>can use any tool that produces a static website. We recommend <a href="https://quarto.org/">Quarto</a>, which this site also uses and which renders Jupyter notebooks directly. Our <a href="https://osgeo.id/tutorial-template/">tutorial template</a> is a ready-made Quarto site to <a href="#template">start from</a>.</li>
 </ul>
 </section>
 <section id="what-we-look-for" class="level2">
@@ -395,12 +395,31 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <h2 class="anchored" data-anchor-id="steps">Steps</h2>
 <ol type="1">
 <li><strong>Propose it.</strong> Post a short outline (topic, tools, audience, language) on the <a href="https://lists.osgeo.org/mailman/listinfo/indonesia">mailing list</a>, in the <a href="https://t.me/osgeoid">Telegram group</a>, or as an <a href="https://github.com/osgeoid/osgeoid.github.io/issues">issue on this site’s repository</a>. This avoids two people writing the same thing.</li>
-<li><strong>Get a repository.</strong> An owner of the <code>osgeoid</code> organisation creates the repository and gives you write access, or you transfer an existing repository of yours into the organisation. The repository name becomes the address, so choose it with care (see <a href="#naming">Naming</a>).</li>
-<li><strong>Write and publish.</strong> Build the site and turn on GitHub Pages in the repository settings (from a branch folder such as <code>docs/</code>, or with a GitHub Actions workflow). For Quarto, set <code>site-url: https://osgeo.id/&lt;repo&gt;/</code> in <code>_quarto.yml</code>.</li>
+<li><strong>Get a repository.</strong> An owner of the <code>osgeoid</code> organisation creates the repository and gives you write access, or you transfer an existing repository of yours into the organisation. Either way, it can be created from the <a href="#template">template</a>. The repository name becomes the address, so choose it with care (see <a href="#naming">Naming</a>).</li>
+<li><strong>Write and publish.</strong> With the template, follow <a href="#template">Start from the template</a>. With your own setup, build the site and turn on GitHub Pages in the repository settings (from a branch folder such as <code>docs/</code>, or with a GitHub Actions workflow); for Quarto, set <code>site-url: https://osgeo.id/&lt;repo&gt;/</code> in <code>_quarto.yml</code>.</li>
 <li><strong>Ask for a review.</strong> Another member works through the tutorial from scratch and reports where they got stuck. Fix what they found.</li>
 <li><strong>Add the card.</strong> Open a pull request on <a href="https://github.com/osgeoid/osgeoid.github.io"><code>osgeoid.github.io</code></a> that adds an entry to <code>en/learn/tutorials-list.yml</code> and <code>id/learn/tutorials-list.yml</code> (see <a href="#the-card">The card</a>). A maintainer renders the site and merges.</li>
 </ol>
 <p>A tutorial can be listed before it is finished: leave out <code>path</code> and set <code>status</code>, and the card shows it as in preparation.</p>
+</section>
+<section id="template" class="level2">
+<h2 class="anchored" data-anchor-id="template">Start from the template</h2>
+<p>The <a href="https://osgeo.id/tutorial-template/">tutorial template</a> is a working bilingual tutorial site in the style of osgeo.id. You write chapters as Jupyter notebooks or plain pages; it handles the menus, the EN/ID switch, the checks and the publishing. Using it is optional. See the <a href="https://osgeo.id/tutorial-template/">live example</a> and the <a href="https://github.com/osgeoid/tutorial-template">repository</a>.</p>
+<p>You need Git, conda (or mamba), and <a href="https://quarto.org/docs/get-started/">Quarto</a> 1.11 or later.</p>
+<ol type="1">
+<li><p>On the <a href="https://github.com/osgeoid/tutorial-template">template’s GitHub page</a>, choose <strong>Use this template &gt; Create a new repository</strong>, then clone your new repository.</p></li>
+<li><p>Run the setup once. It asks for the title in both languages and the repository, and writes them everywhere they are needed. If you start in your own account and will transfer the repository later, answer <code>osgeoid/&lt;repo&gt;</code>, so the links match its final address.</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="ex">python</span> tools/init_tutorial.py</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>Add <code>--remove-examples</code> to delete the two example chapters. You may want to read the second one first: <a href="https://osgeo.id/tutorial-template/en/02-writing-a-chapter.html">Writing a chapter</a> explains the house style.</p></li>
+<li><p>Create and activate the environment, then add the packages your chapters need to <code>environment.yml</code>.</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb2"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="ex">conda</span> env create <span class="at">-f</span> environment.yml</span>
+<span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a><span class="ex">conda</span> activate tutorial</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div></li>
+<li><p>Start a chapter and preview the site while you write. The number is the chapter’s place in the tutorial: use <code>01</code> if you removed the example chapters, or <code>03</code> if you kept them. Add <code>--lang id</code> to the first command to write in Bahasa Indonesia first.</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb3"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="ex">python</span> tools/new_chapter.py 01 data <span class="st">"Getting the data"</span></span>
+<span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a><span class="ex">python</span> tools/site.py preview</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div></li>
+<li><p>In the repository’s <strong>Settings &gt; Pages</strong>, set <strong>Source</strong> to <strong>GitHub Actions</strong> once. After that, every push to <code>main</code> checks and publishes the site.</p></li>
+</ol>
+<p>The template’s <a href="https://github.com/osgeoid/tutorial-template#readme">README</a> describes every part, and its <a href="https://github.com/osgeoid/tutorial-template/blob/main/CONTRIBUTING.md">contributing guide</a> covers writing, translating and checking chapters.</p>
 </section>
 <section id="naming" class="level2">
 <h2 class="anchored" data-anchor-id="naming">Naming</h2>
@@ -412,19 +431,19 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <section id="the-card" class="level2">
 <h2 class="anchored" data-anchor-id="the-card">The card</h2>
 <p>Each entry in <code>en/learn/tutorials-list.yml</code> (English) and <code>id/learn/tutorials-list.yml</code> (Bahasa Indonesia) becomes one card:</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1"><pre class="sourceCode yaml code-with-copy"><code class="sourceCode yaml"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="kw">-</span><span class="at"> </span><span class="fu">title</span><span class="kw">:</span><span class="at"> </span><span class="st">"Climate analysis with PyGRASS"</span></span>
-<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="fu">  description</span><span class="kw">: </span><span class="ch">&gt;</span></span>
-<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a>    One or two sentences: what the reader will be able to do at the end.</span>
-<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a><span class="at">  </span><span class="fu">tools</span><span class="kw">:</span><span class="at"> </span><span class="kw">[</span><span class="at">GRASS</span><span class="kw">,</span><span class="at"> Python</span><span class="kw">,</span><span class="at"> pygrass</span><span class="kw">]</span><span class="co">     # shown as tags</span></span>
-<span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a><span class="at">  </span><span class="fu">categories</span><span class="kw">:</span><span class="at"> </span><span class="kw">[</span><span class="at">GRASS</span><span class="kw">,</span><span class="at"> Python</span><span class="kw">]</span><span class="co">         # used by the filter box</span></span>
-<span id="cb1-6"><a href="#cb1-6" aria-hidden="true" tabindex="-1"></a><span class="at">  </span><span class="fu">level</span><span class="kw">:</span><span class="at"> Intermediate</span><span class="co">                 # Beginner, Intermediate or Advanced</span></span>
-<span id="cb1-7"><a href="#cb1-7" aria-hidden="true" tabindex="-1"></a><span class="at">  </span><span class="fu">languages</span><span class="kw">:</span><span class="at"> </span><span class="st">"English, Bahasa Indonesia"</span></span>
-<span id="cb1-8"><a href="#cb1-8" aria-hidden="true" tabindex="-1"></a><span class="at">  </span><span class="fu">time</span><span class="kw">:</span><span class="at"> </span><span class="st">"About 6 hours"</span></span>
-<span id="cb1-9"><a href="#cb1-9" aria-hidden="true" tabindex="-1"></a><span class="at">  </span><span class="fu">maintainer</span><span class="kw">:</span><span class="at"> </span><span class="st">"Your Name"</span></span>
-<span id="cb1-10"><a href="#cb1-10" aria-hidden="true" tabindex="-1"></a><span class="at">  </span><span class="fu">path</span><span class="kw">:</span><span class="at"> https://osgeo.id/your-repo/</span><span class="co">   # leave out until it is published</span></span>
-<span id="cb1-11"><a href="#cb1-11" aria-hidden="true" tabindex="-1"></a><span class="at">  </span><span class="fu">repo</span><span class="kw">:</span><span class="at"> https://github.com/osgeoid/your-repo</span></span>
-<span id="cb1-12"><a href="#cb1-12" aria-hidden="true" tabindex="-1"></a><span class="at">  </span><span class="fu">status</span><span class="kw">:</span><span class="at"> </span><span class="st">"In preparation"</span><span class="co">            # optional, shown as a badge</span></span>
-<span id="cb1-13"><a href="#cb1-13" aria-hidden="true" tabindex="-1"></a><span class="at">  </span><span class="fu">lang</span><span class="kw">:</span><span class="at"> en</span><span class="co">                            # en in en/learn/, id in id/learn/</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb4"><pre class="sourceCode yaml code-with-copy"><code class="sourceCode yaml"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a><span class="kw">-</span><span class="at"> </span><span class="fu">title</span><span class="kw">:</span><span class="at"> </span><span class="st">"Climate analysis with PyGRASS"</span></span>
+<span id="cb4-2"><a href="#cb4-2" aria-hidden="true" tabindex="-1"></a><span class="fu">  description</span><span class="kw">: </span><span class="ch">&gt;</span></span>
+<span id="cb4-3"><a href="#cb4-3" aria-hidden="true" tabindex="-1"></a>    One or two sentences: what the reader will be able to do at the end.</span>
+<span id="cb4-4"><a href="#cb4-4" aria-hidden="true" tabindex="-1"></a><span class="at">  </span><span class="fu">tools</span><span class="kw">:</span><span class="at"> </span><span class="kw">[</span><span class="at">GRASS</span><span class="kw">,</span><span class="at"> Python</span><span class="kw">,</span><span class="at"> pygrass</span><span class="kw">]</span><span class="co">     # shown as tags</span></span>
+<span id="cb4-5"><a href="#cb4-5" aria-hidden="true" tabindex="-1"></a><span class="at">  </span><span class="fu">categories</span><span class="kw">:</span><span class="at"> </span><span class="kw">[</span><span class="at">GRASS</span><span class="kw">,</span><span class="at"> Python</span><span class="kw">]</span><span class="co">         # used by the filter box</span></span>
+<span id="cb4-6"><a href="#cb4-6" aria-hidden="true" tabindex="-1"></a><span class="at">  </span><span class="fu">level</span><span class="kw">:</span><span class="at"> Intermediate</span><span class="co">                 # Beginner, Intermediate or Advanced</span></span>
+<span id="cb4-7"><a href="#cb4-7" aria-hidden="true" tabindex="-1"></a><span class="at">  </span><span class="fu">languages</span><span class="kw">:</span><span class="at"> </span><span class="st">"English, Bahasa Indonesia"</span></span>
+<span id="cb4-8"><a href="#cb4-8" aria-hidden="true" tabindex="-1"></a><span class="at">  </span><span class="fu">time</span><span class="kw">:</span><span class="at"> </span><span class="st">"About 6 hours"</span></span>
+<span id="cb4-9"><a href="#cb4-9" aria-hidden="true" tabindex="-1"></a><span class="at">  </span><span class="fu">maintainer</span><span class="kw">:</span><span class="at"> </span><span class="st">"Your Name"</span></span>
+<span id="cb4-10"><a href="#cb4-10" aria-hidden="true" tabindex="-1"></a><span class="at">  </span><span class="fu">path</span><span class="kw">:</span><span class="at"> https://osgeo.id/your-repo/</span><span class="co">   # leave out until it is published</span></span>
+<span id="cb4-11"><a href="#cb4-11" aria-hidden="true" tabindex="-1"></a><span class="at">  </span><span class="fu">repo</span><span class="kw">:</span><span class="at"> https://github.com/osgeoid/your-repo</span></span>
+<span id="cb4-12"><a href="#cb4-12" aria-hidden="true" tabindex="-1"></a><span class="at">  </span><span class="fu">status</span><span class="kw">:</span><span class="at"> </span><span class="st">"In preparation"</span><span class="co">            # optional, shown as a badge</span></span>
+<span id="cb4-13"><a href="#cb4-13" aria-hidden="true" tabindex="-1"></a><span class="at">  </span><span class="fu">lang</span><span class="kw">:</span><span class="at"> en</span><span class="co">                            # en in en/learn/, id in id/learn/</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <table class="caption-top table">
 <colgroup>
 <col style="width: 33%">
@@ -499,7 +518,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </section>
 <section id="inside-the-tutorial-repository" class="level2">
 <h2 class="anchored" data-anchor-id="inside-the-tutorial-repository">Inside the tutorial repository</h2>
-<p>A short checklist for the repository itself:</p>
+<p>A short checklist for the repository itself. The <a href="#template">template</a> starts you off with the README, the licences (MIT for code, CC BY 4.0 for text), an <code>environment.yml</code> and the link back to osgeo.id; the data notes and the package versions are yours to fill in.</p>
 <ul>
 <li><code>README.md</code>: what the tutorial teaches, who it is for, how to run it, who maintains it.</li>
 <li><code>LICENSE</code>: the licence for text and code.</li>

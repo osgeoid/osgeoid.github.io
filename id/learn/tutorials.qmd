@@ -55,7 +55,7 @@ Sesi praktik langsung yang diselenggarakan anggota di berbagai kota di Indonesia
 :::
 
 ### Menulis tutorial
-Menguasai sebuah perangkat? Terbitkan tutorial di `osgeo.id/<nama>/` dan tetap kelola sebagai proyek Anda sendiri. [Cara menambahkan tutorial](contribute.qmd).
+Menguasai sebuah perangkat? Terbitkan tutorial di `osgeo.id/<nama>/` dan tetap kelola sebagai proyek Anda sendiri. [Cara menambahkan tutorial](contribute.qmd), atau [mulai dari templat kami](contribute.qmd#template).
 :::
 
 :::

@@ -20,7 +20,7 @@ Dengan begitu, sebuah tutorial:
 
 - punya **pengelolanya sendiri**, daftar issue sendiri, dan jadwal rilis sendiri;
 - **tidak perlu mengubah kode situs ini** untuk tayang, cukup ditambahkan kartunya di [halaman Belajar](tutorials.qmd);
-- boleh dibuat dengan perangkat apa pun yang menghasilkan situs statis. Kami menyarankan [Quarto](https://quarto.org/), yang juga dipakai situs ini dan bisa langsung merender notebook Jupyter.
+- boleh dibuat dengan perangkat apa pun yang menghasilkan situs statis. Kami menyarankan [Quarto](https://quarto.org/), yang juga dipakai situs ini dan bisa langsung merender notebook Jupyter. [Templat tutorial](https://osgeo.id/tutorial-template/) kami adalah situs Quarto siap pakai yang bisa menjadi [titik awal Anda](#template).
 
 ## Yang kami cari
 
@@ -35,12 +35,44 @@ Bahasa Inggris, bahasa Indonesia, atau keduanya sama-sama diterima. Tutorial dal
 ## Langkah-langkah
 
 1. **Ajukan idenya.** Kirim garis besar singkat (topik, perangkat, sasaran pembaca, bahasa) ke [milis](https://lists.osgeo.org/mailman/listinfo/indonesia), [grup Telegram](https://t.me/osgeoid), atau sebagai [issue di repositori situs ini](https://github.com/osgeoid/osgeoid.github.io/issues). Dengan begitu tidak ada dua orang yang menulis hal yang sama.
-2. **Dapatkan repositori.** Pemilik (owner) organisasi `osgeoid` membuatkan repositori dan memberi Anda akses tulis, atau Anda memindahkan (transfer) repositori milik Anda ke organisasi. Nama repositori menjadi alamatnya, jadi pilihlah dengan cermat (lihat [Penamaan](#naming)).
-3. **Tulis dan terbitkan.** Bangun situsnya lalu aktifkan GitHub Pages di pengaturan repositori (dari folder sebuah branch, misalnya `docs/`, atau lewat workflow GitHub Actions). Untuk Quarto, isi `site-url: https://osgeo.id/<repo>/` di `_quarto.yml`.
+2. **Dapatkan repositori.** Pemilik (owner) organisasi `osgeoid` membuatkan repositori dan memberi Anda akses tulis, atau Anda memindahkan (transfer) repositori milik Anda ke organisasi. Keduanya bisa dibuat dari [templat](#template). Nama repositori menjadi alamatnya, jadi pilihlah dengan cermat (lihat [Penamaan](#naming)).
+3. **Tulis dan terbitkan.** Jika memakai templat, ikuti [Mulai dari templat](#template). Jika memakai susunan sendiri, bangun situsnya lalu aktifkan GitHub Pages di pengaturan repositori (dari folder sebuah branch, misalnya `docs/`, atau lewat workflow GitHub Actions); untuk Quarto, isi `site-url: https://osgeo.id/<repo>/` di `_quarto.yml`.
 4. **Minta tinjauan.** Seorang anggota lain mencoba tutorialnya dari awal dan melaporkan bagian yang membuatnya tersendat. Perbaiki temuannya.
 5. **Tambahkan kartunya.** Buka pull request di [`osgeoid.github.io`](https://github.com/osgeoid/osgeoid.github.io) yang menambahkan entri ke `en/learn/tutorials-list.yml` dan `id/learn/tutorials-list.yml` (lihat [Kartu tutorial](#the-card)). Maintainer akan merender situs dan melakukan merge.
 
 Tutorial boleh didaftarkan sebelum selesai: kosongkan `path` dan isi `status`, maka kartunya tampil sebagai sedang disiapkan.
+
+## Mulai dari templat {#template}
+
+[Templat tutorial](https://osgeo.id/tutorial-template/) adalah situs tutorial dwibahasa yang sudah berfungsi, dengan gaya osgeo.id. Anda menulis bab sebagai notebook Jupyter atau halaman biasa; templat mengurus menu, pengalih bahasa EN/ID, pemeriksaan, dan penerbitannya. Pemakaiannya tidak wajib. Lihat [contoh yang sudah tayang](https://osgeo.id/tutorial-template/) dan [repositorinya](https://github.com/osgeoid/tutorial-template).
+
+Anda memerlukan Git, conda (atau mamba), dan [Quarto](https://quarto.org/docs/get-started/) 1.11 atau lebih baru.
+
+1. Di [halaman GitHub templat](https://github.com/osgeoid/tutorial-template), pilih **Use this template > Create a new repository**, lalu clone repositori baru Anda.
+2. Jalankan penyiapan sekali saja. Skrip ini menanyakan judul dalam kedua bahasa dan repositorinya, lalu menuliskannya di semua tempat yang memerlukannya. Jika Anda memulai di akun sendiri dan akan memindahkan repositorinya nanti, jawab dengan `osgeoid/<repo>` agar tautannya sesuai dengan alamat akhirnya.
+
+   ```bash
+   python tools/init_tutorial.py
+   ```
+
+   Tambahkan `--remove-examples` untuk menghapus dua bab contoh. Sebaiknya baca dulu bab kedua: [Writing a chapter](https://osgeo.id/tutorial-template/en/02-writing-a-chapter.html) (dalam bahasa Inggris) menjelaskan gaya penulisannya.
+3. Buat dan aktifkan environment, lalu tambahkan paket yang diperlukan bab-bab Anda ke `environment.yml`.
+
+   ```bash
+   conda env create -f environment.yml
+   conda activate tutorial
+   ```
+
+4. Mulai sebuah bab dan lihat pratinjau situsnya sambil menulis. Nomornya adalah urutan bab dalam tutorial: pakai `01` jika bab contoh sudah dihapus, atau `03` jika masih ada. Hapus `--lang id` dari perintah pertama untuk menulis dalam bahasa Inggris lebih dulu.
+
+   ```bash
+   python tools/new_chapter.py 01 data "Mengambil data" --lang id
+   python tools/site.py preview
+   ```
+
+5. Di **Settings > Pages** repositori, atur **Source** menjadi **GitHub Actions** sekali saja. Setelah itu, setiap push ke `main` memeriksa dan menerbitkan situsnya.
+
+[README templat](https://github.com/osgeoid/tutorial-template/blob/main/README.id.md) menjelaskan setiap bagiannya, dan [panduan kontribusinya](https://github.com/osgeoid/tutorial-template/blob/main/CONTRIBUTING.id.md) membahas cara menulis, menerjemahkan, dan memeriksa bab.
 
 ## Penamaan {#naming}
 
@@ -83,7 +115,7 @@ Setiap entri di `en/learn/tutorials-list.yml` (Inggris) dan `id/learn/tutorials-
 
 ## Isi repositori tutorial
 
-Daftar periksa singkat untuk repositorinya:
+Daftar periksa singkat untuk repositorinya. [Templat](#template) sudah menyediakan README, lisensi (MIT untuk kode, CC BY 4.0 untuk teks), `environment.yml`, dan tautan kembali ke osgeo.id; catatan data dan versi paket perlu Anda isi sendiri.
 
 - `README.md`: apa yang diajarkan, untuk siapa, cara menjalankannya, dan siapa pengelolanya.
 - `LICENSE`: lisensi untuk teks dan kode.

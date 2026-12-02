@@ -20,7 +20,7 @@ So a tutorial:
 
 - has its **own maintainer(s)**, issues and release pace;
 - needs **no change to this site's code** to go live, only a card on the [Learn page](tutorials.qmd);
-- can use any tool that produces a static website. We recommend [Quarto](https://quarto.org/), which this site also uses and which renders Jupyter notebooks directly.
+- can use any tool that produces a static website. We recommend [Quarto](https://quarto.org/), which this site also uses and which renders Jupyter notebooks directly. Our [tutorial template](https://osgeo.id/tutorial-template/) is a ready-made Quarto site to [start from](#template).
 
 ## What we look for
 
@@ -35,12 +35,44 @@ English, Bahasa Indonesia, or both are all welcome. A tutorial in one language i
 ## Steps
 
 1. **Propose it.** Post a short outline (topic, tools, audience, language) on the [mailing list](https://lists.osgeo.org/mailman/listinfo/indonesia), in the [Telegram group](https://t.me/osgeoid), or as an [issue on this site's repository](https://github.com/osgeoid/osgeoid.github.io/issues). This avoids two people writing the same thing.
-2. **Get a repository.** An owner of the `osgeoid` organisation creates the repository and gives you write access, or you transfer an existing repository of yours into the organisation. The repository name becomes the address, so choose it with care (see [Naming](#naming)).
-3. **Write and publish.** Build the site and turn on GitHub Pages in the repository settings (from a branch folder such as `docs/`, or with a GitHub Actions workflow). For Quarto, set `site-url: https://osgeo.id/<repo>/` in `_quarto.yml`.
+2. **Get a repository.** An owner of the `osgeoid` organisation creates the repository and gives you write access, or you transfer an existing repository of yours into the organisation. Either way, it can be created from the [template](#template). The repository name becomes the address, so choose it with care (see [Naming](#naming)).
+3. **Write and publish.** With the template, follow [Start from the template](#template). With your own setup, build the site and turn on GitHub Pages in the repository settings (from a branch folder such as `docs/`, or with a GitHub Actions workflow); for Quarto, set `site-url: https://osgeo.id/<repo>/` in `_quarto.yml`.
 4. **Ask for a review.** Another member works through the tutorial from scratch and reports where they got stuck. Fix what they found.
 5. **Add the card.** Open a pull request on [`osgeoid.github.io`](https://github.com/osgeoid/osgeoid.github.io) that adds an entry to `en/learn/tutorials-list.yml` and `id/learn/tutorials-list.yml` (see [The card](#the-card)). A maintainer renders the site and merges.
 
 A tutorial can be listed before it is finished: leave out `path` and set `status`, and the card shows it as in preparation.
+
+## Start from the template {#template}
+
+The [tutorial template](https://osgeo.id/tutorial-template/) is a working bilingual tutorial site in the style of osgeo.id. You write chapters as Jupyter notebooks or plain pages; it handles the menus, the EN/ID switch, the checks and the publishing. Using it is optional. See the [live example](https://osgeo.id/tutorial-template/) and the [repository](https://github.com/osgeoid/tutorial-template).
+
+You need Git, conda (or mamba), and [Quarto](https://quarto.org/docs/get-started/) 1.11 or later.
+
+1. On the [template's GitHub page](https://github.com/osgeoid/tutorial-template), choose **Use this template > Create a new repository**, then clone your new repository.
+2. Run the setup once. It asks for the title in both languages and the repository, and writes them everywhere they are needed. If you start in your own account and will transfer the repository later, answer `osgeoid/<repo>`, so the links match its final address.
+
+   ```bash
+   python tools/init_tutorial.py
+   ```
+
+   Add `--remove-examples` to delete the two example chapters. You may want to read the second one first: [Writing a chapter](https://osgeo.id/tutorial-template/en/02-writing-a-chapter.html) explains the house style.
+3. Create and activate the environment, then add the packages your chapters need to `environment.yml`.
+
+   ```bash
+   conda env create -f environment.yml
+   conda activate tutorial
+   ```
+
+4. Start a chapter and preview the site while you write. The number is the chapter's place in the tutorial: use `01` if you removed the example chapters, or `03` if you kept them. Add `--lang id` to the first command to write in Bahasa Indonesia first.
+
+   ```bash
+   python tools/new_chapter.py 01 data "Getting the data"
+   python tools/site.py preview
+   ```
+
+5. In the repository's **Settings > Pages**, set **Source** to **GitHub Actions** once. After that, every push to `main` checks and publishes the site.
+
+The template's [README](https://github.com/osgeoid/tutorial-template#readme) describes every part, and its [contributing guide](https://github.com/osgeoid/tutorial-template/blob/main/CONTRIBUTING.md) covers writing, translating and checking chapters.
 
 ## Naming {#naming}
 
@@ -83,7 +115,7 @@ Each entry in `en/learn/tutorials-list.yml` (English) and `id/learn/tutorials-li
 
 ## Inside the tutorial repository
 
-A short checklist for the repository itself:
+A short checklist for the repository itself. The [template](#template) starts you off with the README, the licences (MIT for code, CC BY 4.0 for text), an `environment.yml` and the link back to osgeo.id; the data notes and the package versions are yours to fill in.
 
 - `README.md`: what the tutorial teaches, who it is for, how to run it, who maintains it.
 - `LICENSE`: the licence for text and code.

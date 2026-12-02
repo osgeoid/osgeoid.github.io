@@ -64,7 +64,10 @@ languages in `_quarto.yml` and CSS shows the one matching the page language.
 Each tutorial is its own repository in the `osgeoid` organisation and is served
 at `https://osgeo.id/<repo>/`. The Learn page only lists them, from
 `en/learn/tutorials-list.yml` and `id/learn/tutorials-list.yml`. See
-[`en/learn/contribute.qmd`](en/learn/contribute.qmd).
+[`en/learn/contribute.qmd`](en/learn/contribute.qmd). New tutorials can start from
+[`osgeoid/tutorial-template`](https://github.com/osgeoid/tutorial-template)
+([live example](https://osgeo.id/tutorial-template/)); if its setup steps change, update
+the "Start from the template" section in both `contribute.qmd` files.
 
 ### Editing
 
