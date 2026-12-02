@@ -1,0 +1,29 @@
+---
+title: "Asuransi pertanian berbasis indeks dengan PostGIS"
+pagetitle: "Asuransi pertanian berbasis indeks dengan PostGIS"
+description: "Tutorial ini punya situs sendiri di osgeo.id/postgis-crop-insurance/id/."
+search: false
+# Tutorial ini adalah situs proyek GitHub Pages tersendiri, dibangun dari
+# osgeoid/postgis-crop-insurance. Halaman ini hanya meneruskan
+# osgeo.id/id/postgis-crop-insurance/ ke sana. Pasangannya adalah
+# en/postgis-crop-insurance/index.qmd di jalur yang sama (dipasangkan oleh
+# assets/i18n.lua).
+include-in-header:
+  - text: |
+      <meta http-equiv="refresh" content="0; url=https://osgeo.id/postgis-crop-insurance/id/">
+      <link rel="canonical" href="https://osgeo.id/postgis-crop-insurance/id/">
+      <meta name="robots" content="noindex">
+---
+
+::: {.page-header}
+# Asuransi pertanian berbasis indeks dengan PostGIS
+Tutorial ini punya situs sendiri.
+:::
+
+::: {.section-block}
+::: {.content-container}
+
+Sedang membuka tutorial. Jika tidak terjadi apa-apa, buka [osgeo.id/postgis-crop-insurance/id/](https://osgeo.id/postgis-crop-insurance/id/).
+
+:::
+:::

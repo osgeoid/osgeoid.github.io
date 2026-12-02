@@ -1,0 +1,28 @@
+---
+title: "Crop index insurance with PostGIS"
+pagetitle: "Crop index insurance with PostGIS"
+description: "This tutorial has its own site at osgeo.id/postgis-crop-insurance/en/."
+search: false
+# The tutorial is its own GitHub Pages project site, built from
+# osgeoid/postgis-crop-insurance. This page only forwards
+# osgeo.id/en/postgis-crop-insurance/ there. Its counterpart is the
+# mirrored id/postgis-crop-insurance/index.qmd (paired by assets/i18n.lua).
+include-in-header:
+  - text: |
+      <meta http-equiv="refresh" content="0; url=https://osgeo.id/postgis-crop-insurance/en/">
+      <link rel="canonical" href="https://osgeo.id/postgis-crop-insurance/en/">
+      <meta name="robots" content="noindex">
+---
+
+::: {.page-header}
+# Crop index insurance with PostGIS
+This tutorial has its own site.
+:::
+
+::: {.section-block}
+::: {.content-container}
+
+Taking you to the tutorial. If nothing happens, open [osgeo.id/postgis-crop-insurance/en/](https://osgeo.id/postgis-crop-insurance/en/).
+
+:::
+:::

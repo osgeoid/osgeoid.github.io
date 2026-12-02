@@ -19,3 +19,22 @@
   repo: https://github.com/osgeoid/pygrass-climate-analysis
   status: "Terbit"
   lang: id
+
+- title: "Asuransi pertanian berbasis indeks dengan PostGIS"
+  description: >
+    Kontrak asuransi berbasis indeks untuk padi di Jawa, dibangun langkah demi
+    langkah di PostgreSQL dan PostGIS dari Python: raster curah hujan harian dan
+    sawah dalam satu basis data, indeks kekeringan per kabupaten/kota, titik
+    picu, titik keluar, dan pembayaran, uji balik sejak 1981, risiko basis
+    terhadap laporan kerusakan tanaman, dan pembayaran yang disajikan sebagai
+    peta web.
+  tools: [PostGIS, PostgreSQL, Python, SQL, Jupyter]
+  categories: [PostGIS, Python, Iklim, Pertanian]
+  level: Menengah
+  languages: "Inggris, Bahasa Indonesia"
+  # time: dikosongkan sampai pengelola memberi perkiraan waktu.
+  maintainer: "Benny Istanto"
+  path: https://osgeo.id/postgis-crop-insurance/id/
+  repo: https://github.com/osgeoid/postgis-crop-insurance
+  status: "Terbit"
+  lang: id

@@ -18,3 +18,21 @@
   repo: https://github.com/osgeoid/pygrass-climate-analysis
   status: "Published"
   lang: en
+
+- title: "Crop index insurance with PostGIS"
+  description: >
+    An index insurance contract for rice in Java, built step by step in
+    PostgreSQL and PostGIS from Python: daily rainfall rasters and paddy fields
+    in one database, a drought index per kabupaten/kota, trigger, exit and
+    payout, a back-test since 1981, basis risk against reported crop damage,
+    and payouts served as a web map.
+  tools: [PostGIS, PostgreSQL, Python, SQL, Jupyter]
+  categories: [PostGIS, Python, Climate, Agriculture]
+  level: Intermediate
+  languages: "English, Bahasa Indonesia"
+  # time: left out until the maintainer gives an estimate for a first run.
+  maintainer: "Benny Istanto"
+  path: https://osgeo.id/postgis-crop-insurance/en/
+  repo: https://github.com/osgeoid/postgis-crop-insurance
+  status: "Published"
+  lang: en
