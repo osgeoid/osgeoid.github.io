@@ -6,7 +6,7 @@ listing:
   - id: home-tutorials
     contents: learn/tutorials-list.yml
     template: ../assets/listing/tutorial-card.ejs
-    max-items: 3
+    max-items: 4
   - id: home-news
     contents: posts
     type: grid

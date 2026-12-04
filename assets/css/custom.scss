@@ -847,6 +847,13 @@ main.content.column-page > :not(.hero-banner):not(.page-header):not(.section-blo
   gap: 1.5rem;
 }
 
+/* Exactly four cards: two rows of two, not three and one. */
+@media (min-width: 992px) {
+  .tutorial-grid:has(> .tutorial-card:nth-child(4):last-child) {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
 .tutorial-card {
   display: flex;
   flex-direction: column;

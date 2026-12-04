@@ -1,0 +1,29 @@
+---
+title: "Satu Baris, Satu Peta"
+pagetitle: "Satu Baris, Satu Peta"
+description: "Tutorial ini punya situs sendiri di osgeo.id/gdal-oneliners/id/."
+search: false
+# Tutorial ini adalah situs proyek GitHub Pages tersendiri, dibangun dari
+# osgeoid/gdal-oneliners. Halaman ini hanya meneruskan
+# osgeo.id/id/gdal-oneliners/ ke sana. Pasangannya adalah
+# en/gdal-oneliners/index.qmd di jalur yang sama (dipasangkan oleh
+# assets/i18n.lua).
+include-in-header:
+  - text: |
+      <meta http-equiv="refresh" content="0; url=https://osgeo.id/gdal-oneliners/id/">
+      <link rel="canonical" href="https://osgeo.id/gdal-oneliners/id/">
+      <meta name="robots" content="noindex">
+---
+
+::: {.page-header}
+# Satu Baris, Satu Peta
+Tutorial ini punya situs sendiri.
+:::
+
+::: {.section-block}
+::: {.content-container}
+
+Sedang membuka tutorial. Jika tidak terjadi apa-apa, buka [osgeo.id/gdal-oneliners/id/](https://osgeo.id/gdal-oneliners/id/).
+
+:::
+:::

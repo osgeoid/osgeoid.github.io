@@ -55,3 +55,21 @@
   repo: https://github.com/osgeoid/traveling-salesman-problem
   status: "Terbit"
   lang: id
+
+- title: "Satu Baris, Satu Peta"
+  description: >
+    Buat peta dengan GDAL dan OGR dari baris perintah, dengan satu baris jika
+    GDAL memungkinkan: lintasan badai, relief Jawa yang digambar dengan garis,
+    langit malam, waktu berjalan ke tempat aman saat tsunami, dan lembar peta
+    yang lengkap untuk dicetak. Tutorial ini dimulai dengan satu perintah dan
+    satu file, dan berisi 166 kasus sehari-hari untuk data raster dan vektor.
+  tools: [GDAL, OGR, PROJ, SpatiaLite, SQL, Jupyter]
+  categories: [GDAL, SQL, Kartografi]
+  level: Pemula sampai Menengah
+  languages: "Inggris, Bahasa Indonesia"
+  # time: dikosongkan sampai pengelola memberi perkiraan waktu.
+  maintainer: "Benny Istanto"
+  path: https://osgeo.id/gdal-oneliners/id/
+  repo: https://github.com/osgeoid/gdal-oneliners
+  status: "Terbit"
+  lang: id

@@ -1,0 +1,28 @@
+---
+title: "One Line, One Map"
+pagetitle: "One Line, One Map"
+description: "This tutorial has its own site at osgeo.id/gdal-oneliners/en/."
+search: false
+# The tutorial is its own GitHub Pages project site, built from
+# osgeoid/gdal-oneliners. This page only forwards
+# osgeo.id/en/gdal-oneliners/ there. Its counterpart is the
+# mirrored id/gdal-oneliners/index.qmd (paired by assets/i18n.lua).
+include-in-header:
+  - text: |
+      <meta http-equiv="refresh" content="0; url=https://osgeo.id/gdal-oneliners/en/">
+      <link rel="canonical" href="https://osgeo.id/gdal-oneliners/en/">
+      <meta name="robots" content="noindex">
+---
+
+::: {.page-header}
+# One Line, One Map
+This tutorial has its own site.
+:::
+
+::: {.section-block}
+::: {.content-container}
+
+Taking you to the tutorial. If nothing happens, open [osgeo.id/gdal-oneliners/en/](https://osgeo.id/gdal-oneliners/en/).
+
+:::
+:::
