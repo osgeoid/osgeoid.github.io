@@ -37,7 +37,7 @@
   status: "Published"
   lang: en
 
-- title: "The Traveling Salesman Problem"
+- title: "Traveling Salesman Problem"
   description: >
     Find the best loop through fifteen cafes in Bandung with one SQL query,
     solve it again on real streets with pgRouting and GRASS, and measure how
