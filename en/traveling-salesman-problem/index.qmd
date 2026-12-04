@@ -1,0 +1,28 @@
+---
+title: "The Traveling Salesman Problem"
+pagetitle: "The Traveling Salesman Problem"
+description: "This tutorial has its own site at osgeo.id/traveling-salesman-problem/en/."
+search: false
+# The tutorial is its own GitHub Pages project site, built from
+# osgeoid/traveling-salesman-problem. This page only forwards
+# osgeo.id/en/traveling-salesman-problem/ there. Its counterpart is the
+# mirrored id/traveling-salesman-problem/index.qmd (paired by assets/i18n.lua).
+include-in-header:
+  - text: |
+      <meta http-equiv="refresh" content="0; url=https://osgeo.id/traveling-salesman-problem/en/">
+      <link rel="canonical" href="https://osgeo.id/traveling-salesman-problem/en/">
+      <meta name="robots" content="noindex">
+---
+
+::: {.page-header}
+# The Traveling Salesman Problem
+This tutorial has its own site.
+:::
+
+::: {.section-block}
+::: {.content-container}
+
+Taking you to the tutorial. If nothing happens, open [osgeo.id/traveling-salesman-problem/en/](https://osgeo.id/traveling-salesman-problem/en/).
+
+:::
+:::

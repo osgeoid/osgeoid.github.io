@@ -38,3 +38,20 @@
   repo: https://github.com/osgeoid/postgis-crop-insurance
   status: "Terbit"
   lang: id
+
+- title: "Traveling Salesman Problem"
+  description: >
+    Temukan putaran terbaik melalui lima belas kafe di Bandung dengan satu kueri
+    SQL, selesaikan lagi di jalan sebenarnya dengan pgRouting dan GRASS, lalu
+    ukur seberapa baik setiap jawabannya. Bab terakhir merencanakan satu hari
+    kerja seorang teknisi yang mengunjungi dua puluh puskesmas.
+  tools: [PostGIS, pgRouting, GRASS, Python, SQL, Jupyter]
+  categories: [PostGIS, GRASS, Python, Analisis rute]
+  level: Menengah
+  languages: "Inggris, Bahasa Indonesia"
+  # time: dikosongkan sampai pengelola memberi perkiraan waktu.
+  maintainer: "Benny Istanto"
+  path: https://osgeo.id/traveling-salesman-problem/id/
+  repo: https://github.com/osgeoid/traveling-salesman-problem
+  status: "Terbit"
+  lang: id

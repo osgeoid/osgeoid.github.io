@@ -1,0 +1,29 @@
+---
+title: "Traveling Salesman Problem"
+pagetitle: "Traveling Salesman Problem"
+description: "Tutorial ini punya situs sendiri di osgeo.id/traveling-salesman-problem/id/."
+search: false
+# Tutorial ini adalah situs proyek GitHub Pages tersendiri, dibangun dari
+# osgeoid/traveling-salesman-problem. Halaman ini hanya meneruskan
+# osgeo.id/id/traveling-salesman-problem/ ke sana. Pasangannya adalah
+# en/traveling-salesman-problem/index.qmd di jalur yang sama (dipasangkan oleh
+# assets/i18n.lua).
+include-in-header:
+  - text: |
+      <meta http-equiv="refresh" content="0; url=https://osgeo.id/traveling-salesman-problem/id/">
+      <link rel="canonical" href="https://osgeo.id/traveling-salesman-problem/id/">
+      <meta name="robots" content="noindex">
+---
+
+::: {.page-header}
+# Traveling Salesman Problem
+Tutorial ini punya situs sendiri.
+:::
+
+::: {.section-block}
+::: {.content-container}
+
+Sedang membuka tutorial. Jika tidak terjadi apa-apa, buka [osgeo.id/traveling-salesman-problem/id/](https://osgeo.id/traveling-salesman-problem/id/).
+
+:::
+:::

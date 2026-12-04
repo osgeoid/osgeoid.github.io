@@ -36,3 +36,20 @@
   repo: https://github.com/osgeoid/postgis-crop-insurance
   status: "Published"
   lang: en
+
+- title: "The Traveling Salesman Problem"
+  description: >
+    Find the best loop through fifteen cafes in Bandung with one SQL query,
+    solve it again on real streets with pgRouting and GRASS, and measure how
+    good each answer is. The last chapter plans a working day for a technician
+    who visits twenty puskesmas (community health centres).
+  tools: [PostGIS, pgRouting, GRASS, Python, SQL, Jupyter]
+  categories: [PostGIS, GRASS, Python, Routing]
+  level: Intermediate
+  languages: "English, Bahasa Indonesia"
+  # time: left out until the maintainer gives an estimate for a first run.
+  maintainer: "Benny Istanto"
+  path: https://osgeo.id/traveling-salesman-problem/en/
+  repo: https://github.com/osgeoid/traveling-salesman-problem
+  status: "Published"
+  lang: en

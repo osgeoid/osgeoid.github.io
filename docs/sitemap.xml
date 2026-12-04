@@ -1,40 +1,44 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://osgeo.id/id/pygrass-climate-analysis/index.html</loc>
-    <lastmod>2026-11-30T04:13:42.564Z</lastmod>
+    <loc>https://osgeo.id/id/traveling-salesman-problem/index.html</loc>
+    <lastmod>2026-12-04T10:09:17.093Z</lastmod>
   </url>
   <url>
-    <loc>https://osgeo.id/id/posts/2026-10-24-workshop-mergin-maps/index.html</loc>
-    <lastmod>2026-11-30T07:09:32.622Z</lastmod>
+    <loc>https://osgeo.id/id/privacy.html</loc>
+    <lastmod>2026-11-30T06:50:28.595Z</lastmod>
   </url>
   <url>
-    <loc>https://osgeo.id/id/posts/2026-09-04-kontribusi-situs/index.html</loc>
+    <loc>https://osgeo.id/id/posts/2026-10-24-foss4g-2026-hiroshima/index.html</loc>
     <lastmod>2026-11-30T07:09:32.606Z</lastmod>
   </url>
   <url>
-    <loc>https://osgeo.id/id/osgeo.html</loc>
+    <loc>https://osgeo.id/id/postgis-crop-insurance/index.html</loc>
+    <lastmod>2026-12-02T06:03:19.409Z</lastmod>
+  </url>
+  <url>
+    <loc>https://osgeo.id/id/learn/tutorials.html</loc>
+    <lastmod>2026-12-02T11:33:16.256Z</lastmod>
+  </url>
+  <url>
+    <loc>https://osgeo.id/id/learn/contribute.html</loc>
+    <lastmod>2026-12-02T11:48:58.867Z</lastmod>
+  </url>
+  <url>
+    <loc>https://osgeo.id/id/events.html</loc>
     <lastmod>2026-11-30T06:44:34.185Z</lastmod>
   </url>
   <url>
-    <loc>https://osgeo.id/id/learn/software.html</loc>
-    <lastmod>2026-11-30T06:53:57.228Z</lastmod>
-  </url>
-  <url>
-    <loc>https://osgeo.id/id/index.html</loc>
+    <loc>https://osgeo.id/id/blog.html</loc>
     <lastmod>2026-11-30T06:44:34.181Z</lastmod>
   </url>
   <url>
-    <loc>https://osgeo.id/id/community.html</loc>
-    <lastmod>2026-11-30T06:44:34.183Z</lastmod>
-  </url>
-  <url>
-    <loc>https://osgeo.id/id/about/osgeoid.html</loc>
+    <loc>https://osgeo.id/id/about/contact.html</loc>
     <lastmod>2026-11-30T07:20:02.039Z</lastmod>
   </url>
   <url>
-    <loc>https://osgeo.id/id/about/brand.html</loc>
-    <lastmod>2026-11-30T06:50:28.595Z</lastmod>
+    <loc>https://osgeo.id/en/traveling-salesman-problem/index.html</loc>
+    <lastmod>2026-12-04T10:09:16.755Z</lastmod>
   </url>
   <url>
     <loc>https://osgeo.id/en/privacy.html</loc>
@@ -109,35 +113,39 @@
     <lastmod>2026-11-30T04:13:42.364Z</lastmod>
   </url>
   <url>
-    <loc>https://osgeo.id/id/about/contact.html</loc>
+    <loc>https://osgeo.id/id/about/brand.html</loc>
+    <lastmod>2026-11-30T06:50:28.595Z</lastmod>
+  </url>
+  <url>
+    <loc>https://osgeo.id/id/about/osgeoid.html</loc>
     <lastmod>2026-11-30T07:20:02.039Z</lastmod>
   </url>
   <url>
-    <loc>https://osgeo.id/id/blog.html</loc>
+    <loc>https://osgeo.id/id/community.html</loc>
+    <lastmod>2026-11-30T06:44:34.183Z</lastmod>
+  </url>
+  <url>
+    <loc>https://osgeo.id/id/index.html</loc>
     <lastmod>2026-11-30T06:44:34.181Z</lastmod>
   </url>
   <url>
-    <loc>https://osgeo.id/id/events.html</loc>
+    <loc>https://osgeo.id/id/learn/software.html</loc>
+    <lastmod>2026-11-30T06:53:57.228Z</lastmod>
+  </url>
+  <url>
+    <loc>https://osgeo.id/id/osgeo.html</loc>
     <lastmod>2026-11-30T06:44:34.185Z</lastmod>
   </url>
   <url>
-    <loc>https://osgeo.id/id/learn/contribute.html</loc>
-    <lastmod>2026-12-02T11:48:58.867Z</lastmod>
-  </url>
-  <url>
-    <loc>https://osgeo.id/id/learn/tutorials.html</loc>
-    <lastmod>2026-12-02T11:33:16.256Z</lastmod>
-  </url>
-  <url>
-    <loc>https://osgeo.id/id/postgis-crop-insurance/index.html</loc>
-    <lastmod>2026-12-02T06:03:19.409Z</lastmod>
-  </url>
-  <url>
-    <loc>https://osgeo.id/id/posts/2026-10-24-foss4g-2026-hiroshima/index.html</loc>
+    <loc>https://osgeo.id/id/posts/2026-09-04-kontribusi-situs/index.html</loc>
     <lastmod>2026-11-30T07:09:32.606Z</lastmod>
   </url>
   <url>
-    <loc>https://osgeo.id/id/privacy.html</loc>
-    <lastmod>2026-11-30T06:50:28.595Z</lastmod>
+    <loc>https://osgeo.id/id/posts/2026-10-24-workshop-mergin-maps/index.html</loc>
+    <lastmod>2026-11-30T07:09:32.622Z</lastmod>
+  </url>
+  <url>
+    <loc>https://osgeo.id/id/pygrass-climate-analysis/index.html</loc>
+    <lastmod>2026-11-30T04:13:42.564Z</lastmod>
   </url>
 </urlset>
