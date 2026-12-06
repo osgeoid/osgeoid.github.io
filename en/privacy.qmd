@@ -1,57 +1,70 @@
 ---
 title: "Privacy"
 pagetitle: "Privacy"
-description: "What osgeo.id collects, the one third-party service it uses, and how to say no."
+description: "What osgeo.id and its tutorials collect, the third-party services involved, and how to say no."
 ---
 
-<!-- Facts on this page were checked against the rendered site on 2026-11-30:
-     the only third-party script is Google Analytics, held back by the consent
-     banner (assets/html/consent.html), which adds the script only after
-     "Allow"; this site sets no cookies of its own, and its browser-storage
-     keys are osgeoid-analytics-consent (consent.html) and
-     osgeoid-lang-hint-dismissed (assets/html/lang-switcher.html).
-     Re-check after adding any embed, form or external script. -->
+<!-- Facts on this page were checked on 2026-12-06 against the rendered main
+     site and the live pages of the template and the four tutorials
+     (tutorial-template, pygrass-climate-analysis, postgis-crop-insurance,
+     traveling-salesman-problem, gdal-oneliners):
+     - Google Analytics is held back by the consent banner (assets/js/consent.js,
+       loaded by the main site and every tutorial), which adds the script only
+       after "Allow";
+     - the main site loads nothing from other hosts; some tutorial pages made
+       from notebooks load jquery 3.5.1 and requirejs 2.3.6 from
+       cdn.jsdelivr.net, added by Quarto for some notebook output (found in
+       the template, pygrass, postgis and traveling-salesman-problem;
+       gdal-oneliners loads nothing from other hosts);
+     - no site sets cookies of its own; the browser-storage keys are
+       osgeoid-analytics-consent (consent.js) and osgeoid-lang-hint-dismissed
+       (assets/html/lang-switcher.html, and the same file in each tutorial).
+     Re-check after adding any embed, form or external script, here or in a
+     tutorial. -->
 
 ::: {.page-header}
 # Privacy
-What this site collects, and who else is involved.
+What osgeo.id and its tutorials collect, and who else is involved.
 :::
 
 ::: {.section-block}
 ::: {.content-container}
 
-The short version: OSGeo Indonesia keeps no database of visitors, sells nothing and has no mailing list of its own on this site. The only third-party service is Google Analytics, and it stays off until you agree to it.
+The short version: OSGeo Indonesia keeps no database of visitors, sells nothing and has no mailing list of its own on this site. The main third-party service is Google Analytics, and it stays off until you agree to it.
 
-*Last reviewed 30 November 2026.*
+This page covers the main site and every tutorial published under osgeo.id, such as [osgeo.id/traveling-salesman-problem](https://osgeo.id/traveling-salesman-problem/). They share one consent banner and one choice.
+
+*Last reviewed 6 December 2026.*
 
 ## What we collect directly
 
-Nothing. This site has no forms, no accounts and no comments. If you write to us on the mailing list, Telegram or GitHub, that message is held by that service under its own terms, and you can see who reads it there.
+Nothing. The main site and the tutorials have no forms, no accounts and no comments. If you write to us on the mailing list, Telegram or GitHub, that message is held by that service under its own terms, and you can see who reads it there.
 
 ## Google Analytics, only if you agree
 
-We use [Google Analytics 4](https://policies.google.com/privacy) to count visits and see which pages get read, so we know which tutorials and events are useful.
+We use [Google Analytics 4](https://policies.google.com/privacy) to count visits and see which pages get read, on the main site and in the tutorials, so we know which tutorials and events are useful. Each visit is labelled with the site it belongs to (the main site or the tutorial's name), so we can see totals per tutorial.
 
-On your first visit a banner asks whether to allow it. Until you accept, the Analytics script is not loaded at all: your browser sends nothing to Google. If you accept, Google sets its own cookies and receives your IP address and the pages you visit, as described in [how Google uses information from sites that use its services](https://policies.google.com/technologies/partner-sites).
+On your first visit a banner asks whether to allow it. Your answer applies to the main site and all the tutorials, because they are all on osgeo.id and share your browser's storage for it. Until you accept, the Analytics script is not loaded at all: your browser sends nothing to Google. If you accept, Google sets its own cookies and receives your IP address and the pages you visit, as described in [how Google uses information from sites that use its services](https://policies.google.com/technologies/partner-sites).
 
-You can change your choice at any time with **Cookie settings** at the bottom of every page. Withdrawing it turns Analytics off and deletes Google's cookies for this site.
+You can change your choice at any time with **Cookie settings** at the bottom of every page. Withdrawing it turns Analytics off and deletes Google's cookies for osgeo.id, including the tutorials.
 
 ## Cookies and browser storage
 
 | Name | Set by | What it does |
 |---|---|---|
 | Google Analytics cookies | Google, only after you accept | Count visits and tell one visit from another ([how Google uses cookies](https://policies.google.com/technologies/cookies)) |
-| `osgeoid-analytics-consent` (browser storage) | this site | Remembers whether you allowed Analytics. Stays in your browser. |
-| `osgeoid-lang-hint-dismissed` (browser storage) | this site | Remembers that you closed the "Baca dalam Bahasa Indonesia" hint. Stays in your browser. |
+| `osgeoid-analytics-consent` (browser storage) | osgeo.id | Remembers whether you allowed Analytics, for the main site and the tutorials. Stays in your browser. |
+| `osgeoid-lang-hint-dismissed` (browser storage) | osgeo.id | Remembers that you closed the "Baca dalam Bahasa Indonesia" hint. Stays in your browser. |
 
-This site sets no cookies of its own.
+Neither the main site nor the tutorials set cookies of their own.
 
 Blocking or clearing cookies will not break anything here, and every page is readable with JavaScript turned off.
 
 ## Everything else
 
-- **Hosting.** The site is published with [GitHub Pages](https://docs.github.com/en/pages), so GitHub serves every request and logs it the way any web server does.
-- **Fonts, images and code** are served from osgeo.id itself, not from font or script CDNs.
+- **Hosting.** The site and the tutorials are published with [GitHub Pages](https://docs.github.com/en/pages), so GitHub serves every request and logs it the way any web server does.
+- **Fonts, images and code** on the main site are served from osgeo.id itself, not from font or script CDNs.
+- **Some tutorial pages made from notebooks** also load two small code libraries, jQuery and RequireJS, from the [jsDelivr](https://www.jsdelivr.com/) network, which Quarto adds for some kinds of notebook output. Your browser fetches them without asking, so jsDelivr receives your IP address the way any web server does, under its own [privacy policy](https://www.jsdelivr.com/terms/privacy-policy).
 - **Links** to other sites are just links. Nothing loads from them until you click.
 - **Language.** Opening `osgeo.id/` sends you to the Indonesian or English pages using your browser's language setting, worked out in your browser. Your location is not looked up.
 

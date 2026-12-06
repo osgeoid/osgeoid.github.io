@@ -14,6 +14,8 @@ project:
     - assets/fonts/
     - assets/brand/
     - assets/symbols/
+    # Served at osgeo.id/assets/js/consent.js and loaded by every tutorial: keep the path.
+    - assets/js/
 
 # English pages live under en/, Indonesian pages under id/, at mirrored paths
 # (each folder's _metadata.yml sets lang). The root index.qmd only sends
@@ -30,8 +32,9 @@ website:
   title: "OSGeo Indonesia"
   site-url: https://osgeo.id/
   favicon: assets/brand/osgeoid-emblem-circle.png
-  # Google Analytics 4 (G-GB1EXR5QLQ) is not set here: assets/html/consent.html
-  # loads it only after the visitor agrees in its bilingual banner. Quarto's
+  # Google Analytics 4 (G-GB1EXR5QLQ) is not set here: assets/js/consent.js (included through
+  # assets/html/consent.html, and also loaded by every tutorial) loads it only after the visitor
+  # agrees in its bilingual banner. Quarto's
   # google-analytics option would load gtag.js before the visitor chooses.
   search:
     location: navbar

@@ -231,70 +231,8 @@ h1, h2, h3, h4, h5, h6,
   cursor: pointer;
 }
 
-/* Analytics consent banner (assets/html/consent.html). Allow and decline
-   are the same size and weight, so neither choice is pushed. */
-.consent-banner {
-  position: fixed;
-  right: 1rem;
-  bottom: 1rem;
-  z-index: 1080;
-  max-width: 26rem;
-  background: #ffffff;
-  color: $osgeo-dark;
-  border: 1px solid #cfe7d3;
-  border-top: 4px solid $osgeo-green;
-  border-radius: 6px;
-  box-shadow: 0 6px 24px rgba(0, 58, 64, 0.18);
-  padding: 1rem 1.1rem;
-  font-size: 0.92rem;
-}
-
-.consent-banner .consent-text {
-  margin: 0 0 0.8rem;
-}
-
-.consent-actions {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 0.5rem 0.75rem;
-}
-
-.consent-actions button {
-  font: inherit;
-  font-weight: 700;
-  padding: 0.4rem 1rem;
-  border-radius: 4px;
-  border: 2px solid $osgeo-dark;
-  cursor: pointer;
-}
-
-.consent-allow {
-  background: $osgeo-green;
-  color: $osgeo-dark;
-}
-
-.consent-deny {
-  background: #ffffff;
-  color: $osgeo-dark;
-}
-
-.consent-actions button:focus-visible,
-.consent-more:focus-visible {
-  outline: 3px solid $osgeo-dark;
-  outline-offset: 2px;
-}
-
-@media (max-width: 640px) {
-  .consent-banner {
-    left: 0;
-    right: 0;
-    bottom: 0;
-    max-width: none;
-    border-radius: 0;
-    padding: 1rem var(--gutter);
-  }
-}
+/* The analytics consent banner styles itself: see assets/js/consent.js, which every tutorial
+   under osgeo.id also loads. */
 
 /* ---------- Compass-point banners ----------
    Dark field, compass points touching the frame edge, OSGeo green on top

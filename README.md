@@ -33,8 +33,11 @@ assets/i18n.lua      render-time language pairing (fails the render on a broken 
 assets/listing/      card template for the tutorial listings
 assets/brand/logo/   all OSGeo Indonesia and OSGeo logos (copied from osgeoid/branding)
 assets/html/         lang-switcher.html (EN/ID toggle, language hint), events-filter.html
-                     (hides past events) and consent.html (Google Analytics, loaded
-                     only after consent; see en/privacy.qmd)
+                     (hides past events) and consent.html, which loads assets/js/consent.js
+assets/js/consent.js consent banner and Google Analytics (only after consent; see
+                     en/privacy.qmd). Every tutorial loads it from
+                     https://osgeo.id/assets/js/consent.js, so keep its path and test a
+                     change on a tutorial page too
 docs/                rendered site: GitHub Pages source
 ```
 

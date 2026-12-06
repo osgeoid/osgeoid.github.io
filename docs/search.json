@@ -4,28 +4,28 @@
     "href": "id/privacy.html#yang-kami-kumpulkan-sendiri",
     "title": "Privasi",
     "section": "Yang kami kumpulkan sendiri",
-    "text": "Yang kami kumpulkan sendiri\nTidak ada. Situs ini tidak punya formulir, akun, atau kolom komentar. Kalau Anda menulis ke kami lewat milis, Telegram, atau GitHub, pesan itu disimpan oleh layanan tersebut dengan ketentuannya sendiri, dan Anda bisa melihat siapa yang membacanya di sana."
+    "text": "Yang kami kumpulkan sendiri\nTidak ada. Situs utama dan tutorial-tutorialnya tidak punya formulir, akun, atau kolom komentar. Kalau Anda menulis ke kami lewat milis, Telegram, atau GitHub, pesan itu disimpan oleh layanan tersebut dengan ketentuannya sendiri, dan Anda bisa melihat siapa yang membacanya di sana."
   },
   {
     "objectID": "id/privacy.html#google-analytics-hanya-jika-anda-setuju",
     "href": "id/privacy.html#google-analytics-hanya-jika-anda-setuju",
     "title": "Privasi",
     "section": "Google Analytics, hanya jika Anda setuju",
-    "text": "Google Analytics, hanya jika Anda setuju\nKami memakai Google Analytics 4 untuk menghitung kunjungan dan melihat halaman mana yang dibaca, supaya kami tahu tutorial dan kegiatan mana yang berguna.\nPada kunjungan pertama, sebuah banner menanyakan apakah Anda mengizinkannya. Sebelum Anda menerima, skrip Analytics sama sekali tidak dimuat: peramban Anda tidak mengirim apa pun ke Google. Jika Anda menerima, Google memasang cookie-nya sendiri dan menerima alamat IP serta halaman yang Anda kunjungi, seperti dijelaskan dalam cara Google menggunakan informasi dari situs yang memakai layanannya.\nAnda bisa mengubah pilihan kapan saja lewat Pengaturan cookie di bagian bawah setiap halaman. Menarik izin akan mematikan Analytics dan menghapus cookie Google untuk situs ini."
+    "text": "Google Analytics, hanya jika Anda setuju\nKami memakai Google Analytics 4 untuk menghitung kunjungan dan melihat halaman mana yang dibaca, di situs utama dan di tutorial, supaya kami tahu tutorial dan kegiatan mana yang berguna. Setiap kunjungan diberi label situs asalnya (situs utama atau nama tutorialnya), sehingga kami bisa melihat totalnya per tutorial.\nPada kunjungan pertama, sebuah banner menanyakan apakah Anda mengizinkannya. Jawaban Anda berlaku untuk situs utama dan semua tutorial, karena semuanya berada di osgeo.id dan memakai penyimpanan peramban yang sama untuk pilihan itu. Sebelum Anda menerima, skrip Analytics sama sekali tidak dimuat: peramban Anda tidak mengirim apa pun ke Google. Jika Anda menerima, Google memasang cookie-nya sendiri dan menerima alamat IP serta halaman yang Anda kunjungi, seperti dijelaskan dalam cara Google menggunakan informasi dari situs yang memakai layanannya.\nAnda bisa mengubah pilihan kapan saja lewat Pengaturan cookie di bagian bawah setiap halaman. Menarik izin akan mematikan Analytics dan menghapus cookie Google untuk osgeo.id, termasuk tutorial-tutorialnya."
   },
   {
     "objectID": "id/privacy.html#cookie-dan-penyimpanan-peramban",
     "href": "id/privacy.html#cookie-dan-penyimpanan-peramban",
     "title": "Privasi",
     "section": "Cookie dan penyimpanan peramban",
-    "text": "Cookie dan penyimpanan peramban\n\n\n\nNama\nDipasang oleh\nFungsinya\n\n\n\n\nCookie Google Analytics\nGoogle, hanya setelah Anda menerima\nMenghitung kunjungan dan membedakan satu kunjungan dari yang lain (cara Google memakai cookie)\n\n\nosgeoid-analytics-consent (penyimpanan peramban)\nsitus ini\nMengingat apakah Anda mengizinkan Analytics. Tetap di peramban Anda.\n\n\nosgeoid-lang-hint-dismissed (penyimpanan peramban)\nsitus ini\nMengingat bahwa Anda menutup petunjuk “Baca dalam Bahasa Indonesia”. Tetap di peramban Anda.\n\n\n\nSitus ini tidak memasang cookie sendiri.\nMemblokir atau menghapus cookie tidak merusak apa pun di sini, dan setiap halaman tetap bisa dibaca tanpa JavaScript."
+    "text": "Cookie dan penyimpanan peramban\n\n\n\nNama\nDipasang oleh\nFungsinya\n\n\n\n\nCookie Google Analytics\nGoogle, hanya setelah Anda menerima\nMenghitung kunjungan dan membedakan satu kunjungan dari yang lain (cara Google memakai cookie)\n\n\nosgeoid-analytics-consent (penyimpanan peramban)\nosgeo.id\nMengingat apakah Anda mengizinkan Analytics, untuk situs utama dan tutorial-tutorialnya. Tetap di peramban Anda.\n\n\nosgeoid-lang-hint-dismissed (penyimpanan peramban)\nosgeo.id\nMengingat bahwa Anda menutup petunjuk “Baca dalam Bahasa Indonesia”. Tetap di peramban Anda.\n\n\n\nSitus utama maupun tutorial-tutorialnya tidak memasang cookie sendiri.\nMemblokir atau menghapus cookie tidak merusak apa pun di sini, dan setiap halaman tetap bisa dibaca tanpa JavaScript."
   },
   {
     "objectID": "id/privacy.html#hal-lainnya",
     "href": "id/privacy.html#hal-lainnya",
     "title": "Privasi",
     "section": "Hal lainnya",
-    "text": "Hal lainnya\n\nHosting. Situs ini diterbitkan dengan GitHub Pages, jadi GitHub melayani setiap permintaan dan mencatatnya seperti server web pada umumnya.\nFont, gambar, dan kode disajikan dari osgeo.id sendiri, bukan dari CDN font atau skrip.\nTautan ke situs lain hanyalah tautan. Tidak ada yang dimuat dari sana sampai Anda mengekliknya.\nBahasa. Membuka osgeo.id/ mengarahkan Anda ke halaman berbahasa Indonesia atau Inggris berdasarkan pengaturan bahasa peramban, dan diproses langsung di peramban Anda. Lokasi Anda tidak dilacak."
+    "text": "Hal lainnya\n\nHosting. Situs ini dan tutorial-tutorialnya diterbitkan dengan GitHub Pages, jadi GitHub melayani setiap permintaan dan mencatatnya seperti server web pada umumnya.\nFont, gambar, dan kode di situs utama disajikan dari osgeo.id sendiri, bukan dari CDN font atau skrip.\nSebagian halaman tutorial yang dibuat dari notebook juga memuat dua pustaka kode kecil, jQuery dan RequireJS, dari jaringan jsDelivr, yang ditambahkan Quarto untuk sebagian jenis keluaran notebook. Peramban Anda mengambilnya tanpa bertanya, sehingga jsDelivr menerima alamat IP Anda seperti server web pada umumnya, sesuai kebijakan privasinya.\nTautan ke situs lain hanyalah tautan. Tidak ada yang dimuat dari sana sampai Anda mengekliknya.\nBahasa. Membuka osgeo.id/ mengarahkan Anda ke halaman berbahasa Indonesia atau Inggris berdasarkan pengaturan bahasa peramban, dan diproses langsung di peramban Anda. Lokasi Anda tidak dilacak."
   },
   {
     "objectID": "id/privacy.html#menolak-di-semua-situs",
@@ -739,28 +739,28 @@
     "href": "en/privacy.html#what-we-collect-directly",
     "title": "Privacy",
     "section": "What we collect directly",
-    "text": "What we collect directly\nNothing. This site has no forms, no accounts and no comments. If you write to us on the mailing list, Telegram or GitHub, that message is held by that service under its own terms, and you can see who reads it there."
+    "text": "What we collect directly\nNothing. The main site and the tutorials have no forms, no accounts and no comments. If you write to us on the mailing list, Telegram or GitHub, that message is held by that service under its own terms, and you can see who reads it there."
   },
   {
     "objectID": "en/privacy.html#google-analytics-only-if-you-agree",
     "href": "en/privacy.html#google-analytics-only-if-you-agree",
     "title": "Privacy",
     "section": "Google Analytics, only if you agree",
-    "text": "Google Analytics, only if you agree\nWe use Google Analytics 4 to count visits and see which pages get read, so we know which tutorials and events are useful.\nOn your first visit a banner asks whether to allow it. Until you accept, the Analytics script is not loaded at all: your browser sends nothing to Google. If you accept, Google sets its own cookies and receives your IP address and the pages you visit, as described in how Google uses information from sites that use its services.\nYou can change your choice at any time with Cookie settings at the bottom of every page. Withdrawing it turns Analytics off and deletes Google’s cookies for this site."
+    "text": "Google Analytics, only if you agree\nWe use Google Analytics 4 to count visits and see which pages get read, on the main site and in the tutorials, so we know which tutorials and events are useful. Each visit is labelled with the site it belongs to (the main site or the tutorial’s name), so we can see totals per tutorial.\nOn your first visit a banner asks whether to allow it. Your answer applies to the main site and all the tutorials, because they are all on osgeo.id and share your browser’s storage for it. Until you accept, the Analytics script is not loaded at all: your browser sends nothing to Google. If you accept, Google sets its own cookies and receives your IP address and the pages you visit, as described in how Google uses information from sites that use its services.\nYou can change your choice at any time with Cookie settings at the bottom of every page. Withdrawing it turns Analytics off and deletes Google’s cookies for osgeo.id, including the tutorials."
   },
   {
     "objectID": "en/privacy.html#cookies-and-browser-storage",
     "href": "en/privacy.html#cookies-and-browser-storage",
     "title": "Privacy",
     "section": "Cookies and browser storage",
-    "text": "Cookies and browser storage\n\n\n\nName\nSet by\nWhat it does\n\n\n\n\nGoogle Analytics cookies\nGoogle, only after you accept\nCount visits and tell one visit from another (how Google uses cookies)\n\n\nosgeoid-analytics-consent (browser storage)\nthis site\nRemembers whether you allowed Analytics. Stays in your browser.\n\n\nosgeoid-lang-hint-dismissed (browser storage)\nthis site\nRemembers that you closed the “Baca dalam Bahasa Indonesia” hint. Stays in your browser.\n\n\n\nThis site sets no cookies of its own.\nBlocking or clearing cookies will not break anything here, and every page is readable with JavaScript turned off."
+    "text": "Cookies and browser storage\n\n\n\nName\nSet by\nWhat it does\n\n\n\n\nGoogle Analytics cookies\nGoogle, only after you accept\nCount visits and tell one visit from another (how Google uses cookies)\n\n\nosgeoid-analytics-consent (browser storage)\nosgeo.id\nRemembers whether you allowed Analytics, for the main site and the tutorials. Stays in your browser.\n\n\nosgeoid-lang-hint-dismissed (browser storage)\nosgeo.id\nRemembers that you closed the “Baca dalam Bahasa Indonesia” hint. Stays in your browser.\n\n\n\nNeither the main site nor the tutorials set cookies of their own.\nBlocking or clearing cookies will not break anything here, and every page is readable with JavaScript turned off."
   },
   {
     "objectID": "en/privacy.html#everything-else",
     "href": "en/privacy.html#everything-else",
     "title": "Privacy",
     "section": "Everything else",
-    "text": "Everything else\n\nHosting. The site is published with GitHub Pages, so GitHub serves every request and logs it the way any web server does.\nFonts, images and code are served from osgeo.id itself, not from font or script CDNs.\nLinks to other sites are just links. Nothing loads from them until you click.\nLanguage. Opening osgeo.id/ sends you to the Indonesian or English pages using your browser’s language setting, worked out in your browser. Your location is not looked up."
+    "text": "Everything else\n\nHosting. The site and the tutorials are published with GitHub Pages, so GitHub serves every request and logs it the way any web server does.\nFonts, images and code on the main site are served from osgeo.id itself, not from font or script CDNs.\nSome tutorial pages made from notebooks also load two small code libraries, jQuery and RequireJS, from the jsDelivr network, which Quarto adds for some kinds of notebook output. Your browser fetches them without asking, so jsDelivr receives your IP address the way any web server does, under its own privacy policy.\nLinks to other sites are just links. Nothing loads from them until you click.\nLanguage. Opening osgeo.id/ sends you to the Indonesian or English pages using your browser’s language setting, worked out in your browser. Your location is not looked up."
   },
   {
     "objectID": "en/privacy.html#opting-out-everywhere",

@@ -6,7 +6,7 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
-<meta name="description" content="What osgeo.id collects, the one third-party service it uses, and how to say no.">
+<meta name="description" content="What osgeo.id and its tutorials collect, the third-party services involved, and how to say no.">
 
 <title>Privacy – OSGeo Indonesia</title>
 <style>
@@ -49,7 +49,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-901d257a311f18365e6d72d31f18cac0.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-6be257f96fec94499f63a33aeb762a95.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -329,30 +329,41 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<!-- Facts on this page were checked against the rendered site on 2026-11-30:
-     the only third-party script is Google Analytics, held back by the consent
-     banner (assets/html/consent.html), which adds the script only after
-     "Allow"; this site sets no cookies of its own, and its browser-storage
-     keys are osgeoid-analytics-consent (consent.html) and
-     osgeoid-lang-hint-dismissed (assets/html/lang-switcher.html).
-     Re-check after adding any embed, form or external script. -->
+<!-- Facts on this page were checked on 2026-12-06 against the rendered main
+     site and the live pages of the template and the four tutorials
+     (tutorial-template, pygrass-climate-analysis, postgis-crop-insurance,
+     traveling-salesman-problem, gdal-oneliners):
+     - Google Analytics is held back by the consent banner (assets/js/consent.js,
+       loaded by the main site and every tutorial), which adds the script only
+       after "Allow";
+     - the main site loads nothing from other hosts; some tutorial pages made
+       from notebooks load jquery 3.5.1 and requirejs 2.3.6 from
+       cdn.jsdelivr.net, added by Quarto for some notebook output (found in
+       the template, pygrass, postgis and traveling-salesman-problem;
+       gdal-oneliners loads nothing from other hosts);
+     - no site sets cookies of its own; the browser-storage keys are
+       osgeoid-analytics-consent (consent.js) and osgeoid-lang-hint-dismissed
+       (assets/html/lang-switcher.html, and the same file in each tutorial).
+     Re-check after adding any embed, form or external script, here or in a
+     tutorial. -->
 <section id="privacy" class="level1 page-header">
 <h1>Privacy</h1>
-<p>What this site collects, and who else is involved.</p>
+<p>What osgeo.id and its tutorials collect, and who else is involved.</p>
 </section>
 <div class="section-block">
 <div class="content-container">
-<p>The short version: OSGeo Indonesia keeps no database of visitors, sells nothing and has no mailing list of its own on this site. The only third-party service is Google Analytics, and it stays off until you agree to it.</p>
-<p><em>Last reviewed 30 November 2026.</em></p>
+<p>The short version: OSGeo Indonesia keeps no database of visitors, sells nothing and has no mailing list of its own on this site. The main third-party service is Google Analytics, and it stays off until you agree to it.</p>
+<p>This page covers the main site and every tutorial published under osgeo.id, such as <a href="https://osgeo.id/traveling-salesman-problem/">osgeo.id/traveling-salesman-problem</a>. They share one consent banner and one choice.</p>
+<p><em>Last reviewed 6 December 2026.</em></p>
 <section id="what-we-collect-directly" class="level2">
 <h2 class="anchored" data-anchor-id="what-we-collect-directly">What we collect directly</h2>
-<p>Nothing. This site has no forms, no accounts and no comments. If you write to us on the mailing list, Telegram or GitHub, that message is held by that service under its own terms, and you can see who reads it there.</p>
+<p>Nothing. The main site and the tutorials have no forms, no accounts and no comments. If you write to us on the mailing list, Telegram or GitHub, that message is held by that service under its own terms, and you can see who reads it there.</p>
 </section>
 <section id="google-analytics-only-if-you-agree" class="level2">
 <h2 class="anchored" data-anchor-id="google-analytics-only-if-you-agree">Google Analytics, only if you agree</h2>
-<p>We use <a href="https://policies.google.com/privacy">Google Analytics 4</a> to count visits and see which pages get read, so we know which tutorials and events are useful.</p>
-<p>On your first visit a banner asks whether to allow it. Until you accept, the Analytics script is not loaded at all: your browser sends nothing to Google. If you accept, Google sets its own cookies and receives your IP address and the pages you visit, as described in <a href="https://policies.google.com/technologies/partner-sites">how Google uses information from sites that use its services</a>.</p>
-<p>You can change your choice at any time with <strong>Cookie settings</strong> at the bottom of every page. Withdrawing it turns Analytics off and deletes Google’s cookies for this site.</p>
+<p>We use <a href="https://policies.google.com/privacy">Google Analytics 4</a> to count visits and see which pages get read, on the main site and in the tutorials, so we know which tutorials and events are useful. Each visit is labelled with the site it belongs to (the main site or the tutorial’s name), so we can see totals per tutorial.</p>
+<p>On your first visit a banner asks whether to allow it. Your answer applies to the main site and all the tutorials, because they are all on osgeo.id and share your browser’s storage for it. Until you accept, the Analytics script is not loaded at all: your browser sends nothing to Google. If you accept, Google sets its own cookies and receives your IP address and the pages you visit, as described in <a href="https://policies.google.com/technologies/partner-sites">how Google uses information from sites that use its services</a>.</p>
+<p>You can change your choice at any time with <strong>Cookie settings</strong> at the bottom of every page. Withdrawing it turns Analytics off and deletes Google’s cookies for osgeo.id, including the tutorials.</p>
 </section>
 <section id="cookies-and-browser-storage" class="level2">
 <h2 class="anchored" data-anchor-id="cookies-and-browser-storage">Cookies and browser storage</h2>
@@ -372,24 +383,25 @@ ul.task-list li input[type="checkbox"] {
 </tr>
 <tr class="even">
 <td><code>osgeoid-analytics-consent</code> (browser storage)</td>
-<td>this site</td>
-<td>Remembers whether you allowed Analytics. Stays in your browser.</td>
+<td>osgeo.id</td>
+<td>Remembers whether you allowed Analytics, for the main site and the tutorials. Stays in your browser.</td>
 </tr>
 <tr class="odd">
 <td><code>osgeoid-lang-hint-dismissed</code> (browser storage)</td>
-<td>this site</td>
+<td>osgeo.id</td>
 <td>Remembers that you closed the “Baca dalam Bahasa Indonesia” hint. Stays in your browser.</td>
 </tr>
 </tbody>
 </table>
-<p>This site sets no cookies of its own.</p>
+<p>Neither the main site nor the tutorials set cookies of their own.</p>
 <p>Blocking or clearing cookies will not break anything here, and every page is readable with JavaScript turned off.</p>
 </section>
 <section id="everything-else" class="level2">
 <h2 class="anchored" data-anchor-id="everything-else">Everything else</h2>
 <ul>
-<li><strong>Hosting.</strong> The site is published with <a href="https://docs.github.com/en/pages">GitHub Pages</a>, so GitHub serves every request and logs it the way any web server does.</li>
-<li><strong>Fonts, images and code</strong> are served from osgeo.id itself, not from font or script CDNs.</li>
+<li><strong>Hosting.</strong> The site and the tutorials are published with <a href="https://docs.github.com/en/pages">GitHub Pages</a>, so GitHub serves every request and logs it the way any web server does.</li>
+<li><strong>Fonts, images and code</strong> on the main site are served from osgeo.id itself, not from font or script CDNs.</li>
+<li><strong>Some tutorial pages made from notebooks</strong> also load two small code libraries, jQuery and RequireJS, from the <a href="https://www.jsdelivr.com/">jsDelivr</a> network, which Quarto adds for some kinds of notebook output. Your browser fetches them without asking, so jsDelivr receives your IP address the way any web server does, under its own <a href="https://www.jsdelivr.com/terms/privacy-policy">privacy policy</a>.</li>
 <li><strong>Links</strong> to other sites are just links. Nothing loads from them until you click.</li>
 <li><strong>Language.</strong> Opening <code>osgeo.id/</code> sends you to the Indonesian or English pages using your browser’s language setting, worked out in your browser. Your location is not looked up.</li>
 </ul>
@@ -645,134 +657,9 @@ ul.task-list li input[type="checkbox"] {
 
 </script>
 
-<script>
-// Google Analytics 4 (G-GB1EXR5QLQ), loaded only after the visitor agrees.
-//
-// Until the visitor clicks "Allow", nothing is requested from Google: the
-// gtag.js script is only added to the page by loadAnalytics() below. The
-// choice is kept in this browser's storage under osgeoid-analytics-consent
-// ("granted" or "denied"); if storage is blocked, the banner simply asks again
-// on the next page. "Cookie settings" in the footer reopens the banner, and
-// withdrawing consent turns Analytics off and removes Google's _ga cookies.
-//
-// Why not Quarto's own options: google-analytics loads gtag.js before the
-// visitor chooses, and the cookie-consent library has no Bahasa Indonesia and
-// its default text mentions targeted ads, which this site does not have.
-//
-// What this collects and why: en/privacy.qmd and id/privacy.qmd.
-(function () {
-  var GA_ID = "G-GB1EXR5QLQ";
-  var KEY = "osgeoid-analytics-consent";
-  var isId = document.documentElement.lang === "id";
-  var T = isId ? {
-    label: "Persetujuan statistik pengunjung",
-    text: "Boleh kami menghitung kunjungan Anda? Dengan izin Anda, Google Analytics mencatat halaman yang dibaca, supaya kami tahu materi mana yang berguna. Tidak ada yang dikirim ke Google tanpa persetujuan Anda.",
-    allow: "Izinkan",
-    deny: "Tidak, terima kasih",
-    more: "Privasi",
-    href: "/id/privacy.html"
-  } : {
-    label: "Visitor statistics consent",
-    text: "May we count your visit? With your OK, Google Analytics records which pages are read, so we know what is useful. Nothing is sent to Google unless you agree.",
-    allow: "Allow",
-    deny: "No thanks",
-    more: "Privacy",
-    href: "/en/privacy.html"
-  };
-
-  function getChoice() {
-    try { return localStorage.getItem(KEY); } catch (e) { return null; }
-  }
-  function setChoice(v) {
-    try { localStorage.setItem(KEY, v); } catch (e) { /* storage blocked */ }
-  }
-
-  var loaded = false;
-  function loadAnalytics() {
-    if (loaded) return;
-    loaded = true;
-    window["ga-disable-" + GA_ID] = false;
-    window.dataLayer = window.dataLayer || [];
-    window.gtag = function () { window.dataLayer.push(arguments); };
-    window.gtag("js", new Date());
-    window.gtag("config", GA_ID);
-    var s = document.createElement("script");
-    s.async = true;
-    s.src = "https://www.googletagmanager.com/gtag/js?id=" + GA_ID;
-    document.head.appendChild(s);
-  }
-
-  function removeGaCookies() {
-    // Google's official per-property switch, then expire every _ga cookie on
-    // this host and its parent domains.
-    window["ga-disable-" + GA_ID] = true;
-    var parts = location.hostname.split(".");
-    var domains = [""];
-    for (var i = 0; i < parts.length - 1; i++) {
-      domains.push("; domain=." + parts.slice(i).join("."));
-    }
-    document.cookie.split(";").forEach(function (c) {
-      var name = c.split("=")[0].trim();
-      if (name.indexOf("_ga") !== 0) return;
-      domains.forEach(function (d) {
-        document.cookie = name + "=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/" + d;
-      });
-    });
-  }
-
-  var banner = null;
-  function showBanner() {
-    if (banner) { banner.querySelector("button").focus(); return; }
-    banner = document.createElement("div");
-    banner.className = "consent-banner";
-    banner.setAttribute("role", "region");
-    banner.setAttribute("aria-label", T.label);
-    banner.innerHTML =
-      '<p class="consent-text"></p>' +
-      '<div class="consent-actions">' +
-      '<button type="button" class="consent-allow"></button>' +
-      '<button type="button" class="consent-deny"></button>' +
-      '<a class="consent-more"></a>' +
-      '</div>';
-    banner.querySelector(".consent-text").textContent = T.text;
-    banner.querySelector(".consent-allow").textContent = T.allow;
-    banner.querySelector(".consent-deny").textContent = T.deny;
-    var more = banner.querySelector(".consent-more");
-    more.textContent = T.more;
-    more.setAttribute("href", T.href);
-    banner.querySelector(".consent-allow").addEventListener("click", function () {
-      setChoice("granted");
-      loadAnalytics();
-      close();
-    });
-    banner.querySelector(".consent-deny").addEventListener("click", function () {
-      var wasLoaded = loaded;
-      setChoice("denied");
-      removeGaCookies();
-      close();
-      // gtag.js cannot be unloaded; a reload makes sure it is gone.
-      if (wasLoaded) location.reload();
-    });
-    document.body.appendChild(banner);
-  }
-  function close() {
-    if (banner) { banner.remove(); banner = null; }
-  }
-
-  // Footer link (see page-footer in _quarto.yml). Quarto writes the footer
-  // after this script, so listen on the document rather than the link.
-  document.addEventListener("click", function (ev) {
-    var a = ev.target.closest && ev.target.closest(".consent-settings");
-    if (!a) return;
-    ev.preventDefault();
-    showBanner();
-  });
-
-  var choice = getChoice();
-  if (choice === "granted") loadAnalytics();
-  else if (choice !== "denied") showBanner();
-})();
-</script>
+<!-- Consent banner and Google Analytics, shared with every tutorial under osgeo.id: see
+     assets/js/consent.js. Tutorials load the same file from https://osgeo.id/assets/js/consent.js. -->
+<script src="../assets/js/consent.js"></script>
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
     const icon = "";

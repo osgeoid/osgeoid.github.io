@@ -6,7 +6,7 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
-<meta name="description" content="Apa yang dikumpulkan osgeo.id, satu-satunya layanan pihak ketiga yang dipakai, dan cara menolaknya.">
+<meta name="description" content="Apa yang dikumpulkan osgeo.id dan tutorial-tutorialnya, layanan pihak ketiga yang terlibat, dan cara menolaknya.">
 
 <title>Privasi – OSGeo Indonesia</title>
 <style>
@@ -49,7 +49,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-901d257a311f18365e6d72d31f18cac0.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-6be257f96fec94499f63a33aeb762a95.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -329,31 +329,43 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<!-- Fakta di halaman ini dicek terhadap situs hasil render pada 2026-11-30:
-     satu-satunya skrip pihak ketiga adalah Google Analytics, yang ditahan oleh
-     banner persetujuan (assets/html/consent.html), yang baru menambahkan
-     skripnya setelah "Izinkan" diklik; situs ini tidak memasang cookie
-     sendiri, dan kunci penyimpanan perambannya adalah
-     osgeoid-analytics-consent (consent.html) dan osgeoid-lang-hint-dismissed
-     (assets/html/lang-switcher.html). Cek ulang setiap kali menambah embed,
-     formulir, atau skrip eksternal. -->
+<!-- Fakta di halaman ini dicek pada 2026-12-06 terhadap situs utama hasil
+     render dan halaman templat serta empat tutorial yang sudah tayang
+     (tutorial-template, pygrass-climate-analysis, postgis-crop-insurance,
+     traveling-salesman-problem, gdal-oneliners):
+     - Google Analytics ditahan oleh banner persetujuan (assets/js/consent.js,
+       dimuat oleh situs utama dan setiap tutorial), yang baru menambahkan
+       skripnya setelah "Izinkan" diklik;
+     - situs utama tidak memuat apa pun dari host lain; sebagian halaman
+       tutorial yang dibuat dari notebook memuat jquery 3.5.1 dan requirejs
+       2.3.6 dari cdn.jsdelivr.net, yang ditambahkan Quarto untuk sebagian
+       jenis keluaran notebook (ditemukan di templat, pygrass, postgis, dan
+       traveling-salesman-problem; gdal-oneliners tidak memuat apa pun dari
+       host lain);
+     - tidak ada situs yang memasang cookie sendiri; kunci penyimpanan
+       perambannya adalah osgeoid-analytics-consent (consent.js) dan
+       osgeoid-lang-hint-dismissed (assets/html/lang-switcher.html, dan file
+       yang sama di setiap tutorial).
+     Cek ulang setiap kali menambah embed, formulir, atau skrip eksternal, di
+     sini maupun di tutorial. -->
 <section id="privasi" class="level1 page-header">
 <h1>Privasi</h1>
-<p>Apa yang dikumpulkan situs ini, dan siapa lagi yang terlibat.</p>
+<p>Apa yang dikumpulkan osgeo.id dan tutorial-tutorialnya, dan siapa lagi yang terlibat.</p>
 </section>
 <div class="section-block">
 <div class="content-container">
-<p>Singkatnya: OSGeo Indonesia tidak menyimpan basis data pengunjung, tidak menjual apa pun, dan tidak punya daftar surel sendiri di situs ini. Satu-satunya layanan pihak ketiga adalah Google Analytics, dan layanan itu tetap mati sampai Anda menyetujuinya.</p>
-<p><em>Terakhir ditinjau 30 November 2026.</em></p>
+<p>Singkatnya: OSGeo Indonesia tidak menyimpan basis data pengunjung, tidak menjual apa pun, dan tidak punya daftar surel sendiri di situs ini. Layanan pihak ketiga yang utama adalah Google Analytics, dan layanan itu tetap mati sampai Anda menyetujuinya.</p>
+<p>Halaman ini berlaku untuk situs utama dan setiap tutorial yang diterbitkan di osgeo.id, misalnya <a href="https://osgeo.id/traveling-salesman-problem/">osgeo.id/traveling-salesman-problem</a>. Semuanya memakai satu banner persetujuan dan satu pilihan.</p>
+<p><em>Terakhir ditinjau 6 Desember 2026.</em></p>
 <section id="yang-kami-kumpulkan-sendiri" class="level2">
 <h2 class="anchored" data-anchor-id="yang-kami-kumpulkan-sendiri">Yang kami kumpulkan sendiri</h2>
-<p>Tidak ada. Situs ini tidak punya formulir, akun, atau kolom komentar. Kalau Anda menulis ke kami lewat milis, Telegram, atau GitHub, pesan itu disimpan oleh layanan tersebut dengan ketentuannya sendiri, dan Anda bisa melihat siapa yang membacanya di sana.</p>
+<p>Tidak ada. Situs utama dan tutorial-tutorialnya tidak punya formulir, akun, atau kolom komentar. Kalau Anda menulis ke kami lewat milis, Telegram, atau GitHub, pesan itu disimpan oleh layanan tersebut dengan ketentuannya sendiri, dan Anda bisa melihat siapa yang membacanya di sana.</p>
 </section>
 <section id="google-analytics-hanya-jika-anda-setuju" class="level2">
 <h2 class="anchored" data-anchor-id="google-analytics-hanya-jika-anda-setuju">Google Analytics, hanya jika Anda setuju</h2>
-<p>Kami memakai <a href="https://policies.google.com/privacy?hl=id">Google Analytics 4</a> untuk menghitung kunjungan dan melihat halaman mana yang dibaca, supaya kami tahu tutorial dan kegiatan mana yang berguna.</p>
-<p>Pada kunjungan pertama, sebuah banner menanyakan apakah Anda mengizinkannya. Sebelum Anda menerima, skrip Analytics sama sekali tidak dimuat: peramban Anda tidak mengirim apa pun ke Google. Jika Anda menerima, Google memasang cookie-nya sendiri dan menerima alamat IP serta halaman yang Anda kunjungi, seperti dijelaskan dalam <a href="https://policies.google.com/technologies/partner-sites?hl=id">cara Google menggunakan informasi dari situs yang memakai layanannya</a>.</p>
-<p>Anda bisa mengubah pilihan kapan saja lewat <strong>Pengaturan cookie</strong> di bagian bawah setiap halaman. Menarik izin akan mematikan Analytics dan menghapus cookie Google untuk situs ini.</p>
+<p>Kami memakai <a href="https://policies.google.com/privacy?hl=id">Google Analytics 4</a> untuk menghitung kunjungan dan melihat halaman mana yang dibaca, di situs utama dan di tutorial, supaya kami tahu tutorial dan kegiatan mana yang berguna. Setiap kunjungan diberi label situs asalnya (situs utama atau nama tutorialnya), sehingga kami bisa melihat totalnya per tutorial.</p>
+<p>Pada kunjungan pertama, sebuah banner menanyakan apakah Anda mengizinkannya. Jawaban Anda berlaku untuk situs utama dan semua tutorial, karena semuanya berada di osgeo.id dan memakai penyimpanan peramban yang sama untuk pilihan itu. Sebelum Anda menerima, skrip Analytics sama sekali tidak dimuat: peramban Anda tidak mengirim apa pun ke Google. Jika Anda menerima, Google memasang cookie-nya sendiri dan menerima alamat IP serta halaman yang Anda kunjungi, seperti dijelaskan dalam <a href="https://policies.google.com/technologies/partner-sites?hl=id">cara Google menggunakan informasi dari situs yang memakai layanannya</a>.</p>
+<p>Anda bisa mengubah pilihan kapan saja lewat <strong>Pengaturan cookie</strong> di bagian bawah setiap halaman. Menarik izin akan mematikan Analytics dan menghapus cookie Google untuk osgeo.id, termasuk tutorial-tutorialnya.</p>
 </section>
 <section id="cookie-dan-penyimpanan-peramban" class="level2">
 <h2 class="anchored" data-anchor-id="cookie-dan-penyimpanan-peramban">Cookie dan penyimpanan peramban</h2>
@@ -373,24 +385,25 @@ ul.task-list li input[type="checkbox"] {
 </tr>
 <tr class="even">
 <td><code>osgeoid-analytics-consent</code> (penyimpanan peramban)</td>
-<td>situs ini</td>
-<td>Mengingat apakah Anda mengizinkan Analytics. Tetap di peramban Anda.</td>
+<td>osgeo.id</td>
+<td>Mengingat apakah Anda mengizinkan Analytics, untuk situs utama dan tutorial-tutorialnya. Tetap di peramban Anda.</td>
 </tr>
 <tr class="odd">
 <td><code>osgeoid-lang-hint-dismissed</code> (penyimpanan peramban)</td>
-<td>situs ini</td>
+<td>osgeo.id</td>
 <td>Mengingat bahwa Anda menutup petunjuk “Baca dalam Bahasa Indonesia”. Tetap di peramban Anda.</td>
 </tr>
 </tbody>
 </table>
-<p>Situs ini tidak memasang cookie sendiri.</p>
+<p>Situs utama maupun tutorial-tutorialnya tidak memasang cookie sendiri.</p>
 <p>Memblokir atau menghapus cookie tidak merusak apa pun di sini, dan setiap halaman tetap bisa dibaca tanpa JavaScript.</p>
 </section>
 <section id="hal-lainnya" class="level2">
 <h2 class="anchored" data-anchor-id="hal-lainnya">Hal lainnya</h2>
 <ul>
-<li><strong>Hosting.</strong> Situs ini diterbitkan dengan <a href="https://docs.github.com/en/pages">GitHub Pages</a>, jadi GitHub melayani setiap permintaan dan mencatatnya seperti server web pada umumnya.</li>
-<li><strong>Font, gambar, dan kode</strong> disajikan dari osgeo.id sendiri, bukan dari CDN font atau skrip.</li>
+<li><strong>Hosting.</strong> Situs ini dan tutorial-tutorialnya diterbitkan dengan <a href="https://docs.github.com/en/pages">GitHub Pages</a>, jadi GitHub melayani setiap permintaan dan mencatatnya seperti server web pada umumnya.</li>
+<li><strong>Font, gambar, dan kode</strong> di situs utama disajikan dari osgeo.id sendiri, bukan dari CDN font atau skrip.</li>
+<li><strong>Sebagian halaman tutorial yang dibuat dari notebook</strong> juga memuat dua pustaka kode kecil, jQuery dan RequireJS, dari jaringan <a href="https://www.jsdelivr.com/">jsDelivr</a>, yang ditambahkan Quarto untuk sebagian jenis keluaran notebook. Peramban Anda mengambilnya tanpa bertanya, sehingga jsDelivr menerima alamat IP Anda seperti server web pada umumnya, sesuai <a href="https://www.jsdelivr.com/terms/privacy-policy">kebijakan privasinya</a>.</li>
 <li><strong>Tautan</strong> ke situs lain hanyalah tautan. Tidak ada yang dimuat dari sana sampai Anda mengekliknya.</li>
 <li><strong>Bahasa.</strong> Membuka <code>osgeo.id/</code> mengarahkan Anda ke halaman berbahasa Indonesia atau Inggris berdasarkan pengaturan bahasa peramban, dan diproses langsung di peramban Anda. Lokasi Anda tidak dilacak.</li>
 </ul>
@@ -646,134 +659,9 @@ ul.task-list li input[type="checkbox"] {
 
 </script>
 
-<script>
-// Google Analytics 4 (G-GB1EXR5QLQ), loaded only after the visitor agrees.
-//
-// Until the visitor clicks "Allow", nothing is requested from Google: the
-// gtag.js script is only added to the page by loadAnalytics() below. The
-// choice is kept in this browser's storage under osgeoid-analytics-consent
-// ("granted" or "denied"); if storage is blocked, the banner simply asks again
-// on the next page. "Cookie settings" in the footer reopens the banner, and
-// withdrawing consent turns Analytics off and removes Google's _ga cookies.
-//
-// Why not Quarto's own options: google-analytics loads gtag.js before the
-// visitor chooses, and the cookie-consent library has no Bahasa Indonesia and
-// its default text mentions targeted ads, which this site does not have.
-//
-// What this collects and why: en/privacy.qmd and id/privacy.qmd.
-(function () {
-  var GA_ID = "G-GB1EXR5QLQ";
-  var KEY = "osgeoid-analytics-consent";
-  var isId = document.documentElement.lang === "id";
-  var T = isId ? {
-    label: "Persetujuan statistik pengunjung",
-    text: "Boleh kami menghitung kunjungan Anda? Dengan izin Anda, Google Analytics mencatat halaman yang dibaca, supaya kami tahu materi mana yang berguna. Tidak ada yang dikirim ke Google tanpa persetujuan Anda.",
-    allow: "Izinkan",
-    deny: "Tidak, terima kasih",
-    more: "Privasi",
-    href: "/id/privacy.html"
-  } : {
-    label: "Visitor statistics consent",
-    text: "May we count your visit? With your OK, Google Analytics records which pages are read, so we know what is useful. Nothing is sent to Google unless you agree.",
-    allow: "Allow",
-    deny: "No thanks",
-    more: "Privacy",
-    href: "/en/privacy.html"
-  };
-
-  function getChoice() {
-    try { return localStorage.getItem(KEY); } catch (e) { return null; }
-  }
-  function setChoice(v) {
-    try { localStorage.setItem(KEY, v); } catch (e) { /* storage blocked */ }
-  }
-
-  var loaded = false;
-  function loadAnalytics() {
-    if (loaded) return;
-    loaded = true;
-    window["ga-disable-" + GA_ID] = false;
-    window.dataLayer = window.dataLayer || [];
-    window.gtag = function () { window.dataLayer.push(arguments); };
-    window.gtag("js", new Date());
-    window.gtag("config", GA_ID);
-    var s = document.createElement("script");
-    s.async = true;
-    s.src = "https://www.googletagmanager.com/gtag/js?id=" + GA_ID;
-    document.head.appendChild(s);
-  }
-
-  function removeGaCookies() {
-    // Google's official per-property switch, then expire every _ga cookie on
-    // this host and its parent domains.
-    window["ga-disable-" + GA_ID] = true;
-    var parts = location.hostname.split(".");
-    var domains = [""];
-    for (var i = 0; i < parts.length - 1; i++) {
-      domains.push("; domain=." + parts.slice(i).join("."));
-    }
-    document.cookie.split(";").forEach(function (c) {
-      var name = c.split("=")[0].trim();
-      if (name.indexOf("_ga") !== 0) return;
-      domains.forEach(function (d) {
-        document.cookie = name + "=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/" + d;
-      });
-    });
-  }
-
-  var banner = null;
-  function showBanner() {
-    if (banner) { banner.querySelector("button").focus(); return; }
-    banner = document.createElement("div");
-    banner.className = "consent-banner";
-    banner.setAttribute("role", "region");
-    banner.setAttribute("aria-label", T.label);
-    banner.innerHTML =
-      '<p class="consent-text"></p>' +
-      '<div class="consent-actions">' +
-      '<button type="button" class="consent-allow"></button>' +
-      '<button type="button" class="consent-deny"></button>' +
-      '<a class="consent-more"></a>' +
-      '</div>';
-    banner.querySelector(".consent-text").textContent = T.text;
-    banner.querySelector(".consent-allow").textContent = T.allow;
-    banner.querySelector(".consent-deny").textContent = T.deny;
-    var more = banner.querySelector(".consent-more");
-    more.textContent = T.more;
-    more.setAttribute("href", T.href);
-    banner.querySelector(".consent-allow").addEventListener("click", function () {
-      setChoice("granted");
-      loadAnalytics();
-      close();
-    });
-    banner.querySelector(".consent-deny").addEventListener("click", function () {
-      var wasLoaded = loaded;
-      setChoice("denied");
-      removeGaCookies();
-      close();
-      // gtag.js cannot be unloaded; a reload makes sure it is gone.
-      if (wasLoaded) location.reload();
-    });
-    document.body.appendChild(banner);
-  }
-  function close() {
-    if (banner) { banner.remove(); banner = null; }
-  }
-
-  // Footer link (see page-footer in _quarto.yml). Quarto writes the footer
-  // after this script, so listen on the document rather than the link.
-  document.addEventListener("click", function (ev) {
-    var a = ev.target.closest && ev.target.closest(".consent-settings");
-    if (!a) return;
-    ev.preventDefault();
-    showBanner();
-  });
-
-  var choice = getChoice();
-  if (choice === "granted") loadAnalytics();
-  else if (choice !== "denied") showBanner();
-})();
-</script>
+<!-- Consent banner and Google Analytics, shared with every tutorial under osgeo.id: see
+     assets/js/consent.js. Tutorials load the same file from https://osgeo.id/assets/js/consent.js. -->
+<script src="../assets/js/consent.js"></script>
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
     const icon = "";
