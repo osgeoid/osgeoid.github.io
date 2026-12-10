@@ -1,4 +1,5 @@
 # Tutorial cards for the Learn hub (en/learn/tutorials.qmd) and the home page.
+# The home page shows only the tutorials named under `include` in en/index.qmd.
 # One entry per tutorial. The Indonesian list is id/learn/tutorials-list.yml:
 # add every tutorial to both, with text in that language.
 # Field reference: learn/contribute.qmd, "The card".
@@ -69,5 +70,22 @@
   maintainer: "Benny Istanto"
   path: https://osgeo.id/gdal-oneliners/en/
   repo: https://github.com/osgeoid/gdal-oneliners
+  status: "Published"
+  lang: en
+
+- title: "Ship detection with Sentinel-1"
+  description: >
+    Find ships in Sentinel-1 radar images of the Strait of Malacca with GDAL
+    and Python, test machine learning against a simple threshold, measure how
+    good the points are, run the same steps every day on GitHub Actions, and
+    publish the result as a web map.
+  tools: [GDAL, Python, NumPy, SciPy, scikit-learn, MapLibre, GitHub Actions, Jupyter]
+  categories: [GDAL, Python, Remote sensing, Machine learning]
+  level: Intermediate
+  languages: "English, Bahasa Indonesia"
+  # time: left out until the maintainer gives an estimate for a first run.
+  maintainer: "Benny Istanto"
+  path: https://osgeo.id/sentinel1-ship-detection/en/
+  repo: https://github.com/osgeoid/sentinel1-ship-detection
   status: "Published"
   lang: en

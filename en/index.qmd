@@ -6,7 +6,11 @@ listing:
   - id: home-tutorials
     contents: learn/tutorials-list.yml
     template: ../assets/listing/tutorial-card.ejs
-    max-items: 4
+    # The home page shows only these tutorials; the Learn page lists them all.
+    include:
+      repo:
+        - https://github.com/osgeoid/pygrass-climate-analysis
+        - https://github.com/osgeoid/traveling-salesman-problem
   - id: home-news
     contents: posts
     type: grid

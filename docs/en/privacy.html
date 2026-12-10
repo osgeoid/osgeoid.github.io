@@ -344,6 +344,11 @@ ul.task-list li input[type="checkbox"] {
      - no site sets cookies of its own; the browser-storage keys are
        osgeoid-analytics-consent (consent.js) and osgeoid-lang-hint-dismissed
        (assets/html/lang-switcher.html, and the same file in each tutorial).
+     sentinel1-ship-detection was added on 2026-12-10, checked on its site
+     rendered before it went live: its chapter pages load nothing from other
+     hosts; its map (en/map/, id/map/) loads maplibre-gl 6.21.0 (JS and CSS)
+     from unpkg.com and the base map from tiles.openfreemap.org, and does not
+     load consent.js.
      Re-check after adding any embed, form or external script, here or in a
      tutorial. -->
 <section id="privacy" class="level1 page-header">
@@ -402,6 +407,7 @@ ul.task-list li input[type="checkbox"] {
 <li><strong>Hosting.</strong> The site and the tutorials are published with <a href="https://docs.github.com/en/pages">GitHub Pages</a>, so GitHub serves every request and logs it the way any web server does.</li>
 <li><strong>Fonts, images and code</strong> on the main site are served from osgeo.id itself, not from font or script CDNs.</li>
 <li><strong>Some tutorial pages made from notebooks</strong> also load two small code libraries, jQuery and RequireJS, from the <a href="https://www.jsdelivr.com/">jsDelivr</a> network, which Quarto adds for some kinds of notebook output. Your browser fetches them without asking, so jsDelivr receives your IP address the way any web server does, under its own <a href="https://www.jsdelivr.com/terms/privacy-policy">privacy policy</a>.</li>
+<li><strong>The ship map</strong> of the tutorial <em>Ship detection with Sentinel-1</em> loads its map library, MapLibre GL JS, from <a href="https://unpkg.com/">unpkg</a> and its base map from <a href="https://openfreemap.org/">OpenFreeMap</a>. Your browser fetches them when the map opens, so these services receive your IP address the way any web server does. The map does not load Analytics.</li>
 <li><strong>Links</strong> to other sites are just links. Nothing loads from them until you click.</li>
 <li><strong>Language.</strong> Opening <code>osgeo.id/</code> sends you to the Indonesian or English pages using your browser’s language setting, worked out in your browser. Your location is not looked up.</li>
 </ul>

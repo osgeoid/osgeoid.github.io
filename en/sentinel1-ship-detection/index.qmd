@@ -1,0 +1,28 @@
+---
+title: "Ship detection with Sentinel-1"
+pagetitle: "Ship detection with Sentinel-1"
+description: "This tutorial has its own site at osgeo.id/sentinel1-ship-detection/en/."
+search: false
+# The tutorial is its own GitHub Pages project site, built from
+# osgeoid/sentinel1-ship-detection. This page only forwards
+# osgeo.id/en/sentinel1-ship-detection/ there. Its counterpart is the
+# mirrored id/sentinel1-ship-detection/index.qmd (paired by assets/i18n.lua).
+include-in-header:
+  - text: |
+      <meta http-equiv="refresh" content="0; url=https://osgeo.id/sentinel1-ship-detection/en/">
+      <link rel="canonical" href="https://osgeo.id/sentinel1-ship-detection/en/">
+      <meta name="robots" content="noindex">
+---
+
+::: {.page-header}
+# Ship detection with Sentinel-1
+This tutorial has its own site.
+:::
+
+::: {.section-block}
+::: {.content-container}
+
+Taking you to the tutorial. If nothing happens, open [osgeo.id/sentinel1-ship-detection/en/](https://osgeo.id/sentinel1-ship-detection/en/).
+
+:::
+:::

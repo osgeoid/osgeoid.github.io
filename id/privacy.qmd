@@ -21,6 +21,11 @@ description: "Apa yang dikumpulkan osgeo.id dan tutorial-tutorialnya, layanan pi
        perambannya adalah osgeoid-analytics-consent (consent.js) dan
        osgeoid-lang-hint-dismissed (assets/html/lang-switcher.html, dan file
        yang sama di setiap tutorial).
+     sentinel1-ship-detection ditambahkan pada 2026-12-10, dicek pada situsnya
+     yang dirender sebelum tayang: halaman babnya tidak memuat apa pun dari
+     host lain; petanya (en/map/, id/map/) memuat maplibre-gl 6.21.0 (JS dan
+     CSS) dari unpkg.com dan peta dasar dari tiles.openfreemap.org, dan tidak
+     memuat consent.js.
      Cek ulang setiap kali menambah embed, formulir, atau skrip eksternal, di
      sini maupun di tutorial. -->
 
@@ -67,6 +72,7 @@ Memblokir atau menghapus cookie tidak merusak apa pun di sini, dan setiap halama
 - **Hosting.** Situs ini dan tutorial-tutorialnya diterbitkan dengan [GitHub Pages](https://docs.github.com/en/pages), jadi GitHub melayani setiap permintaan dan mencatatnya seperti server web pada umumnya.
 - **Font, gambar, dan kode** di situs utama disajikan dari osgeo.id sendiri, bukan dari CDN font atau skrip.
 - **Sebagian halaman tutorial yang dibuat dari notebook** juga memuat dua pustaka kode kecil, jQuery dan RequireJS, dari jaringan [jsDelivr](https://www.jsdelivr.com/), yang ditambahkan Quarto untuk sebagian jenis keluaran notebook. Peramban Anda mengambilnya tanpa bertanya, sehingga jsDelivr menerima alamat IP Anda seperti server web pada umumnya, sesuai [kebijakan privasinya](https://www.jsdelivr.com/terms/privacy-policy).
+- **Peta kapal** pada tutorial *Deteksi kapal dengan Sentinel-1* memuat pustaka petanya, MapLibre GL JS, dari [unpkg](https://unpkg.com/) dan peta dasarnya dari [OpenFreeMap](https://openfreemap.org/). Peramban Anda mengambilnya saat peta dibuka, sehingga layanan tersebut menerima alamat IP Anda seperti server web pada umumnya. Peta ini tidak memuat Analytics.
 - **Tautan** ke situs lain hanyalah tautan. Tidak ada yang dimuat dari sana sampai Anda mengekliknya.
 - **Bahasa.** Membuka `osgeo.id/` mengarahkan Anda ke halaman berbahasa Indonesia atau Inggris berdasarkan pengaturan bahasa peramban, dan diproses langsung di peramban Anda. Lokasi Anda tidak dilacak.
 

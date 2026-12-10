@@ -1,4 +1,5 @@
 # Kartu tutorial untuk halaman Belajar (id/learn/tutorials.qmd) dan beranda.
+# Beranda hanya menampilkan tutorial yang disebut di bawah `include` dalam id/index.qmd.
 # Satu entri per tutorial. Daftar berbahasa Inggris ada di en/learn/tutorials-list.yml:
 # tambahkan setiap tutorial ke keduanya, dengan teks dalam bahasa masing-masing.
 # Penjelasan setiap isian: id/learn/contribute.qmd, bagian "Kartu tutorial".
@@ -71,5 +72,22 @@
   maintainer: "Benny Istanto"
   path: https://osgeo.id/gdal-oneliners/id/
   repo: https://github.com/osgeoid/gdal-oneliners
+  status: "Terbit"
+  lang: id
+
+- title: "Deteksi kapal dengan Sentinel-1"
+  description: >
+    Menemukan kapal pada citra radar Sentinel-1 di Selat Malaka dengan GDAL dan
+    Python, menguji pembelajaran mesin terhadap ambang sederhana, mengukur
+    seberapa baik titik-titiknya, menjalankan langkah yang sama setiap hari di
+    GitHub Actions, dan menerbitkan hasilnya sebagai peta web.
+  tools: [GDAL, Python, NumPy, SciPy, scikit-learn, MapLibre, GitHub Actions, Jupyter]
+  categories: [GDAL, Python, Penginderaan jauh, Pembelajaran mesin]
+  level: Menengah
+  languages: "Inggris, Bahasa Indonesia"
+  # time: dikosongkan sampai pengelola memberi perkiraan waktu.
+  maintainer: "Benny Istanto"
+  path: https://osgeo.id/sentinel1-ship-detection/id/
+  repo: https://github.com/osgeoid/sentinel1-ship-detection
   status: "Terbit"
   lang: id

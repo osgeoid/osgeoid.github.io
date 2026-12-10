@@ -346,6 +346,11 @@ ul.task-list li input[type="checkbox"] {
        perambannya adalah osgeoid-analytics-consent (consent.js) dan
        osgeoid-lang-hint-dismissed (assets/html/lang-switcher.html, dan file
        yang sama di setiap tutorial).
+     sentinel1-ship-detection ditambahkan pada 2026-12-10, dicek pada situsnya
+     yang dirender sebelum tayang: halaman babnya tidak memuat apa pun dari
+     host lain; petanya (en/map/, id/map/) memuat maplibre-gl 6.21.0 (JS dan
+     CSS) dari unpkg.com dan peta dasar dari tiles.openfreemap.org, dan tidak
+     memuat consent.js.
      Cek ulang setiap kali menambah embed, formulir, atau skrip eksternal, di
      sini maupun di tutorial. -->
 <section id="privasi" class="level1 page-header">
@@ -404,6 +409,7 @@ ul.task-list li input[type="checkbox"] {
 <li><strong>Hosting.</strong> Situs ini dan tutorial-tutorialnya diterbitkan dengan <a href="https://docs.github.com/en/pages">GitHub Pages</a>, jadi GitHub melayani setiap permintaan dan mencatatnya seperti server web pada umumnya.</li>
 <li><strong>Font, gambar, dan kode</strong> di situs utama disajikan dari osgeo.id sendiri, bukan dari CDN font atau skrip.</li>
 <li><strong>Sebagian halaman tutorial yang dibuat dari notebook</strong> juga memuat dua pustaka kode kecil, jQuery dan RequireJS, dari jaringan <a href="https://www.jsdelivr.com/">jsDelivr</a>, yang ditambahkan Quarto untuk sebagian jenis keluaran notebook. Peramban Anda mengambilnya tanpa bertanya, sehingga jsDelivr menerima alamat IP Anda seperti server web pada umumnya, sesuai <a href="https://www.jsdelivr.com/terms/privacy-policy">kebijakan privasinya</a>.</li>
+<li><strong>Peta kapal</strong> pada tutorial <em>Deteksi kapal dengan Sentinel-1</em> memuat pustaka petanya, MapLibre GL JS, dari <a href="https://unpkg.com/">unpkg</a> dan peta dasarnya dari <a href="https://openfreemap.org/">OpenFreeMap</a>. Peramban Anda mengambilnya saat peta dibuka, sehingga layanan tersebut menerima alamat IP Anda seperti server web pada umumnya. Peta ini tidak memuat Analytics.</li>
 <li><strong>Tautan</strong> ke situs lain hanyalah tautan. Tidak ada yang dimuat dari sana sampai Anda mengekliknya.</li>
 <li><strong>Bahasa.</strong> Membuka <code>osgeo.id/</code> mengarahkan Anda ke halaman berbahasa Indonesia atau Inggris berdasarkan pengaturan bahasa peramban, dan diproses langsung di peramban Anda. Lokasi Anda tidak dilacak.</li>
 </ul>
