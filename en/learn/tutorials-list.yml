@@ -4,11 +4,12 @@
 # add every tutorial to both, with text in that language.
 # Field reference: learn/contribute.qmd, "The card".
 
-- title: "Climate analysis with PyGRASS"
+- title: "Drought and rainy-season analysis with GRASS and Python"
   description: >
     End-to-end climate analysis in GRASS driven from Python with pygrass:
     reference evapotranspiration (ASCE) from AgERA5, checked against
-    AgERA5's own FAO-56 ET0, then the Evaporative Demand Drought Index (EDDI).
+    AgERA5's own FAO-56 ET0, then the Evaporative Demand Drought Index (EDDI)
+    and the start of the rainy season by BMKG's rule.
   tools: [GRASS, Python, pygrass, Jupyter]
   categories: [GRASS, Python, Climate]
   level: Intermediate

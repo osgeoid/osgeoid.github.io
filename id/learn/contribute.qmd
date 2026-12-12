@@ -84,7 +84,7 @@ Anda memerlukan Git, conda (atau mamba), dan [Quarto](https://quarto.org/docs/ge
 Setiap entri di `en/learn/tutorials-list.yml` (Inggris) dan `id/learn/tutorials-list.yml` (bahasa Indonesia) menjadi satu kartu:
 
 ```yaml
-- title: "Analisis iklim dengan PyGRASS"
+- title: "Analisis kekeringan dan musim hujan dengan GRASS dan Python"
   description: >
     Satu atau dua kalimat: apa yang bisa dilakukan pembaca setelah selesai.
   tools: [GRASS, Python, pygrass]     # tampil sebagai label

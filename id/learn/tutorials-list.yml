@@ -4,12 +4,12 @@
 # tambahkan setiap tutorial ke keduanya, dengan teks dalam bahasa masing-masing.
 # Penjelasan setiap isian: id/learn/contribute.qmd, bagian "Kartu tutorial".
 
-- title: "Analisis iklim dengan PyGRASS"
+- title: "Analisis kekeringan dan musim hujan dengan GRASS dan Python"
   description: >
     Analisis iklim dari awal sampai akhir di GRASS yang dijalankan dari Python
     dengan pygrass: evapotranspirasi acuan (ASCE) dari AgERA5, diverifikasi
     terhadap ET0 FAO-56 bawaan AgERA5, lalu menghitung Evaporative Demand Drought
-    Index (EDDI).
+    Index (EDDI) dan menentukan awal musim hujan menurut aturan BMKG.
   tools: [GRASS, Python, pygrass, Jupyter]
   categories: [GRASS, Python, Iklim]
   level: Menengah

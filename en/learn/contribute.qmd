@@ -84,7 +84,7 @@ The template's [README](https://github.com/osgeoid/tutorial-template#readme) des
 Each entry in `en/learn/tutorials-list.yml` (English) and `id/learn/tutorials-list.yml` (Bahasa Indonesia) becomes one card:
 
 ```yaml
-- title: "Climate analysis with PyGRASS"
+- title: "Drought and rainy-season analysis with GRASS and Python"
   description: >
     One or two sentences: what the reader will be able to do at the end.
   tools: [GRASS, Python, pygrass]     # shown as tags

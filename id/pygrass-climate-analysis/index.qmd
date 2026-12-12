@@ -1,6 +1,6 @@
 ---
-title: "Analisis iklim dengan PyGRASS"
-pagetitle: "Analisis iklim dengan PyGRASS"
+title: "Analisis kekeringan dan musim hujan dengan GRASS dan Python"
+pagetitle: "Analisis kekeringan dan musim hujan dengan GRASS dan Python"
 description: "Tutorial ini punya situs sendiri di osgeo.id/pygrass-climate-analysis/id/."
 search: false
 # Tutorial ini adalah situs proyek GitHub Pages tersendiri, dibangun dari
@@ -16,7 +16,7 @@ include-in-header:
 ---
 
 ::: {.page-header}
-# Analisis iklim dengan PyGRASS
+# Analisis kekeringan dan musim hujan dengan GRASS dan Python
 Tutorial ini punya situs sendiri.
 :::
 

@@ -1,6 +1,6 @@
 ---
-title: "Climate analysis with PyGRASS"
-pagetitle: "Climate analysis with PyGRASS"
+title: "Drought and rainy-season analysis with GRASS and Python"
+pagetitle: "Drought and rainy-season analysis with GRASS and Python"
 description: "This tutorial has its own site at osgeo.id/pygrass-climate-analysis/en/."
 search: false
 # The tutorial is its own GitHub Pages project site, built from
@@ -15,7 +15,7 @@ include-in-header:
 ---
 
 ::: {.page-header}
-# Climate analysis with PyGRASS
+# Drought and rainy-season analysis with GRASS and Python
 This tutorial has its own site.
 :::
 
