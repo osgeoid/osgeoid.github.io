@@ -1,0 +1,29 @@
+---
+title: "Data Elevasi Terbuka: Pemetaan Sungai dan Bentuk Lahan"
+pagetitle: "Data Elevasi Terbuka: Pemetaan Sungai dan Bentuk Lahan"
+description: "Tutorial ini punya situs sendiri di osgeo.id/open-elevation/id/."
+search: false
+# Tutorial ini adalah situs proyek GitHub Pages tersendiri, dibangun dari
+# osgeoid/open-elevation. Halaman ini hanya meneruskan
+# osgeo.id/id/open-elevation/ ke sana. Pasangannya adalah
+# en/open-elevation/index.qmd di jalur yang sama (dipasangkan oleh
+# assets/i18n.lua).
+include-in-header:
+  - text: |
+      <meta http-equiv="refresh" content="0; url=https://osgeo.id/open-elevation/id/">
+      <link rel="canonical" href="https://osgeo.id/open-elevation/id/">
+      <meta name="robots" content="noindex">
+---
+
+::: {.page-header}
+# Data Elevasi Terbuka: Pemetaan Sungai dan Bentuk Lahan
+Tutorial ini punya situs sendiri.
+:::
+
+::: {.section-block}
+::: {.content-container}
+
+Sedang membuka tutorial. Jika tidak terjadi apa-apa, buka [osgeo.id/open-elevation/id/](https://osgeo.id/open-elevation/id/).
+
+:::
+:::

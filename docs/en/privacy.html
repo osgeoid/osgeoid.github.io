@@ -330,9 +330,10 @@ ul.task-list li input[type="checkbox"] {
 
 
 <!-- Facts on this page were checked on 2026-12-06 against the rendered main
-     site and the live pages of the template and the four tutorials
+     site and the live pages of the template and the five tutorials
      (tutorial-template, pygrass-climate-analysis, postgis-crop-insurance,
-     traveling-salesman-problem, gdal-oneliners):
+     traveling-salesman-problem, gdal-oneliners; open-elevation was checked
+     the same way on its live pages on 2026-12-13):
      - Google Analytics is held back by the consent banner (assets/js/consent.js,
        loaded by the main site and every tutorial), which adds the script only
        after "Allow";
@@ -340,7 +341,7 @@ ul.task-list li input[type="checkbox"] {
        from notebooks load jquery 3.5.1 and requirejs 2.3.6 from
        cdn.jsdelivr.net, added by Quarto for some notebook output (found in
        the template, pygrass, postgis and traveling-salesman-problem;
-       gdal-oneliners loads nothing from other hosts);
+       gdal-oneliners and open-elevation load nothing from other hosts);
      - no site sets cookies of its own; the browser-storage keys are
        osgeoid-analytics-consent (consent.js) and osgeoid-lang-hint-dismissed
        (assets/html/lang-switcher.html, and the same file in each tutorial).

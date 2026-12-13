@@ -90,3 +90,21 @@
   repo: https://github.com/osgeoid/sentinel1-ship-detection
   status: "Published"
   lang: en
+
+- title: "Open Elevation Data: River and Landform Mapping"
+  description: >
+    Find old river channels in Indonesia with open elevation data, mostly in
+    QGIS: follow the Taritatu in Papua and the Bengawan Solo from a height file
+    to a map of where the river ran before, check the heights against ICESat-2,
+    use the same data for a dry valley, two volcanoes and the bottom of the
+    Java Sea, and finish with one printed infographic page.
+  tools: [QGIS, GRASS, GDAL, Python, Inkscape, Jupyter]
+  categories: [QGIS, GRASS, Python, Elevation, Cartography]
+  level: Beginner to Intermediate
+  languages: "English, Bahasa Indonesia"
+  time: "About 11 hours"   # sum of the 15 chapters' own estimates (650 minutes)
+  maintainer: "Benny Istanto"
+  path: https://osgeo.id/open-elevation/en/
+  repo: https://github.com/osgeoid/open-elevation
+  status: "Published"
+  lang: en

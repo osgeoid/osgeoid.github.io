@@ -21,44 +21,48 @@
     <lastmod>2026-11-30T06:44:34.185Z</lastmod>
   </url>
   <url>
-    <loc>https://osgeo.id/id/learn/software.html</loc>
-    <lastmod>2026-11-30T06:53:57.228Z</lastmod>
+    <loc>https://osgeo.id/id/learn/tutorials.html</loc>
+    <lastmod>2026-12-02T11:33:16.256Z</lastmod>
   </url>
   <url>
-    <loc>https://osgeo.id/id/index.html</loc>
-    <lastmod>2026-12-10T16:22:04.696Z</lastmod>
-  </url>
-  <url>
-    <loc>https://osgeo.id/id/events.html</loc>
-    <lastmod>2026-11-30T06:44:34.185Z</lastmod>
-  </url>
-  <url>
-    <loc>https://osgeo.id/id/blog.html</loc>
-    <lastmod>2026-11-30T06:44:34.181Z</lastmod>
-  </url>
-  <url>
-    <loc>https://osgeo.id/id/about/contact.html</loc>
-    <lastmod>2026-11-30T07:20:02.039Z</lastmod>
-  </url>
-  <url>
-    <loc>https://osgeo.id/en/traveling-salesman-problem/index.html</loc>
-    <lastmod>2026-12-04T10:09:16.755Z</lastmod>
-  </url>
-  <url>
-    <loc>https://osgeo.id/en/pygrass-climate-analysis/index.html</loc>
+    <loc>https://osgeo.id/id/learn/contribute.html</loc>
     <lastmod>2026-12-11T23:13:04.007Z</lastmod>
   </url>
   <url>
-    <loc>https://osgeo.id/en/posts/2026-10-24-mergin-maps-workshop/index.html</loc>
-    <lastmod>2026-11-30T00:22:04.634Z</lastmod>
+    <loc>https://osgeo.id/id/gdal-oneliners/index.html</loc>
+    <lastmod>2026-12-04T15:21:55.040Z</lastmod>
   </url>
   <url>
-    <loc>https://osgeo.id/en/posts/2026-09-04-website-contributions/index.html</loc>
-    <lastmod>2026-11-30T07:20:02.055Z</lastmod>
+    <loc>https://osgeo.id/id/community.html</loc>
+    <lastmod>2026-11-30T06:44:34.183Z</lastmod>
   </url>
   <url>
-    <loc>https://osgeo.id/en/osgeo.html</loc>
-    <lastmod>2026-11-29T14:10:23.690Z</lastmod>
+    <loc>https://osgeo.id/id/about/osgeoid.html</loc>
+    <lastmod>2026-11-30T07:20:02.039Z</lastmod>
+  </url>
+  <url>
+    <loc>https://osgeo.id/id/about/brand.html</loc>
+    <lastmod>2026-11-30T06:50:28.595Z</lastmod>
+  </url>
+  <url>
+    <loc>https://osgeo.id/en/sentinel1-ship-detection/index.html</loc>
+    <lastmod>2026-12-10T16:21:55.066Z</lastmod>
+  </url>
+  <url>
+    <loc>https://osgeo.id/en/privacy.html</loc>
+    <lastmod>2026-12-13T12:16:17.969Z</lastmod>
+  </url>
+  <url>
+    <loc>https://osgeo.id/en/posts/2026-10-24-foss4g-2026-hiroshima/index.html</loc>
+    <lastmod>2026-11-29T11:19:43.228Z</lastmod>
+  </url>
+  <url>
+    <loc>https://osgeo.id/en/postgis-crop-insurance/index.html</loc>
+    <lastmod>2026-12-02T06:03:19.338Z</lastmod>
+  </url>
+  <url>
+    <loc>https://osgeo.id/en/open-elevation/index.html</loc>
+    <lastmod>2026-12-13T12:11:00.798Z</lastmod>
   </url>
   <url>
     <loc>https://osgeo.id/en/learn/software.html</loc>
@@ -109,44 +113,48 @@
     <lastmod>2026-12-02T11:33:16.256Z</lastmod>
   </url>
   <url>
-    <loc>https://osgeo.id/en/postgis-crop-insurance/index.html</loc>
-    <lastmod>2026-12-02T06:03:19.338Z</lastmod>
+    <loc>https://osgeo.id/en/osgeo.html</loc>
+    <lastmod>2026-11-29T14:10:23.690Z</lastmod>
   </url>
   <url>
-    <loc>https://osgeo.id/en/posts/2026-10-24-foss4g-2026-hiroshima/index.html</loc>
-    <lastmod>2026-11-29T11:19:43.228Z</lastmod>
+    <loc>https://osgeo.id/en/posts/2026-09-04-website-contributions/index.html</loc>
+    <lastmod>2026-11-30T07:20:02.055Z</lastmod>
   </url>
   <url>
-    <loc>https://osgeo.id/en/privacy.html</loc>
-    <lastmod>2026-12-10T16:24:14.321Z</lastmod>
+    <loc>https://osgeo.id/en/posts/2026-10-24-mergin-maps-workshop/index.html</loc>
+    <lastmod>2026-11-30T00:22:04.634Z</lastmod>
   </url>
   <url>
-    <loc>https://osgeo.id/en/sentinel1-ship-detection/index.html</loc>
-    <lastmod>2026-12-10T16:21:55.066Z</lastmod>
-  </url>
-  <url>
-    <loc>https://osgeo.id/id/about/brand.html</loc>
-    <lastmod>2026-11-30T06:50:28.595Z</lastmod>
-  </url>
-  <url>
-    <loc>https://osgeo.id/id/about/osgeoid.html</loc>
-    <lastmod>2026-11-30T07:20:02.039Z</lastmod>
-  </url>
-  <url>
-    <loc>https://osgeo.id/id/community.html</loc>
-    <lastmod>2026-11-30T06:44:34.183Z</lastmod>
-  </url>
-  <url>
-    <loc>https://osgeo.id/id/gdal-oneliners/index.html</loc>
-    <lastmod>2026-12-04T15:21:55.040Z</lastmod>
-  </url>
-  <url>
-    <loc>https://osgeo.id/id/learn/contribute.html</loc>
+    <loc>https://osgeo.id/en/pygrass-climate-analysis/index.html</loc>
     <lastmod>2026-12-11T23:13:04.007Z</lastmod>
   </url>
   <url>
-    <loc>https://osgeo.id/id/learn/tutorials.html</loc>
-    <lastmod>2026-12-02T11:33:16.256Z</lastmod>
+    <loc>https://osgeo.id/en/traveling-salesman-problem/index.html</loc>
+    <lastmod>2026-12-04T10:09:16.755Z</lastmod>
+  </url>
+  <url>
+    <loc>https://osgeo.id/id/about/contact.html</loc>
+    <lastmod>2026-11-30T07:20:02.039Z</lastmod>
+  </url>
+  <url>
+    <loc>https://osgeo.id/id/blog.html</loc>
+    <lastmod>2026-11-30T06:44:34.181Z</lastmod>
+  </url>
+  <url>
+    <loc>https://osgeo.id/id/events.html</loc>
+    <lastmod>2026-11-30T06:44:34.185Z</lastmod>
+  </url>
+  <url>
+    <loc>https://osgeo.id/id/index.html</loc>
+    <lastmod>2026-12-10T16:22:04.696Z</lastmod>
+  </url>
+  <url>
+    <loc>https://osgeo.id/id/learn/software.html</loc>
+    <lastmod>2026-11-30T06:53:57.228Z</lastmod>
+  </url>
+  <url>
+    <loc>https://osgeo.id/id/open-elevation/index.html</loc>
+    <lastmod>2026-12-13T12:11:00.875Z</lastmod>
   </url>
   <url>
     <loc>https://osgeo.id/id/postgis-crop-insurance/index.html</loc>
@@ -158,7 +166,7 @@
   </url>
   <url>
     <loc>https://osgeo.id/id/privacy.html</loc>
-    <lastmod>2026-12-10T16:24:14.321Z</lastmod>
+    <lastmod>2026-12-13T12:16:17.970Z</lastmod>
   </url>
   <url>
     <loc>https://osgeo.id/id/sentinel1-ship-detection/index.html</loc>

@@ -5,9 +5,10 @@ description: "Apa yang dikumpulkan osgeo.id dan tutorial-tutorialnya, layanan pi
 ---
 
 <!-- Fakta di halaman ini dicek pada 2026-12-06 terhadap situs utama hasil
-     render dan halaman templat serta empat tutorial yang sudah tayang
+     render dan halaman templat serta lima tutorial yang sudah tayang
      (tutorial-template, pygrass-climate-analysis, postgis-crop-insurance,
-     traveling-salesman-problem, gdal-oneliners):
+     traveling-salesman-problem, gdal-oneliners; open-elevation dicek dengan
+     cara yang sama pada halaman tayangnya pada 2026-12-13):
      - Google Analytics ditahan oleh banner persetujuan (assets/js/consent.js,
        dimuat oleh situs utama dan setiap tutorial), yang baru menambahkan
        skripnya setelah "Izinkan" diklik;
@@ -15,8 +16,8 @@ description: "Apa yang dikumpulkan osgeo.id dan tutorial-tutorialnya, layanan pi
        tutorial yang dibuat dari notebook memuat jquery 3.5.1 dan requirejs
        2.3.6 dari cdn.jsdelivr.net, yang ditambahkan Quarto untuk sebagian
        jenis keluaran notebook (ditemukan di templat, pygrass, postgis, dan
-       traveling-salesman-problem; gdal-oneliners tidak memuat apa pun dari
-       host lain);
+       traveling-salesman-problem; gdal-oneliners dan open-elevation tidak
+       memuat apa pun dari host lain);
      - tidak ada situs yang memasang cookie sendiri; kunci penyimpanan
        perambannya adalah osgeoid-analytics-consent (consent.js) dan
        osgeoid-lang-hint-dismissed (assets/html/lang-switcher.html, dan file

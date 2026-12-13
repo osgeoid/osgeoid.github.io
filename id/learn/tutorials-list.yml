@@ -91,3 +91,22 @@
   repo: https://github.com/osgeoid/sentinel1-ship-detection
   status: "Terbit"
   lang: id
+
+- title: "Data Elevasi Terbuka: Pemetaan Sungai dan Bentuk Lahan"
+  description: >
+    Menemukan alur sungai lama di Indonesia dengan data elevasi terbuka,
+    sebagian besar di QGIS: mengikuti Sungai Taritatu di Papua dan Bengawan Solo
+    dari sebuah file ketinggian sampai peta tempat sungai pernah mengalir,
+    memeriksa ketinggiannya dengan ICESat-2, memakai data yang sama untuk lembah
+    kering, dua gunung api, dan dasar Laut Jawa, lalu diakhiri dengan satu
+    halaman infografis cetak.
+  tools: [QGIS, GRASS, GDAL, Python, Inkscape, Jupyter]
+  categories: [QGIS, GRASS, Python, Elevasi, Kartografi]
+  level: Pemula sampai Menengah
+  languages: "Inggris, Bahasa Indonesia"
+  time: "Sekitar 11 jam"   # jumlah perkiraan waktu dari ke-15 bab (650 menit)
+  maintainer: "Benny Istanto"
+  path: https://osgeo.id/open-elevation/id/
+  repo: https://github.com/osgeoid/open-elevation
+  status: "Terbit"
+  lang: id

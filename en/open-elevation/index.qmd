@@ -1,0 +1,28 @@
+---
+title: "Open Elevation Data: River and Landform Mapping"
+pagetitle: "Open Elevation Data: River and Landform Mapping"
+description: "This tutorial has its own site at osgeo.id/open-elevation/en/."
+search: false
+# The tutorial is its own GitHub Pages project site, built from
+# osgeoid/open-elevation. This page only forwards
+# osgeo.id/en/open-elevation/ there. Its counterpart is the
+# mirrored id/open-elevation/index.qmd (paired by assets/i18n.lua).
+include-in-header:
+  - text: |
+      <meta http-equiv="refresh" content="0; url=https://osgeo.id/open-elevation/en/">
+      <link rel="canonical" href="https://osgeo.id/open-elevation/en/">
+      <meta name="robots" content="noindex">
+---
+
+::: {.page-header}
+# Open Elevation Data: River and Landform Mapping
+This tutorial has its own site.
+:::
+
+::: {.section-block}
+::: {.content-container}
+
+Taking you to the tutorial. If nothing happens, open [osgeo.id/open-elevation/en/](https://osgeo.id/open-elevation/en/).
+
+:::
+:::
