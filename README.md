@@ -87,8 +87,9 @@ Listing a published tutorial takes four files here:
    otherwise get a 404; the page sends them to `osgeo.id/<repo>/en/`. Copy an existing
    one, such as `en/gdal-oneliners/index.qmd`, and change the name and title.
 
-The home page shows only the first three entries of the list (`max-items: 3` in both
-`index.qmd` files), in the order they appear; the Tutorials page shows all of them.
+The Tutorials page shows every entry, with a filter box and a category list (from each
+entry's `categories`). The home page shows only the tutorials named by `repo` under
+`include` in both `index.qmd` files: add a tutorial there to feature it on the home page.
 
 Every tutorial loads the consent banner and Analytics from this site
 (`assets/js/consent.js`). When a tutorial adds anything that loads from another host

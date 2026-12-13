@@ -88,7 +88,7 @@ Setiap entri di `en/learn/tutorials-list.yml` (Inggris) dan `id/learn/tutorials-
   description: >
     Satu atau dua kalimat: apa yang bisa dilakukan pembaca setelah selesai.
   tools: [GRASS, Python, pygrass]     # tampil sebagai label
-  categories: [GRASS, Python]         # dipakai kotak penyaring
+  categories: [GRASS, Python]         # tampil di daftar kategori
   level: Menengah                     # Pemula, Menengah, atau Mahir
   languages: "Inggris, Bahasa Indonesia"
   time: "Sekitar 6 jam"
@@ -104,6 +104,7 @@ Setiap entri di `en/learn/tutorials-list.yml` (Inggris) dan `id/learn/tutorials-
 | `title` | ya | Judul tutorial. |
 | `description` | ya | Apa yang bisa dilakukan pembaca setelahnya. |
 | `tools` | ya | Perangkat lunak dan paket, ditulis seperti penulisan resmi proyeknya. |
+| `categories` | disarankan | Perangkat dan topik untuk daftar kategori di halaman Tutorial. Pakai kategori yang sudah ada jika cocok. |
 | `level` | ya | Pemula, Menengah, atau Mahir. |
 | `languages` | ya | Bahasa yang tersedia. |
 | `time` | disarankan | Perkiraan jujur untuk pertama kali mengerjakan. |

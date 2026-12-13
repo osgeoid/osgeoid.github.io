@@ -10,6 +10,8 @@ listing:
   contents: tutorials-list.yml
   template: ../../assets/listing/tutorial-card.ejs
   filter-ui: true
+  # Daftar kategori di samping kartu, dari isian `categories` setiap entri (seperti di Blog).
+  categories: true
 ---
 
 ::: {.page-header}

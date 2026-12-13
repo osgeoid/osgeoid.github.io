@@ -10,6 +10,8 @@ listing:
   contents: tutorials-list.yml
   template: ../../assets/listing/tutorial-card.ejs
   filter-ui: true
+  # Category list beside the cards, from each entry's `categories` (as on the Blog).
+  categories: true
 ---
 
 ::: {.page-header}

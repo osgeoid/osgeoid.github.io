@@ -88,7 +88,7 @@ Each entry in `en/learn/tutorials-list.yml` (English) and `id/learn/tutorials-li
   description: >
     One or two sentences: what the reader will be able to do at the end.
   tools: [GRASS, Python, pygrass]     # shown as tags
-  categories: [GRASS, Python]         # used by the filter box
+  categories: [GRASS, Python]         # shown in the category list
   level: Intermediate                 # Beginner, Intermediate or Advanced
   languages: "English, Bahasa Indonesia"
   time: "About 6 hours"
@@ -104,6 +104,7 @@ Each entry in `en/learn/tutorials-list.yml` (English) and `id/learn/tutorials-li
 | `title` | yes | Name of the tutorial. |
 | `description` | yes | What the reader will be able to do. |
 | `tools` | yes | Software and packages, written as their projects write them. |
+| `categories` | recommended | Tools and subjects for the category list on the Tutorials page. Reuse the ones already there where they fit. |
 | `level` | yes | Beginner, Intermediate or Advanced (Pemula, Menengah, Mahir). |
 | `languages` | yes | Languages the tutorial is available in. |
 | `time` | recommended | Honest estimate for a first run through. |
