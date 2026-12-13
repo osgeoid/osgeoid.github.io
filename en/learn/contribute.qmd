@@ -38,7 +38,7 @@ English, Bahasa Indonesia, or both are all welcome. A tutorial in one language i
 2. **Get a repository.** An owner of the `osgeoid` organisation creates the repository and gives you write access, or you transfer an existing repository of yours into the organisation. Either way, it can be created from the [template](#template). The repository name becomes the address, so choose it with care (see [Naming](#naming)).
 3. **Write and publish.** With the template, follow [Start from the template](#template). With your own setup, build the site and turn on GitHub Pages in the repository settings (from a branch folder such as `docs/`, or with a GitHub Actions workflow); for Quarto, set `site-url: https://osgeo.id/<repo>/` in `_quarto.yml`.
 4. **Ask for a review.** Another member works through the tutorial from scratch and reports where they got stuck. Fix what they found.
-5. **Add the card.** Open a pull request on [`osgeoid.github.io`](https://github.com/osgeoid/osgeoid.github.io) that adds an entry to `en/learn/tutorials-list.yml` and `id/learn/tutorials-list.yml` (see [The card](#the-card)). A maintainer renders the site and merges.
+5. **Add the card.** Open a pull request on [`osgeoid.github.io`](https://github.com/osgeoid/osgeoid.github.io) that adds an entry to `en/learn/tutorials-list.yml` and `id/learn/tutorials-list.yml` (see [The card](#the-card)). A maintainer renders the site and merges. Rendering also creates the short addresses `osgeo.id/en/<repo>/` and `osgeo.id/id/<repo>/`, which forward to the tutorial, and warns if the two lists disagree. Which tutorials appear on the home page is the maintainers' choice.
 
 A tutorial can be listed before it is finished: leave out `path` and set `status`, and the card shows it as in preparation.
 
@@ -77,7 +77,7 @@ The template's [README](https://github.com/osgeoid/tutorial-template#readme) des
 ## Naming {#naming}
 
 - Lowercase words joined by hyphens, in the language of the tutorial: `qgis-dasar`, `pygrass-climate-analysis`.
-- Do not reuse a name that is already a folder or page of this site, such as `en`, `id`, `assets` or `site_libs`. GitHub's documentation does not say which wins when a project site and a folder of the organisation site share a path, so avoid the clash.
+- Do not reuse a name that is already a folder or page of this site: `en`, `id`, `assets` and `site_libs`, and also `about`, `learn`, `posts`, `blog`, `community`, `events`, `osgeo` and `privacy`, because the tutorial also gets a forwarding page at `osgeo.id/en/<repo>/`. Rendering the site warns if a name clashes. GitHub's documentation does not say which wins when a project site and a folder of the organisation site share a path, so avoid the clash.
 
 ## The card {#the-card}
 
@@ -93,7 +93,7 @@ Each entry in `en/learn/tutorials-list.yml` (English) and `id/learn/tutorials-li
   languages: "English, Bahasa Indonesia"
   time: "About 6 hours"
   maintainer: "Your Name"
-  path: https://osgeo.id/your-repo/   # leave out until it is published
+  path: https://osgeo.id/your-repo/en/  # leave out until it is published
   repo: https://github.com/osgeoid/your-repo
   status: "In preparation"            # optional, shown as a badge
   lang: en                            # en in en/learn/, id in id/learn/
@@ -109,7 +109,7 @@ Each entry in `en/learn/tutorials-list.yml` (English) and `id/learn/tutorials-li
 | `languages` | yes | Languages the tutorial is available in. |
 | `time` | recommended | Honest estimate for a first run through. |
 | `maintainer` | yes | Who answers issues. |
-| `path` | when live | Address of the tutorial site. |
+| `path` | when live | Address of the tutorial's English pages, `https://osgeo.id/<repo>/en/` (`/id/` in the Indonesian list). Publish it in both lists at the same time. |
 | `repo` | recommended | Source repository. |
 | `status` | optional | For example "In preparation" or "Being updated". |
 | `lang` | yes | `en` or `id`: sets the card's labels. |
@@ -123,6 +123,8 @@ A short checklist for the repository itself. The [template](#template) starts yo
 - An environment file (`environment.yml`, `requirements.txt` or similar) with versions.
 - Data: where each dataset comes from, under which licence, and how to download it. Do not commit large data files.
 - A link back to [osgeo.id](https://osgeo.id/) so readers can find the rest of the community.
+- The shared cookie banner: load `https://osgeo.id/assets/js/consent.js` on every page and put links to the [privacy page](../privacy.qmd) and to Cookie settings (`<a href="#" class="consent-settings">`) in the footer. The template already does this. Visitor statistics are then counted, with the visitor's consent, together with the rest of osgeo.id.
+- Nothing loaded from other hosts (fonts, scripts, maps, videos) unless it is needed. If it is, say so in the pull request that adds the card, so the privacy page can name the host.
 
 Questions? Ask on the [mailing list](https://lists.osgeo.org/mailman/listinfo/indonesia) or in the [Telegram group](https://t.me/osgeoid).
 

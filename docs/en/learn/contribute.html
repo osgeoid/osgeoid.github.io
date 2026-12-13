@@ -398,7 +398,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <li><strong>Get a repository.</strong> An owner of the <code>osgeoid</code> organisation creates the repository and gives you write access, or you transfer an existing repository of yours into the organisation. Either way, it can be created from the <a href="#template">template</a>. The repository name becomes the address, so choose it with care (see <a href="#naming">Naming</a>).</li>
 <li><strong>Write and publish.</strong> With the template, follow <a href="#template">Start from the template</a>. With your own setup, build the site and turn on GitHub Pages in the repository settings (from a branch folder such as <code>docs/</code>, or with a GitHub Actions workflow); for Quarto, set <code>site-url: https://osgeo.id/&lt;repo&gt;/</code> in <code>_quarto.yml</code>.</li>
 <li><strong>Ask for a review.</strong> Another member works through the tutorial from scratch and reports where they got stuck. Fix what they found.</li>
-<li><strong>Add the card.</strong> Open a pull request on <a href="https://github.com/osgeoid/osgeoid.github.io"><code>osgeoid.github.io</code></a> that adds an entry to <code>en/learn/tutorials-list.yml</code> and <code>id/learn/tutorials-list.yml</code> (see <a href="#the-card">The card</a>). A maintainer renders the site and merges.</li>
+<li><strong>Add the card.</strong> Open a pull request on <a href="https://github.com/osgeoid/osgeoid.github.io"><code>osgeoid.github.io</code></a> that adds an entry to <code>en/learn/tutorials-list.yml</code> and <code>id/learn/tutorials-list.yml</code> (see <a href="#the-card">The card</a>). A maintainer renders the site and merges. Rendering also creates the short addresses <code>osgeo.id/en/&lt;repo&gt;/</code> and <code>osgeo.id/id/&lt;repo&gt;/</code>, which forward to the tutorial, and warns if the two lists disagree. Which tutorials appear on the home page is the maintainers’ choice.</li>
 </ol>
 <p>A tutorial can be listed before it is finished: leave out <code>path</code> and set <code>status</code>, and the card shows it as in preparation.</p>
 </section>
@@ -425,7 +425,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <h2 class="anchored" data-anchor-id="naming">Naming</h2>
 <ul>
 <li>Lowercase words joined by hyphens, in the language of the tutorial: <code>qgis-dasar</code>, <code>pygrass-climate-analysis</code>.</li>
-<li>Do not reuse a name that is already a folder or page of this site, such as <code>en</code>, <code>id</code>, <code>assets</code> or <code>site_libs</code>. GitHub’s documentation does not say which wins when a project site and a folder of the organisation site share a path, so avoid the clash.</li>
+<li>Do not reuse a name that is already a folder or page of this site: <code>en</code>, <code>id</code>, <code>assets</code> and <code>site_libs</code>, and also <code>about</code>, <code>learn</code>, <code>posts</code>, <code>blog</code>, <code>community</code>, <code>events</code>, <code>osgeo</code> and <code>privacy</code>, because the tutorial also gets a forwarding page at <code>osgeo.id/en/&lt;repo&gt;/</code>. Rendering the site warns if a name clashes. GitHub’s documentation does not say which wins when a project site and a folder of the organisation site share a path, so avoid the clash.</li>
 </ul>
 </section>
 <section id="the-card" class="level2">
@@ -440,7 +440,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <span id="cb4-7"><a href="#cb4-7" aria-hidden="true" tabindex="-1"></a><span class="at">  </span><span class="fu">languages</span><span class="kw">:</span><span class="at"> </span><span class="st">"English, Bahasa Indonesia"</span></span>
 <span id="cb4-8"><a href="#cb4-8" aria-hidden="true" tabindex="-1"></a><span class="at">  </span><span class="fu">time</span><span class="kw">:</span><span class="at"> </span><span class="st">"About 6 hours"</span></span>
 <span id="cb4-9"><a href="#cb4-9" aria-hidden="true" tabindex="-1"></a><span class="at">  </span><span class="fu">maintainer</span><span class="kw">:</span><span class="at"> </span><span class="st">"Your Name"</span></span>
-<span id="cb4-10"><a href="#cb4-10" aria-hidden="true" tabindex="-1"></a><span class="at">  </span><span class="fu">path</span><span class="kw">:</span><span class="at"> https://osgeo.id/your-repo/</span><span class="co">   # leave out until it is published</span></span>
+<span id="cb4-10"><a href="#cb4-10" aria-hidden="true" tabindex="-1"></a><span class="at">  </span><span class="fu">path</span><span class="kw">:</span><span class="at"> https://osgeo.id/your-repo/en/</span><span class="co">  # leave out until it is published</span></span>
 <span id="cb4-11"><a href="#cb4-11" aria-hidden="true" tabindex="-1"></a><span class="at">  </span><span class="fu">repo</span><span class="kw">:</span><span class="at"> https://github.com/osgeoid/your-repo</span></span>
 <span id="cb4-12"><a href="#cb4-12" aria-hidden="true" tabindex="-1"></a><span class="at">  </span><span class="fu">status</span><span class="kw">:</span><span class="at"> </span><span class="st">"In preparation"</span><span class="co">            # optional, shown as a badge</span></span>
 <span id="cb4-13"><a href="#cb4-13" aria-hidden="true" tabindex="-1"></a><span class="at">  </span><span class="fu">lang</span><span class="kw">:</span><span class="at"> en</span><span class="co">                            # en in en/learn/, id in id/learn/</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
@@ -501,7 +501,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <tr class="odd">
 <td><code>path</code></td>
 <td>when live</td>
-<td>Address of the tutorial site.</td>
+<td>Address of the tutorial’s English pages, <code>https://osgeo.id/&lt;repo&gt;/en/</code> (<code>/id/</code> in the Indonesian list). Publish it in both lists at the same time.</td>
 </tr>
 <tr class="even">
 <td><code>repo</code></td>
@@ -530,6 +530,8 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <li>An environment file (<code>environment.yml</code>, <code>requirements.txt</code> or similar) with versions.</li>
 <li>Data: where each dataset comes from, under which licence, and how to download it. Do not commit large data files.</li>
 <li>A link back to <a href="https://osgeo.id/">osgeo.id</a> so readers can find the rest of the community.</li>
+<li>The shared cookie banner: load <code>https://osgeo.id/assets/js/consent.js</code> on every page and put links to the <a href="../../en/privacy.html">privacy page</a> and to Cookie settings (<code>&lt;a href="#" class="consent-settings"&gt;</code>) in the footer. The template already does this. Visitor statistics are then counted, with the visitor’s consent, together with the rest of osgeo.id.</li>
+<li>Nothing loaded from other hosts (fonts, scripts, maps, videos) unless it is needed. If it is, say so in the pull request that adds the card, so the privacy page can name the host.</li>
 </ul>
 <p>Questions? Ask on the <a href="https://lists.osgeo.org/mailman/listinfo/indonesia">mailing list</a> or in the <a href="https://t.me/osgeoid">Telegram group</a>.</p>
 </section>

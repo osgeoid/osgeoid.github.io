@@ -4,31 +4,23 @@ pagetitle: "Privasi"
 description: "Apa yang dikumpulkan osgeo.id dan tutorial-tutorialnya, layanan pihak ketiga yang terlibat, dan cara menolaknya."
 ---
 
-<!-- Fakta di halaman ini dicek pada 2026-12-06 terhadap situs utama hasil
-     render dan halaman templat serta lima tutorial yang sudah tayang
-     (tutorial-template, pygrass-climate-analysis, postgis-crop-insurance,
-     traveling-salesman-problem, gdal-oneliners; open-elevation dicek dengan
-     cara yang sama pada halaman tayangnya pada 2026-12-13):
-     - Google Analytics ditahan oleh banner persetujuan (assets/js/consent.js,
-       dimuat oleh situs utama dan setiap tutorial), yang baru menambahkan
-       skripnya setelah "Izinkan" diklik;
-     - situs utama tidak memuat apa pun dari host lain; sebagian halaman
-       tutorial yang dibuat dari notebook memuat jquery 3.5.1 dan requirejs
-       2.3.6 dari cdn.jsdelivr.net, yang ditambahkan Quarto untuk sebagian
-       jenis keluaran notebook (ditemukan di templat, pygrass, postgis, dan
-       traveling-salesman-problem; gdal-oneliners dan open-elevation tidak
-       memuat apa pun dari host lain);
-     - tidak ada situs yang memasang cookie sendiri; kunci penyimpanan
-       perambannya adalah osgeoid-analytics-consent (consent.js) dan
-       osgeoid-lang-hint-dismissed (assets/html/lang-switcher.html, dan file
-       yang sama di setiap tutorial).
-     sentinel1-ship-detection ditambahkan pada 2026-12-10, dicek pada situsnya
-     yang dirender sebelum tayang: halaman babnya tidak memuat apa pun dari
-     host lain; petanya (en/map/, id/map/) memuat maplibre-gl 6.21.0 (JS dan
-     CSS) dari unpkg.com dan peta dasar dari tiles.openfreemap.org, dan tidak
-     memuat consent.js.
-     Cek ulang setiap kali menambah embed, formulir, atau skrip eksternal, di
-     sini maupun di tutorial. -->
+<!-- Halaman ini menjelaskan host luar, bukan tutorial: menambah tutorial tidak
+     perlu mengubah halaman ini, kecuali tutorial itu memuat sesuatu dari host
+     yang belum disebut di sini.
+     Cek dengan `python tools/hosts.py`. Skrip itu menelusuri situs utama dan
+     setiap tutorial yang tayang di osgeo.id, mendaftar setiap host luar yang
+     dimuat halamannya, dan memeriksa apakah kedua halaman privasi menyebutnya.
+     Terakhir dijalankan 2026-12-13: 224 halaman di 8 situs. Host yang
+     ditemukan: cdn.jsdelivr.net (jQuery dan RequireJS, di halaman notebook
+     empat tutorial), unpkg.com dan tiles.openfreemap.org (dua halaman peta
+     kapal sentinel1-ship-detection, yang tidak memuat consent.js), dan
+     www.googletagmanager.com, yang baru ditambahkan assets/js/consent.js
+     setelah "Izinkan".
+     Kunci penyimpanan peramban adalah osgeoid-analytics-consent
+     (assets/js/consent.js) dan osgeoid-lang-hint-dismissed
+     (assets/html/lang-switcher.html, dan file yang sama di setiap tutorial);
+     tidak ada situs yang memasang cookie sendiri (dibaca dari kodenya, tidak
+     diperiksa oleh skrip). -->
 
 ::: {.page-header}
 # Privasi
@@ -42,7 +34,7 @@ Singkatnya: OSGeo Indonesia tidak menyimpan basis data pengunjung, tidak menjual
 
 Halaman ini berlaku untuk situs utama dan setiap tutorial yang diterbitkan di osgeo.id, misalnya [osgeo.id/traveling-salesman-problem](https://osgeo.id/traveling-salesman-problem/). Semuanya memakai satu banner persetujuan dan satu pilihan.
 
-*Terakhir ditinjau 6 Desember 2026.*
+*Terakhir ditinjau 13 Desember 2026.*
 
 ## Yang kami kumpulkan sendiri
 
@@ -73,7 +65,7 @@ Memblokir atau menghapus cookie tidak merusak apa pun di sini, dan setiap halama
 - **Hosting.** Situs ini dan tutorial-tutorialnya diterbitkan dengan [GitHub Pages](https://docs.github.com/en/pages), jadi GitHub melayani setiap permintaan dan mencatatnya seperti server web pada umumnya.
 - **Font, gambar, dan kode** di situs utama disajikan dari osgeo.id sendiri, bukan dari CDN font atau skrip.
 - **Sebagian halaman tutorial yang dibuat dari notebook** juga memuat dua pustaka kode kecil, jQuery dan RequireJS, dari jaringan [jsDelivr](https://www.jsdelivr.com/), yang ditambahkan Quarto untuk sebagian jenis keluaran notebook. Peramban Anda mengambilnya tanpa bertanya, sehingga jsDelivr menerima alamat IP Anda seperti server web pada umumnya, sesuai [kebijakan privasinya](https://www.jsdelivr.com/terms/privacy-policy).
-- **Peta kapal** pada tutorial *Deteksi kapal dengan Sentinel-1* memuat pustaka petanya, MapLibre GL JS, dari [unpkg](https://unpkg.com/) dan peta dasarnya dari [OpenFreeMap](https://openfreemap.org/). Peramban Anda mengambilnya saat peta dibuka, sehingga layanan tersebut menerima alamat IP Anda seperti server web pada umumnya. Peta ini tidak memuat Analytics.
+- **Peta interaktif** di sebagian tutorial memuat pustaka petanya, MapLibre GL JS, dari [unpkg](https://unpkg.com/) dan peta dasarnya dari [OpenFreeMap](https://openfreemap.org/). Peramban Anda mengambilnya saat peta dibuka, sehingga layanan tersebut menerima alamat IP Anda seperti server web pada umumnya. Halaman peta yang tidak menampilkan banner cookie juga tidak memuat Analytics.
 - **Tautan** ke situs lain hanyalah tautan. Tidak ada yang dimuat dari sana sampai Anda mengekliknya.
 - **Bahasa.** Membuka `osgeo.id/` mengarahkan Anda ke halaman berbahasa Indonesia atau Inggris berdasarkan pengaturan bahasa peramban, dan diproses langsung di peramban Anda. Lokasi Anda tidak dilacak.
 

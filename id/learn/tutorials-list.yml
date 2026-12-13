@@ -3,6 +3,8 @@
 # Satu entri per tutorial. Daftar berbahasa Inggris ada di en/learn/tutorials-list.yml:
 # tambahkan setiap tutorial ke keduanya, dengan teks dalam bahasa masing-masing.
 # Penjelasan setiap isian: id/learn/contribute.qmd, bagian "Kartu tutorial".
+# Setiap kartu yang punya `path` juga mendapat halaman penerus en/<repo>/ dan id/<repo>/,
+# yang ditulis tools/tutorials.py saat situs dirender.
 
 - title: "Analisis kekeringan dan musim hujan dengan GRASS dan Python"
   description: >

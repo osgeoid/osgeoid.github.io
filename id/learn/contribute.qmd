@@ -38,7 +38,7 @@ Bahasa Inggris, bahasa Indonesia, atau keduanya sama-sama diterima. Tutorial dal
 2. **Dapatkan repositori.** Pemilik (owner) organisasi `osgeoid` membuatkan repositori dan memberi Anda akses tulis, atau Anda memindahkan (transfer) repositori milik Anda ke organisasi. Keduanya bisa dibuat dari [templat](#template). Nama repositori menjadi alamatnya, jadi pilihlah dengan cermat (lihat [Penamaan](#naming)).
 3. **Tulis dan terbitkan.** Jika memakai templat, ikuti [Mulai dari templat](#template). Jika memakai susunan sendiri, bangun situsnya lalu aktifkan GitHub Pages di pengaturan repositori (dari folder sebuah branch, misalnya `docs/`, atau lewat workflow GitHub Actions); untuk Quarto, isi `site-url: https://osgeo.id/<repo>/` di `_quarto.yml`.
 4. **Minta tinjauan.** Seorang anggota lain mencoba tutorialnya dari awal dan melaporkan bagian yang membuatnya tersendat. Perbaiki temuannya.
-5. **Tambahkan kartunya.** Buka pull request di [`osgeoid.github.io`](https://github.com/osgeoid/osgeoid.github.io) yang menambahkan entri ke `en/learn/tutorials-list.yml` dan `id/learn/tutorials-list.yml` (lihat [Kartu tutorial](#the-card)). Maintainer akan merender situs dan melakukan merge.
+5. **Tambahkan kartunya.** Buka pull request di [`osgeoid.github.io`](https://github.com/osgeoid/osgeoid.github.io) yang menambahkan entri ke `en/learn/tutorials-list.yml` dan `id/learn/tutorials-list.yml` (lihat [Kartu tutorial](#the-card)). Maintainer akan merender situs dan melakukan merge. Proses render juga membuat alamat pendek `osgeo.id/id/<repo>/` dan `osgeo.id/en/<repo>/` yang meneruskan ke tutorial, dan memberi peringatan jika kedua daftar tidak cocok. Tutorial mana yang tampil di beranda ditentukan oleh maintainer.
 
 Tutorial boleh didaftarkan sebelum selesai: kosongkan `path` dan isi `status`, maka kartunya tampil sebagai sedang disiapkan.
 
@@ -77,7 +77,7 @@ Anda memerlukan Git, conda (atau mamba), dan [Quarto](https://quarto.org/docs/ge
 ## Penamaan {#naming}
 
 - Huruf kecil yang disambung tanda hubung, dalam bahasa tutorialnya: `qgis-dasar`, `pygrass-climate-analysis`.
-- Jangan memakai nama yang sudah menjadi folder atau halaman situs ini, misalnya `en`, `id`, `assets`, atau `site_libs`. Dokumentasi GitHub tidak menjelaskan mana yang menang bila situs proyek dan folder situs organisasi memakai path yang sama, jadi hindari bentrokan itu.
+- Jangan memakai nama yang sudah menjadi folder atau halaman situs ini: `en`, `id`, `assets`, dan `site_libs`, juga `about`, `learn`, `posts`, `blog`, `community`, `events`, `osgeo`, dan `privacy`, karena tutorial juga mendapat halaman penerus di `osgeo.id/id/<repo>/`. Render situs akan memberi peringatan jika namanya bentrok. Dokumentasi GitHub tidak menjelaskan mana yang menang bila situs proyek dan folder situs organisasi memakai path yang sama, jadi hindari bentrokan itu.
 
 ## Kartu tutorial {#the-card}
 
@@ -93,7 +93,7 @@ Setiap entri di `en/learn/tutorials-list.yml` (Inggris) dan `id/learn/tutorials-
   languages: "Inggris, Bahasa Indonesia"
   time: "Sekitar 6 jam"
   maintainer: "Nama Anda"
-  path: https://osgeo.id/repo-anda/   # kosongkan sampai terbit
+  path: https://osgeo.id/repo-anda/id/  # kosongkan sampai terbit
   repo: https://github.com/osgeoid/repo-anda
   status: "Sedang disiapkan"          # opsional, tampil sebagai lencana
   lang: id                            # id di id/learn/, en di en/learn/
@@ -109,7 +109,7 @@ Setiap entri di `en/learn/tutorials-list.yml` (Inggris) dan `id/learn/tutorials-
 | `languages` | ya | Bahasa yang tersedia. |
 | `time` | disarankan | Perkiraan jujur untuk pertama kali mengerjakan. |
 | `maintainer` | ya | Siapa yang menjawab issue. |
-| `path` | saat tayang | Alamat situs tutorial. |
+| `path` | saat tayang | Alamat halaman bahasa Indonesia tutorial, `https://osgeo.id/<repo>/id/` (`/en/` di daftar bahasa Inggris). Isi di kedua daftar sekaligus. |
 | `repo` | disarankan | Repositori kode sumber. |
 | `status` | opsional | Misalnya "Sedang disiapkan" atau "Sedang diperbarui". |
 | `lang` | ya | `id` atau `en`: menentukan bahasa label kartu. |
@@ -123,6 +123,8 @@ Daftar periksa singkat untuk repositorinya. [Templat](#template) sudah menyediak
 - Berkas lingkungan (`environment.yml`, `requirements.txt`, atau sejenisnya) lengkap dengan versinya.
 - Data: asal setiap dataset, lisensinya, dan cara mengunduhnya. Jangan meng-commit berkas data yang besar.
 - Tautan kembali ke [osgeo.id](https://osgeo.id/) agar pembaca bisa menemukan bagian lain komunitas ini.
+- Banner cookie bersama: muat `https://osgeo.id/assets/js/consent.js` di setiap halaman dan pasang tautan ke [halaman privasi](../privacy.qmd) dan Pengaturan cookie (`<a href="#" class="consent-settings">`) di footer. Templat sudah melakukannya. Statistik pengunjung lalu dihitung, dengan persetujuan pengunjung, bersama bagian lain osgeo.id.
+- Tidak memuat apa pun dari host lain (font, skrip, peta, video) kecuali memang perlu. Jika perlu, sebutkan di pull request yang menambahkan kartunya, agar halaman privasi bisa mencantumkan host tersebut.
 
 Ada pertanyaan? Tanyakan di [milis](https://lists.osgeo.org/mailman/listinfo/indonesia) atau [grup Telegram](https://t.me/osgeoid).
 

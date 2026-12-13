@@ -4,29 +4,20 @@ pagetitle: "Privacy"
 description: "What osgeo.id and its tutorials collect, the third-party services involved, and how to say no."
 ---
 
-<!-- Facts on this page were checked on 2026-12-06 against the rendered main
-     site and the live pages of the template and the five tutorials
-     (tutorial-template, pygrass-climate-analysis, postgis-crop-insurance,
-     traveling-salesman-problem, gdal-oneliners; open-elevation was checked
-     the same way on its live pages on 2026-12-13):
-     - Google Analytics is held back by the consent banner (assets/js/consent.js,
-       loaded by the main site and every tutorial), which adds the script only
-       after "Allow";
-     - the main site loads nothing from other hosts; some tutorial pages made
-       from notebooks load jquery 3.5.1 and requirejs 2.3.6 from
-       cdn.jsdelivr.net, added by Quarto for some notebook output (found in
-       the template, pygrass, postgis and traveling-salesman-problem;
-       gdal-oneliners and open-elevation load nothing from other hosts);
-     - no site sets cookies of its own; the browser-storage keys are
-       osgeoid-analytics-consent (consent.js) and osgeoid-lang-hint-dismissed
-       (assets/html/lang-switcher.html, and the same file in each tutorial).
-     sentinel1-ship-detection was added on 2026-12-10, checked on its site
-     rendered before it went live: its chapter pages load nothing from other
-     hosts; its map (en/map/, id/map/) loads maplibre-gl 6.21.0 (JS and CSS)
-     from unpkg.com and the base map from tiles.openfreemap.org, and does not
-     load consent.js.
-     Re-check after adding any embed, form or external script, here or in a
-     tutorial. -->
+<!-- This page describes outside hosts, not tutorials: adding a tutorial needs no
+     change here unless it loads from a host this page does not name yet.
+     Check with `python tools/hosts.py`. It crawls the main site and every
+     published tutorial on osgeo.id, lists each outside host their pages load
+     from, and says whether both privacy pages name it.
+     Last run 2026-12-13: 224 pages on 8 sites. Hosts found: cdn.jsdelivr.net
+     (jQuery and RequireJS, on notebook pages of four tutorials), unpkg.com and
+     tiles.openfreemap.org (the two ship map pages of sentinel1-ship-detection,
+     which do not load consent.js), and www.googletagmanager.com, which
+     assets/js/consent.js adds only after "Allow".
+     The browser-storage keys are osgeoid-analytics-consent (assets/js/consent.js)
+     and osgeoid-lang-hint-dismissed (assets/html/lang-switcher.html, and the same
+     file in each tutorial); no site sets cookies of its own (read from the code,
+     not checked by the script). -->
 
 ::: {.page-header}
 # Privacy
@@ -40,7 +31,7 @@ The short version: OSGeo Indonesia keeps no database of visitors, sells nothing 
 
 This page covers the main site and every tutorial published under osgeo.id, such as [osgeo.id/traveling-salesman-problem](https://osgeo.id/traveling-salesman-problem/). They share one consent banner and one choice.
 
-*Last reviewed 6 December 2026.*
+*Last reviewed 13 December 2026.*
 
 ## What we collect directly
 
@@ -71,7 +62,7 @@ Blocking or clearing cookies will not break anything here, and every page is rea
 - **Hosting.** The site and the tutorials are published with [GitHub Pages](https://docs.github.com/en/pages), so GitHub serves every request and logs it the way any web server does.
 - **Fonts, images and code** on the main site are served from osgeo.id itself, not from font or script CDNs.
 - **Some tutorial pages made from notebooks** also load two small code libraries, jQuery and RequireJS, from the [jsDelivr](https://www.jsdelivr.com/) network, which Quarto adds for some kinds of notebook output. Your browser fetches them without asking, so jsDelivr receives your IP address the way any web server does, under its own [privacy policy](https://www.jsdelivr.com/terms/privacy-policy).
-- **The ship map** of the tutorial *Ship detection with Sentinel-1* loads its map library, MapLibre GL JS, from [unpkg](https://unpkg.com/) and its base map from [OpenFreeMap](https://openfreemap.org/). Your browser fetches them when the map opens, so these services receive your IP address the way any web server does. The map does not load Analytics.
+- **Interactive maps** in some tutorials load their map library, MapLibre GL JS, from [unpkg](https://unpkg.com/) and their base maps from [OpenFreeMap](https://openfreemap.org/). Your browser fetches them when a map opens, so these services receive your IP address the way any web server does. A map page that does not show the cookie banner does not load Analytics either.
 - **Links** to other sites are just links. Nothing loads from them until you click.
 - **Language.** Opening `osgeo.id/` sends you to the Indonesian or English pages using your browser's language setting, worked out in your browser. Your location is not looked up.
 

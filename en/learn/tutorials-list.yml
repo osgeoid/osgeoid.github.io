@@ -3,6 +3,8 @@
 # One entry per tutorial. The Indonesian list is id/learn/tutorials-list.yml:
 # add every tutorial to both, with text in that language.
 # Field reference: learn/contribute.qmd, "The card".
+# Each card with a `path` also gets forwarding pages en/<repo>/ and id/<repo>/, written by
+# tools/tutorials.py when the site is rendered.
 
 - title: "Drought and rainy-season analysis with GRASS and Python"
   description: >

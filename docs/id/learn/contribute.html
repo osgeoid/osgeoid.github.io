@@ -398,7 +398,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <li><strong>Dapatkan repositori.</strong> Pemilik (owner) organisasi <code>osgeoid</code> membuatkan repositori dan memberi Anda akses tulis, atau Anda memindahkan (transfer) repositori milik Anda ke organisasi. Keduanya bisa dibuat dari <a href="#template">templat</a>. Nama repositori menjadi alamatnya, jadi pilihlah dengan cermat (lihat <a href="#naming">Penamaan</a>).</li>
 <li><strong>Tulis dan terbitkan.</strong> Jika memakai templat, ikuti <a href="#template">Mulai dari templat</a>. Jika memakai susunan sendiri, bangun situsnya lalu aktifkan GitHub Pages di pengaturan repositori (dari folder sebuah branch, misalnya <code>docs/</code>, atau lewat workflow GitHub Actions); untuk Quarto, isi <code>site-url: https://osgeo.id/&lt;repo&gt;/</code> di <code>_quarto.yml</code>.</li>
 <li><strong>Minta tinjauan.</strong> Seorang anggota lain mencoba tutorialnya dari awal dan melaporkan bagian yang membuatnya tersendat. Perbaiki temuannya.</li>
-<li><strong>Tambahkan kartunya.</strong> Buka pull request di <a href="https://github.com/osgeoid/osgeoid.github.io"><code>osgeoid.github.io</code></a> yang menambahkan entri ke <code>en/learn/tutorials-list.yml</code> dan <code>id/learn/tutorials-list.yml</code> (lihat <a href="#the-card">Kartu tutorial</a>). Maintainer akan merender situs dan melakukan merge.</li>
+<li><strong>Tambahkan kartunya.</strong> Buka pull request di <a href="https://github.com/osgeoid/osgeoid.github.io"><code>osgeoid.github.io</code></a> yang menambahkan entri ke <code>en/learn/tutorials-list.yml</code> dan <code>id/learn/tutorials-list.yml</code> (lihat <a href="#the-card">Kartu tutorial</a>). Maintainer akan merender situs dan melakukan merge. Proses render juga membuat alamat pendek <code>osgeo.id/id/&lt;repo&gt;/</code> dan <code>osgeo.id/en/&lt;repo&gt;/</code> yang meneruskan ke tutorial, dan memberi peringatan jika kedua daftar tidak cocok. Tutorial mana yang tampil di beranda ditentukan oleh maintainer.</li>
 </ol>
 <p>Tutorial boleh didaftarkan sebelum selesai: kosongkan <code>path</code> dan isi <code>status</code>, maka kartunya tampil sebagai sedang disiapkan.</p>
 </section>
@@ -425,7 +425,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <h2 class="anchored" data-anchor-id="naming">Penamaan</h2>
 <ul>
 <li>Huruf kecil yang disambung tanda hubung, dalam bahasa tutorialnya: <code>qgis-dasar</code>, <code>pygrass-climate-analysis</code>.</li>
-<li>Jangan memakai nama yang sudah menjadi folder atau halaman situs ini, misalnya <code>en</code>, <code>id</code>, <code>assets</code>, atau <code>site_libs</code>. Dokumentasi GitHub tidak menjelaskan mana yang menang bila situs proyek dan folder situs organisasi memakai path yang sama, jadi hindari bentrokan itu.</li>
+<li>Jangan memakai nama yang sudah menjadi folder atau halaman situs ini: <code>en</code>, <code>id</code>, <code>assets</code>, dan <code>site_libs</code>, juga <code>about</code>, <code>learn</code>, <code>posts</code>, <code>blog</code>, <code>community</code>, <code>events</code>, <code>osgeo</code>, dan <code>privacy</code>, karena tutorial juga mendapat halaman penerus di <code>osgeo.id/id/&lt;repo&gt;/</code>. Render situs akan memberi peringatan jika namanya bentrok. Dokumentasi GitHub tidak menjelaskan mana yang menang bila situs proyek dan folder situs organisasi memakai path yang sama, jadi hindari bentrokan itu.</li>
 </ul>
 </section>
 <section id="the-card" class="level2">
@@ -440,7 +440,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <span id="cb4-7"><a href="#cb4-7" aria-hidden="true" tabindex="-1"></a><span class="at">  </span><span class="fu">languages</span><span class="kw">:</span><span class="at"> </span><span class="st">"Inggris, Bahasa Indonesia"</span></span>
 <span id="cb4-8"><a href="#cb4-8" aria-hidden="true" tabindex="-1"></a><span class="at">  </span><span class="fu">time</span><span class="kw">:</span><span class="at"> </span><span class="st">"Sekitar 6 jam"</span></span>
 <span id="cb4-9"><a href="#cb4-9" aria-hidden="true" tabindex="-1"></a><span class="at">  </span><span class="fu">maintainer</span><span class="kw">:</span><span class="at"> </span><span class="st">"Nama Anda"</span></span>
-<span id="cb4-10"><a href="#cb4-10" aria-hidden="true" tabindex="-1"></a><span class="at">  </span><span class="fu">path</span><span class="kw">:</span><span class="at"> https://osgeo.id/repo-anda/</span><span class="co">   # kosongkan sampai terbit</span></span>
+<span id="cb4-10"><a href="#cb4-10" aria-hidden="true" tabindex="-1"></a><span class="at">  </span><span class="fu">path</span><span class="kw">:</span><span class="at"> https://osgeo.id/repo-anda/id/</span><span class="co">  # kosongkan sampai terbit</span></span>
 <span id="cb4-11"><a href="#cb4-11" aria-hidden="true" tabindex="-1"></a><span class="at">  </span><span class="fu">repo</span><span class="kw">:</span><span class="at"> https://github.com/osgeoid/repo-anda</span></span>
 <span id="cb4-12"><a href="#cb4-12" aria-hidden="true" tabindex="-1"></a><span class="at">  </span><span class="fu">status</span><span class="kw">:</span><span class="at"> </span><span class="st">"Sedang disiapkan"</span><span class="co">          # opsional, tampil sebagai lencana</span></span>
 <span id="cb4-13"><a href="#cb4-13" aria-hidden="true" tabindex="-1"></a><span class="at">  </span><span class="fu">lang</span><span class="kw">:</span><span class="at"> id</span><span class="co">                            # id di id/learn/, en di en/learn/</span></span></code></pre></div><button title="Salin ke Papan Klip" class="code-copy-button"><i class="bi"></i></button></div>
@@ -501,7 +501,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <tr class="odd">
 <td><code>path</code></td>
 <td>saat tayang</td>
-<td>Alamat situs tutorial.</td>
+<td>Alamat halaman bahasa Indonesia tutorial, <code>https://osgeo.id/&lt;repo&gt;/id/</code> (<code>/en/</code> di daftar bahasa Inggris). Isi di kedua daftar sekaligus.</td>
 </tr>
 <tr class="even">
 <td><code>repo</code></td>
@@ -530,6 +530,8 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <li>Berkas lingkungan (<code>environment.yml</code>, <code>requirements.txt</code>, atau sejenisnya) lengkap dengan versinya.</li>
 <li>Data: asal setiap dataset, lisensinya, dan cara mengunduhnya. Jangan meng-commit berkas data yang besar.</li>
 <li>Tautan kembali ke <a href="https://osgeo.id/">osgeo.id</a> agar pembaca bisa menemukan bagian lain komunitas ini.</li>
+<li>Banner cookie bersama: muat <code>https://osgeo.id/assets/js/consent.js</code> di setiap halaman dan pasang tautan ke <a href="../../id/privacy.html">halaman privasi</a> dan Pengaturan cookie (<code>&lt;a href="#" class="consent-settings"&gt;</code>) di footer. Templat sudah melakukannya. Statistik pengunjung lalu dihitung, dengan persetujuan pengunjung, bersama bagian lain osgeo.id.</li>
+<li>Tidak memuat apa pun dari host lain (font, skrip, peta, video) kecuali memang perlu. Jika perlu, sebutkan di pull request yang menambahkan kartunya, agar halaman privasi bisa mencantumkan host tersebut.</li>
 </ul>
 <p>Ada pertanyaan? Tanyakan di <a href="https://lists.osgeo.org/mailman/listinfo/indonesia">milis</a> atau <a href="https://t.me/osgeoid">grup Telegram</a>.</p>
 </section>

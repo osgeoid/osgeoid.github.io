@@ -26,7 +26,7 @@ en/                  English: index, community, events, blog, osgeo, privacy
 en/about/            About menu: osgeoid (OSGeo Indonesia), brand, contact
 en/learn/            Learn menu: tutorials (cards from tutorials-list.yml), software, contribute
 en/posts/            English blog posts
-en/<tutorial>/       one forwarding page per tutorial (see Tutorials below)
+en/<tutorial>/       one forwarding page per tutorial, written by tools/tutorials.py
 id/                  Bahasa Indonesia, mirroring en/ path for path
 _quarto.yml          site config, bilingual navbar, footer
 assets/css/          theme (custom.scss: brand colours, compass-point banners) and fonts.css
@@ -38,6 +38,10 @@ assets/symbols/      OSGeo project symbols for the Software and OSGeo pages
 assets/hero/         home page background (Sentinel-2 composite) and the scripts that
                      made it; its README holds the source and licence
 assets/photos/       photos used on pages (the 2019 meetup on About)
+tools/tutorials.py   runs before every render: checks the tutorial lists, writes the
+                     forwarding pages
+tools/hosts.py       run by hand: lists the outside hosts every published page loads
+                     from and checks the privacy pages name them
 assets/html/         lang-switcher.html (EN/ID toggle, language hint), events-filter.html
                      (hides past events) and consent.html, which loads assets/js/consent.js
 assets/js/consent.js consent banner and Google Analytics (only after consent; see
@@ -78,22 +82,43 @@ at `https://osgeo.id/<repo>/`. The Learn page only lists them, from
 ([live example](https://osgeo.id/tutorial-template/)); if its setup steps change, update
 the "Start from the template" section in both `contribute.qmd` files.
 
-Listing a published tutorial takes four files here:
+To list a tutorial, add an entry to `en/learn/tutorials-list.yml` and one to
+`id/learn/tutorials-list.yml`, each in its own language (fields: "The card" in
+`contribute.qmd`), then render. Nothing else is needed.
 
-1. An entry in `en/learn/tutorials-list.yml` and one in `id/learn/tutorials-list.yml`,
-   each in its own language (fields: "The card" in `contribute.qmd`).
-2. A forwarding page at `en/<repo>/index.qmd` and one at `id/<repo>/index.qmd`.
-   Readers who guess the site's language-first pattern (`osgeo.id/en/<repo>/`) would
-   otherwise get a 404; the page sends them to `osgeo.id/<repo>/en/`. Copy an existing
-   one, such as `en/gdal-oneliners/index.qmd`, and change the name and title.
+Rendering runs [`tools/tutorials.py`](tools/tutorials.py) first (`pre-render` in
+`_quarto.yml`). For every card with a `path` it writes a forwarding page at
+`en/<repo>/index.qmd` and `id/<repo>/index.qmd`, so readers who guess the site's
+language-first pattern (`osgeo.id/en/<repo>/`) are sent to `osgeo.id/<repo>/en/`
+instead of a 404. It removes them again when a card goes. Do not edit those pages: edit
+the card. Commit the pages it writes along with `docs/`.
+
+If the two lists disagree, a `path` is malformed, or a tutorial's name clashes with a
+folder of this site, it prints a `WARNING` and leaves the forwarding pages as they were.
+It never fails the render, because a failed pre-render step leaves no `docs/` at all
+(Quarto 1.11.9). So read the render output after changing the lists, or check first:
+
+```
+python tools/tutorials.py --check
+```
 
 The Tutorials page shows every entry, with a filter box and a category list (from each
 entry's `categories`). The home page shows only the tutorials named by `repo` under
 `include` in both `index.qmd` files: add a tutorial there to feature it on the home page.
 
 Every tutorial loads the consent banner and Analytics from this site
-(`assets/js/consent.js`). When a tutorial adds anything that loads from another host
-(an embed, a font, a script), update both `privacy.qmd` files.
+(`assets/js/consent.js`). The privacy pages describe outside hosts, not tutorials, so a
+new tutorial needs no change there unless it loads from a host they do not name yet.
+After a tutorial is published or changed, check:
+
+```
+python tools/hosts.py
+```
+
+It crawls the main site and every published tutorial on osgeo.id (about two minutes),
+lists each outside host their pages load from, and exits 1 when a host is missing from
+either `privacy.qmd`. It also lists pages that do not load the consent banner. If you
+change a privacy page, update the "Last run" note at its top and the review date.
 
 ### Editing
 

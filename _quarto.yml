@@ -1,6 +1,9 @@
 project:
   type: website
   output-dir: docs
+  # Checks the two tutorial lists and writes the forwarding pages en/<repo>/ and
+  # id/<repo>/ from them before every render. Needs Python with PyYAML.
+  pre-render: tools/tutorials.py
   # CONTRIBUTING.md and README.md are for GitHub, not pages on the site.
   render:
     - "index.qmd"
