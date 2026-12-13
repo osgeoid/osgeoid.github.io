@@ -22,16 +22,22 @@ is no CI build step, so **you must render before you push**.
 
 ```
 index.qmd            root page: sends visitors to id/ or en/ by browser language
-en/                  English: index, community, events, blog, osgeo
+en/                  English: index, community, events, blog, osgeo, privacy
 en/about/            About menu: osgeoid (OSGeo Indonesia), brand, contact
 en/learn/            Learn menu: tutorials (cards from tutorials-list.yml), software, contribute
 en/posts/            English blog posts
+en/<tutorial>/       one forwarding page per tutorial (see Tutorials below)
 id/                  Bahasa Indonesia, mirroring en/ path for path
 _quarto.yml          site config, bilingual navbar, footer
 assets/css/          theme (custom.scss: brand colours, compass-point banners) and fonts.css
+assets/fonts/        Miriam Libre and Sintony web fonts, with their OFL licences
 assets/i18n.lua      render-time language pairing (fails the render on a broken pair)
 assets/listing/      card template for the tutorial listings
 assets/brand/logo/   all OSGeo Indonesia and OSGeo logos (copied from osgeoid/branding)
+assets/symbols/      OSGeo project symbols for the Software and OSGeo pages
+assets/hero/         home page background (Sentinel-2 composite) and the scripts that
+                     made it; its README holds the source and licence
+assets/photos/       photos used on pages (the 2019 meetup on About)
 assets/html/         lang-switcher.html (EN/ID toggle, language hint), events-filter.html
                      (hides past events) and consent.html, which loads assets/js/consent.js
 assets/js/consent.js consent banner and Google Analytics (only after consent; see
@@ -71,6 +77,22 @@ at `https://osgeo.id/<repo>/`. The Learn page only lists them, from
 [`osgeoid/tutorial-template`](https://github.com/osgeoid/tutorial-template)
 ([live example](https://osgeo.id/tutorial-template/)); if its setup steps change, update
 the "Start from the template" section in both `contribute.qmd` files.
+
+Listing a published tutorial takes four files here:
+
+1. An entry in `en/learn/tutorials-list.yml` and one in `id/learn/tutorials-list.yml`,
+   each in its own language (fields: "The card" in `contribute.qmd`).
+2. A forwarding page at `en/<repo>/index.qmd` and one at `id/<repo>/index.qmd`.
+   Readers who guess the site's language-first pattern (`osgeo.id/en/<repo>/`) would
+   otherwise get a 404; the page sends them to `osgeo.id/<repo>/en/`. Copy an existing
+   one, such as `en/gdal-oneliners/index.qmd`, and change the name and title.
+
+The home page shows only the first three entries of the list (`max-items: 3` in both
+`index.qmd` files), in the order they appear; the Tutorials page shows all of them.
+
+Every tutorial loads the consent banner and Analytics from this site
+(`assets/js/consent.js`). When a tutorial adds anything that loads from another host
+(an embed, a font, a script), update both `privacy.qmd` files.
 
 ### Editing
 
