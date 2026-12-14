@@ -22,7 +22,7 @@ is no CI build step, so **you must render before you push**.
 
 ```
 index.qmd            root page: sends visitors to id/ or en/ by browser language
-en/                  English: index, community, events, blog, osgeo, privacy
+en/                  English: index, community, contributors, events, blog, osgeo, privacy
 en/about/            About menu: osgeoid (OSGeo Indonesia), brand, contact
 en/learn/            Learn menu: tutorials (cards from tutorials-list.yml), software, contribute
 en/posts/            English blog posts
@@ -42,6 +42,9 @@ tools/tutorials.py   runs before every render: checks the tutorial lists, writes
                      forwarding pages
 tools/hosts.py       run by hand: lists the outside hosts every published page loads
                      from and checks the privacy pages name them
+tools/contributors.py  runs before every render: scores contributions and writes the
+                     contributors board (settings in contributors.yml, GitHub activity
+                     in contributors-github.json)
 assets/html/         lang-switcher.html (EN/ID toggle, language hint), events-filter.html
                      (hides past events) and consent.html, which loads assets/js/consent.js
 assets/js/consent.js consent banner and Google Analytics (only after consent; see
@@ -119,6 +122,36 @@ It crawls the main site and every published tutorial on osgeo.id (about two minu
 lists each outside host their pages load from, and exits 1 when a host is missing from
 either `privacy.qmd`. It also lists pages that do not load the consent banner. If you
 change a privacy page, update the "Last run" note at its top and the review date.
+
+### Contributors board
+
+The Contributors page (`en/contributors.qmd`, `id/contributors.qmd`, in the Community
+menu) ranks people by points, and the home page shows the top three. Rendering runs
+[`tools/contributors.py`](tools/contributors.py) after `tutorials.py`. It counts:
+
+- tutorials, from `maintainer` in the two `tutorials-list.yml` files;
+- posts and translations, from `author` (and the optional `translator`) in each post;
+- commits and merged pull requests in every public repository of the `osgeoid`
+  organisation, from the snapshot `tools/contributors-github.json`.
+
+It writes `_contributors-board.md` and `_contributors-top.md` under `en/` and `id/`,
+which the pages include. Do not edit those four files; commit them along with `docs/`.
+Like `tutorials.py`, it warns and never fails the render.
+
+A render never contacts GitHub. To bring commits and pull requests up to date, run this
+before rendering (it uses `GITHUB_TOKEN` or the GitHub CLI's login when there is one) and
+commit the snapshot:
+
+```
+python tools/contributors.py --refresh
+```
+
+`python tools/contributors.py --check` prints the scores without writing anything.
+
+Points, the starting date, name spellings that belong to one person, and names to leave
+off the board (a byline that is not a person, or anyone who asks) are in
+[`tools/contributors.yml`](tools/contributors.yml). The board shows initials, not GitHub
+avatars, so it adds no outside host for the privacy pages.
 
 ### Editing
 

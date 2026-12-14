@@ -1,0 +1,33 @@
+---
+title: "Kontributor"
+pagetitle: "Kontributor"
+description: "Orang-orang yang menulis, mengajar, dan membangun untuk OSGeo Indonesia, beserta poin dari kontribusi mereka."
+---
+
+::: {.page-header}
+# Kontributor
+Orang-orang yang menulis, mengajar, dan membangun untuk OSGeo Indonesia
+:::
+
+::: {.section-block}
+::: {.content-container}
+
+Seluruh isi situs ini dibuat oleh relawan. Papan ini adalah cara kami berterima kasih: setiap tutorial, tulisan blog, terjemahan, dan perubahan kode memperoleh poin, dan yang paling banyak berkontribusi tampil paling atas.
+
+<!-- Papan, tabel poin, dan daftar lencana di bawah ditulis oleh
+     tools/contributors.py sebelum setiap render. Ubah poin di
+     tools/contributors.yml, bukan di sini. -->
+
+{{< include _contributors-board.md >}}
+
+## Cara masuk ke papan
+
+- **Tulis sebuah tulisan.** Berita, laporan acara, tips, atau peta kebanggaan Anda: lihat [panduan kontribusi](https://github.com/osgeoid/osgeoid.github.io/blob/master/CONTRIBUTING.md#panduan-singkat-bahasa-indonesia). Tidak perlu git; kirim saja ke [milis](https://lists.osgeo.org/mailman/listinfo/indonesia) atau [grup Telegram](https://t.me/osgeoid), dan nama Anda sebagai penulis tetap memperoleh poin.
+- **Terjemahkan sebuah tulisan** ke bahasa yang satunya.
+- **Terbitkan tutorial.** Lihat [Menambahkan tutorial](learn/contribute.qmd).
+- **Perbaiki atau sempurnakan sesuatu.** Setiap halaman punya tautan *Sunting laman ini*, dan setiap tutorial punya repositori sendiri di [github.com/osgeoid](https://github.com/osgeoid).
+
+Poin adalah ucapan terima kasih, bukan ukuran nilai seseorang: menjawab pertanyaan, mengajar di workshop, dan memetakan tidak dihitung di sini padahal sama pentingnya. Jika Anda tidak ingin dicantumkan, atau ada kontribusi yang tercatat atas nama yang keliru, beri tahu kami di [Telegram](https://t.me/osgeoid) atau [buka issue](https://github.com/osgeoid/osgeoid.github.io/issues).
+
+:::
+:::

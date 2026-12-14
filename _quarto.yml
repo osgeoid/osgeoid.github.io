@@ -1,9 +1,14 @@
 project:
   type: website
   output-dir: docs
-  # Checks the two tutorial lists and writes the forwarding pages en/<repo>/ and
-  # id/<repo>/ from them before every render. Needs Python with PyYAML.
-  pre-render: tools/tutorials.py
+  # Before every render (both need Python with PyYAML):
+  # - tutorials.py checks the two tutorial lists and writes the forwarding pages
+  #   en/<repo>/ and id/<repo>/ from them;
+  # - contributors.py scores contributions and writes the contributors board that
+  #   contributors.qmd and index.qmd include (_contributors-*.md).
+  pre-render:
+    - tools/tutorials.py
+    - tools/contributors.py
   # CONTRIBUTING.md and README.md are for GitHub, not pages on the site.
   render:
     - "index.qmd"
@@ -84,10 +89,20 @@ website:
           - href: id/about/contact.qmd
             text: Kontak
 
-      - href: en/community.qmd
-        text: '<span class="en-only">Community</span>'
-      - href: id/community.qmd
-        text: '<span class="id-only">Komunitas</span>'
+      # Both Community pages sit beside the home page, not in a community/
+      # folder: community.html is an address people already link to.
+      - text: '<span class="en-only">Community</span>'
+        menu:
+          - href: en/community.qmd
+            text: Community
+          - href: en/contributors.qmd
+            text: Contributors
+      - text: '<span class="id-only">Komunitas</span>'
+        menu:
+          - href: id/community.qmd
+            text: Komunitas
+          - href: id/contributors.qmd
+            text: Kontributor
 
       - href: en/events.qmd
         text: '<span class="en-only">Events</span>'
