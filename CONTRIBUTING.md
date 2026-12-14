@@ -164,9 +164,11 @@ would rather not, leave it and a maintainer will render for you.
 
 ## Licence
 
-By contributing you agree your work is published under the same terms as the
-rest of the site, and that you have the right to publish any images or data you
-include.
+By contributing you agree that your text and figures are published under
+[CC BY 4.0](LICENSE-CONTENT.md) and your code under the
+[Mozilla Public License 2.0](LICENSE), with your name kept as the author. You
+also confirm that you have the right to publish any images or data you include,
+and that the people recognisable in your photos agreed to appear on the site.
 
 ---
 
@@ -182,6 +184,12 @@ penulis.
 5. Buka pull request
 
 Anda **tidak perlu** memasang Quarto. Maintainer yang akan merender situsnya.
+
+Dengan berkontribusi, Anda setuju teks dan gambar Anda diterbitkan dengan lisensi
+[CC BY 4.0](LICENSE-CONTENT.md) dan kode Anda dengan
+[Mozilla Public License 2.0](LICENSE), dengan nama Anda tetap tercantum sebagai
+penulis. Pastikan Anda berhak menerbitkan gambar dan data yang Anda sertakan, dan
+orang yang dapat dikenali di foto Anda setuju tampil di situs.
 
 **Belum terbiasa dengan git?** Tidak masalah. Tulis saja seperti biasa, lalu
 kirim ke [milis](https://lists.osgeo.org/mailman/listinfo/indonesia) atau

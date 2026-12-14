@@ -27,7 +27,7 @@ So a tutorial:
 - **Open source geospatial tools**: QGIS, GRASS, PostGIS, GDAL, GeoServer and the like, or the libraries around them.
 - **Useful in Indonesia**: Indonesian data, places or problems where possible.
 - **Reproducible**: a reader can follow it from a clean machine. Say which versions you used and where every dataset comes from.
-- **Open licence**: for example CC BY 4.0 for text and MIT or GPL for code. State it in a `LICENSE` file.
+- **Open licence**: for example CC BY 4.0 for text and MPL 2.0, MIT or GPL for code. State it in a `LICENSE` file. The template and this site use CC BY 4.0 and MPL 2.0.
 - **A named maintainer** who answers issues, or hands the tutorial on when they step back.
 
 English, Bahasa Indonesia, or both are all welcome. A tutorial in one language is fine; a translation can come later.
@@ -77,7 +77,7 @@ The template's [README](https://github.com/osgeoid/tutorial-template#readme) des
 ## Naming {#naming}
 
 - Lowercase words joined by hyphens, in the language of the tutorial: `qgis-dasar`, `pygrass-climate-analysis`.
-- Do not reuse a name that is already a folder or page of this site: `en`, `id`, `assets` and `site_libs`, and also `about`, `learn`, `posts`, `blog`, `community`, `events`, `osgeo` and `privacy`, because the tutorial also gets a forwarding page at `osgeo.id/en/<repo>/`. Rendering the site warns if a name clashes. GitHub's documentation does not say which wins when a project site and a folder of the organisation site share a path, so avoid the clash.
+- Do not reuse a name that is already a folder or page of this site: `en`, `id`, `assets` and `site_libs`, and also `about`, `learn`, `posts`, `blog`, `community`, `contributors`, `events`, `osgeo` and `privacy`, because the tutorial also gets a forwarding page at `osgeo.id/en/<repo>/`. Rendering the site warns if a name clashes. GitHub's documentation does not say which wins when a project site and a folder of the organisation site share a path, so avoid the clash.
 
 ## The card {#the-card}
 
@@ -116,7 +116,7 @@ Each entry in `en/learn/tutorials-list.yml` (English) and `id/learn/tutorials-li
 
 ## Inside the tutorial repository
 
-A short checklist for the repository itself. The [template](#template) starts you off with the README, the licences (MIT for code, CC BY 4.0 for text), an `environment.yml` and the link back to osgeo.id; the data notes and the package versions are yours to fill in.
+A short checklist for the repository itself. The [template](#template) starts you off with the README, the licences (MPL 2.0 for code, CC BY 4.0 for text and figures), an `environment.yml` and the link back to osgeo.id; the data notes and the package versions are yours to fill in.
 
 - `README.md`: what the tutorial teaches, who it is for, how to run it, who maintains it.
 - `LICENSE`: the licence for text and code.

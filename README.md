@@ -192,6 +192,13 @@ messages in the imperative, as if giving an order.
 
 See also [gitmoji](https://gitmoji.carloscuesta.me/).
 
+## Licence
+
+Code (the Lua filter, styles, scripts, card layout, `tools/` and configuration) is under the
+[Mozilla Public License 2.0](LICENSE), the same as the tutorials. Text, blog posts and
+figures are under [CC BY 4.0](LICENSE-CONTENT.md). Logos, fonts, the OSGeo project symbols
+and photos in which people can be recognised keep their own terms; `LICENSE-CONTENT.md` lists them.
+
 ## History
 
 The chapter's first website (2019) was a Hugo site derived from

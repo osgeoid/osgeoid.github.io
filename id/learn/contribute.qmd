@@ -27,7 +27,7 @@ Dengan begitu, sebuah tutorial:
 - **Perangkat geospasial sumber terbuka**: QGIS, GRASS, PostGIS, GDAL, GeoServer, dan sejenisnya, atau pustaka di sekitarnya.
 - **Berguna di Indonesia**: sebisa mungkin memakai data, lokasi, atau persoalan Indonesia.
 - **Dapat direproduksi**: pembaca bisa mengikutinya dari komputer yang masih bersih. Sebutkan versi yang Anda pakai dan asal setiap dataset.
-- **Lisensi terbuka**: misalnya CC BY 4.0 untuk teks dan MIT atau GPL untuk kode. Cantumkan dalam berkas `LICENSE`.
+- **Lisensi terbuka**: misalnya CC BY 4.0 untuk teks dan MPL 2.0, MIT, atau GPL untuk kode. Cantumkan dalam berkas `LICENSE`. Templat dan situs ini memakai CC BY 4.0 dan MPL 2.0.
 - **Pengelola yang jelas**, yang menjawab issue atau menyerahkan tutorialnya kepada orang lain saat mundur.
 
 Bahasa Inggris, bahasa Indonesia, atau keduanya sama-sama diterima. Tutorial dalam satu bahasa saja tidak masalah; terjemahannya bisa menyusul.
@@ -77,7 +77,7 @@ Anda memerlukan Git, conda (atau mamba), dan [Quarto](https://quarto.org/docs/ge
 ## Penamaan {#naming}
 
 - Huruf kecil yang disambung tanda hubung, dalam bahasa tutorialnya: `qgis-dasar`, `pygrass-climate-analysis`.
-- Jangan memakai nama yang sudah menjadi folder atau halaman situs ini: `en`, `id`, `assets`, dan `site_libs`, juga `about`, `learn`, `posts`, `blog`, `community`, `events`, `osgeo`, dan `privacy`, karena tutorial juga mendapat halaman penerus di `osgeo.id/id/<repo>/`. Render situs akan memberi peringatan jika namanya bentrok. Dokumentasi GitHub tidak menjelaskan mana yang menang bila situs proyek dan folder situs organisasi memakai path yang sama, jadi hindari bentrokan itu.
+- Jangan memakai nama yang sudah menjadi folder atau halaman situs ini: `en`, `id`, `assets`, dan `site_libs`, juga `about`, `learn`, `posts`, `blog`, `community`, `contributors`, `events`, `osgeo`, dan `privacy`, karena tutorial juga mendapat halaman penerus di `osgeo.id/id/<repo>/`. Render situs akan memberi peringatan jika namanya bentrok. Dokumentasi GitHub tidak menjelaskan mana yang menang bila situs proyek dan folder situs organisasi memakai path yang sama, jadi hindari bentrokan itu.
 
 ## Kartu tutorial {#the-card}
 
@@ -116,7 +116,7 @@ Setiap entri di `en/learn/tutorials-list.yml` (Inggris) dan `id/learn/tutorials-
 
 ## Isi repositori tutorial
 
-Daftar periksa singkat untuk repositorinya. [Templat](#template) sudah menyediakan README, lisensi (MIT untuk kode, CC BY 4.0 untuk teks), `environment.yml`, dan tautan kembali ke osgeo.id; catatan data dan versi paket perlu Anda isi sendiri.
+Daftar periksa singkat untuk repositorinya. [Templat](#template) sudah menyediakan README, lisensi (MPL 2.0 untuk kode, CC BY 4.0 untuk teks dan gambar), `environment.yml`, dan tautan kembali ke osgeo.id; catatan data dan versi paket perlu Anda isi sendiri.
 
 - `README.md`: apa yang diajarkan, untuk siapa, cara menjalankannya, dan siapa pengelolanya.
 - `LICENSE`: lisensi untuk teks dan kode.
