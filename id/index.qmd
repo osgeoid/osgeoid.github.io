@@ -208,6 +208,29 @@ Dari blog
 :::
 
 
+::: {.section-block .bg-light}
+::: {.content-container}
+
+::: {.section-title}
+Kontributor teratas
+:::
+
+::: {.section-subtitle}
+Anggota memperoleh poin untuk setiap tutorial, tulisan blog, terjemahan, dan perubahan kode.
+:::
+
+<!-- Written by tools/contributors.py before every render. -->
+
+{{< include _contributors-top.md >}}
+
+::: {.section-actions}
+[Semua kontributor](contributors.qmd){.btn-brand-outline}
+:::
+
+:::
+:::
+
+
 ::: {.cta-section}
 
 ## Ayo terlibat

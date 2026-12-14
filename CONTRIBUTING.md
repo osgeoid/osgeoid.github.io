@@ -62,6 +62,7 @@ Normal paragraphs. **Bold**, *italic*, [links](https://osgeo.id).
 | `author` | yes | See multiple authors below. |
 | `date` | yes | `YYYY-MM-DD`. The date you wrote it. |
 | `categories` | recommended | Lowercase. Reuse existing ones where they fit. |
+| `translator` | if someone else translated | Who translated the post, written like `author`. Add it to **both** posts. Translators earn the translation points on the [Contributors page](https://osgeo.id/en/contributors.html). |
 | `translation` | if translated | Path of the same post in the other language, e.g. `id/posts/2026-09-04-kontribusi-situs/index.qmd` (or the `en/posts/...` path, from an Indonesian post). Add it to **both** posts; the EN/ID toggle then switches between them. |
 
 ### Multiple authors
@@ -119,6 +120,10 @@ Three layers, all public:
 3. **On every page.** *Edit this page*, *View source*, and *Report an issue*
    links point at the exact source file on GitHub, so any reader can see the
    full authorship and change history of what they are reading.
+
+The [Contributors page](https://osgeo.id/en/contributors.html) adds all of this up as
+points: tutorials, posts, translations, commits and merged pull requests. It is rebuilt
+with the site. If you would rather not be listed there, tell a maintainer.
 
 Corrections and improvements to someone else's post are welcome: open a pull
 request. The original author keeps the byline; you appear in the history as

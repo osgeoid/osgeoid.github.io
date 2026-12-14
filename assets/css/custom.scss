@@ -1112,3 +1112,121 @@ footer.footer .nav-footer {  /* matches Quarto's own selector so the gutter wins
     min-width: 0;
   }
 }
+
+/* ---------- Contributors board (written by tools/contributors.py) ----------
+   Initials stand in for a photo: a GitHub avatar would make every visitor's
+   browser contact GitHub, an outside host the privacy pages would have to name. */
+.leaderboard {
+  list-style: none;
+  display: grid;
+  gap: 0.75rem;
+  max-width: 820px;
+  margin: 0 auto 1.25rem;
+  padding: 0;
+}
+
+.lb-row {
+  display: grid;
+  grid-template-columns: 2.5rem 48px 1fr auto;
+  align-items: center;
+  gap: 1rem;
+  background: #ffffff;
+  border: 1px solid #dfe5e5;
+  border-left: 5px solid $osgeo-green;
+  border-radius: 6px;
+  padding: 1rem 1.25rem;
+}
+
+.lb-rank {
+  font-family: $headings-font-family;
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: $osgeo-dark;
+  text-align: center;
+}
+
+.lb-avatar {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: $osgeo-dark;
+  color: #ffffff;
+  font-weight: 700;
+}
+
+/* First place: the green chip, with dark text (4.6:1), never white. */
+.lb-rank-1 .lb-avatar {
+  background: $osgeo-green;
+  color: $osgeo-dark;
+}
+
+.lb-name {
+  font-family: $headings-font-family;
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: $osgeo-dark;
+}
+
+.leaderboard .lb-badges {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin: 0.35rem 0 0;
+  padding: 0;
+}
+
+.lb-badge {
+  display: inline-block;
+  background: $osgeo-green-tint;
+  border: 1px solid #cfe8d3;
+  border-radius: 999px;
+  color: $osgeo-dark;
+  font-size: 0.8rem;
+  font-weight: 700;
+  padding: 0.1rem 0.6rem;
+  white-space: nowrap;
+}
+
+.lb-detail {
+  margin: 0.4rem 0 0;
+  font-size: 0.9rem;
+  color: $osgeo-grey;
+}
+
+.lb-points {
+  text-align: right;
+  font-size: 0.9rem;
+  color: $osgeo-grey;
+  white-space: nowrap;
+}
+
+.lb-points strong {
+  display: block;
+  font-family: $headings-font-family;
+  font-size: 1.7rem;
+  line-height: 1.1;
+  color: $osgeo-dark;
+}
+
+.lb-note {
+  max-width: 820px;
+  margin: 0 auto 2rem;
+  text-align: center;
+  font-size: 0.9rem;
+  color: $osgeo-grey;
+}
+
+@media (max-width: 576px) {
+  .lb-row {
+    grid-template-columns: 1.75rem 1fr auto;
+    gap: 0.75rem;
+    padding: 0.85rem 0.9rem;
+  }
+  .lb-avatar {
+    display: none;
+  }
+}

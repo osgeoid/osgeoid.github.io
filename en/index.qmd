@@ -208,6 +208,29 @@ From the blog
 :::
 
 
+::: {.section-block .bg-light}
+::: {.content-container}
+
+::: {.section-title}
+Top contributors
+:::
+
+::: {.section-subtitle}
+Members earn points for every tutorial, blog post, translation and code change.
+:::
+
+<!-- Written by tools/contributors.py before every render. -->
+
+{{< include _contributors-top.md >}}
+
+::: {.section-actions}
+[All contributors](contributors.qmd){.btn-brand-outline}
+:::
+
+:::
+:::
+
+
 ::: {.cta-section}
 
 ## Get involved
