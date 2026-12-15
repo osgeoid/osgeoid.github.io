@@ -1,0 +1,26 @@
+---
+# Written by tools/tutorials.py from learn/tutorials-list.yml. Do not edit: edit the card.
+# Meneruskan osgeo.id/id/basic-atlas/ ke situs tutorial itu sendiri, dibangun dari osgeoid/basic-atlas.
+title: "Dasar QGIS: Memetakan Kabupaten"
+pagetitle: "Dasar QGIS: Memetakan Kabupaten"
+description: "Tutorial ini punya situs sendiri di osgeo.id/basic-atlas/id/."
+search: false
+include-in-header:
+  - text: |
+      <meta http-equiv="refresh" content="0; url=https://osgeo.id/basic-atlas/id/">
+      <link rel="canonical" href="https://osgeo.id/basic-atlas/id/">
+      <meta name="robots" content="noindex">
+---
+
+::: {.page-header}
+# Dasar QGIS: Memetakan Kabupaten
+Tutorial ini punya situs sendiri.
+:::
+
+::: {.section-block}
+::: {.content-container}
+
+Sedang membuka tutorial. Jika tidak terjadi apa-apa, buka [osgeo.id/basic-atlas/id/](https://osgeo.id/basic-atlas/id/).
+
+:::
+:::

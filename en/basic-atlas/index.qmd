@@ -1,0 +1,26 @@
+---
+# Written by tools/tutorials.py from learn/tutorials-list.yml. Do not edit: edit the card.
+# Forwards osgeo.id/en/basic-atlas/ to the tutorial's own site, built from osgeoid/basic-atlas.
+title: "QGIS Basics: Mapping a Kabupaten"
+pagetitle: "QGIS Basics: Mapping a Kabupaten"
+description: "This tutorial has its own site at osgeo.id/basic-atlas/en/."
+search: false
+include-in-header:
+  - text: |
+      <meta http-equiv="refresh" content="0; url=https://osgeo.id/basic-atlas/en/">
+      <link rel="canonical" href="https://osgeo.id/basic-atlas/en/">
+      <meta name="robots" content="noindex">
+---
+
+::: {.page-header}
+# QGIS Basics: Mapping a Kabupaten
+This tutorial has its own site.
+:::
+
+::: {.section-block}
+::: {.content-container}
+
+Taking you to the tutorial. If nothing happens, open [osgeo.id/basic-atlas/en/](https://osgeo.id/basic-atlas/en/).
+
+:::
+:::

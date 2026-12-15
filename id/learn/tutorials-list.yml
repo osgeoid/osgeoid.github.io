@@ -112,3 +112,21 @@
   repo: https://github.com/osgeoid/open-elevation
   status: "Terbit"
   lang: id
+
+- title: "Dasar QGIS: Memetakan Kabupaten"
+  description: >
+    Kursus pertama SIG dengan QGIS, cukup dengan mouse dan tanpa pemrograman:
+    memasang QGIS, mencari data untuk Indonesia, menata koordinat, melakukan
+    join tabel BPS, memberi gaya dan label pada peta, menempatkan peta tahun
+    1944, digitasi, analisis vektor dan medan, lalu mencetak atlas Kabupaten
+    Sleman dengan satu halaman untuk setiap kecamatan dari 17 kecamatannya.
+  tools: [QGIS, GDAL]
+  categories: [QGIS, Kartografi]
+  level: Pemula
+  languages: "Inggris, Bahasa Indonesia"
+  time: "Sekitar 12 jam"   # jumlah perkiraan waktu dari ke-15 bab (735 menit), ditambah unduhan di Bab 1
+  maintainer: "Benny Istanto"
+  path: https://osgeo.id/basic-atlas/id/
+  repo: https://github.com/osgeoid/basic-atlas
+  status: "Terbit"
+  lang: id

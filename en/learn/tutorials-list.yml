@@ -110,3 +110,21 @@
   repo: https://github.com/osgeoid/open-elevation
   status: "Published"
   lang: en
+
+- title: "QGIS Basics: Mapping a Kabupaten"
+  description: >
+    A first course in GIS with QGIS, with the mouse and without programming:
+    install QGIS, find data for Indonesia, put coordinates in order, join BPS
+    tables, style and label maps, place a map of 1944, digitize, analyse
+    vectors and terrain, and print an atlas of Kabupaten Sleman with one page
+    for each of its 17 kecamatan.
+  tools: [QGIS, GDAL]
+  categories: [QGIS, Cartography]
+  level: Beginner
+  languages: "English, Bahasa Indonesia"
+  time: "About 12 hours"   # sum of the 15 chapters' own estimates (735 minutes), plus the download in Chapter 1
+  maintainer: "Benny Istanto"
+  path: https://osgeo.id/basic-atlas/en/
+  repo: https://github.com/osgeoid/basic-atlas
+  status: "Published"
+  lang: en

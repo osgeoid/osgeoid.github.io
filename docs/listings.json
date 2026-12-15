@@ -12,8 +12,12 @@
     ]
   },
   {
-    "listing": "/en/learn/tutorials.html",
-    "items": []
+    "listing": "/en/index.html",
+    "items": [
+      "/en/posts/2026-10-24-foss4g-2026-hiroshima/index.html",
+      "/en/posts/2026-10-24-mergin-maps-workshop/index.html",
+      "/en/posts/2026-09-04-website-contributions/index.html"
+    ]
   },
   {
     "listing": "/en/blog.html",
@@ -24,12 +28,8 @@
     ]
   },
   {
-    "listing": "/en/index.html",
-    "items": [
-      "/en/posts/2026-10-24-foss4g-2026-hiroshima/index.html",
-      "/en/posts/2026-10-24-mergin-maps-workshop/index.html",
-      "/en/posts/2026-09-04-website-contributions/index.html"
-    ]
+    "listing": "/en/learn/tutorials.html",
+    "items": []
   },
   {
     "listing": "/id/index.html",
