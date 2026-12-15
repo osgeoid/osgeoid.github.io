@@ -130,3 +130,21 @@
   repo: https://github.com/osgeoid/basic-atlas
   status: "Terbit"
   lang: id
+
+- title: "Ekspresi di QGIS: Gempa Bumi di Indonesia"
+  description: >
+    Bahasa ekspresi QGIS dari awal sampai akhir, dengan satu dataset: katalog
+    gempa USGS di sekitar Indonesia sejak 1900. Filter, tanggal dan zona waktu,
+    gaya berbasis data, label, geometry generator, agregat, variabel, formulir,
+    dan layout cetak, diakhiri dengan penjelajah gempa dan satu fungsi buatan
+    sendiri dalam Python.
+  tools: [QGIS, Python]
+  categories: [QGIS, Kartografi, Gempa bumi]
+  level: Pemula sampai Menengah
+  languages: "Inggris, Bahasa Indonesia"
+  time: "Sekitar 13 jam"   # jumlah perkiraan waktu dari ke-15 bab (770 menit)
+  maintainer: "Benny Istanto"
+  path: https://osgeo.id/earthquake-expressions/id/
+  repo: https://github.com/osgeoid/earthquake-expressions
+  status: "Terbit"
+  lang: id

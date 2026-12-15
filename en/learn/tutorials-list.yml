@@ -128,3 +128,21 @@
   repo: https://github.com/osgeoid/basic-atlas
   status: "Published"
   lang: en
+
+- title: "Expressions in QGIS: Earthquakes in Indonesia"
+  description: >
+    The expression language of QGIS from start to finish, on one dataset: the
+    USGS catalogue of earthquakes around Indonesia since 1900. Filters, dates
+    and time zones, data-defined styles, labels, geometry generators,
+    aggregates, variables, forms and the print layout, ending with an
+    earthquake explorer and a function of your own in Python.
+  tools: [QGIS, Python]
+  categories: [QGIS, Cartography, Earthquakes]
+  level: Beginner to Intermediate
+  languages: "English, Bahasa Indonesia"
+  time: "About 13 hours"   # sum of the 15 chapters' own estimates (770 minutes)
+  maintainer: "Benny Istanto"
+  path: https://osgeo.id/earthquake-expressions/en/
+  repo: https://github.com/osgeoid/earthquake-expressions
+  status: "Published"
+  lang: en
