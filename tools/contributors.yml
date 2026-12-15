@@ -1,5 +1,5 @@
 # Settings for the contributors board (tools/contributors.py).
-# After a change here, render the site: the board is rewritten before every render.
+# After a change here, push: GitHub rewrites the board before every build. Render locally to preview.
 
 # GitHub organisation whose repositories are counted, and the first day that counts.
 # 2026-09-01 is just before the Quarto site replaced the 2019 Hugo site; earlier commits

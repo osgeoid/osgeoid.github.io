@@ -15,14 +15,16 @@ Points come from three places (the numbers are in tools/contributors.yml):
   when it has one, otherwise to the people bylined on both versions.
 - GitHub: commits and merged pull requests in the organisation's repositories, read from
   tools/contributors-github.json. A render never contacts GitHub: that file is a snapshot, and
-  only --refresh rewrites it. Commit it with the board.
+  only --refresh rewrites it. The GitHub build (.github/workflows/publish.yml) runs --refresh
+  before every render, so the live board is current; the committed snapshot is what a local
+  render, and a build whose refresh failed, count from.
 
 It writes four files, which the pages include: en/_contributors-board.md and
 id/_contributors-board.md (the Contributors page) and en/_contributors-top.md and
-id/_contributors-top.md (the home page). Do not edit them. Commit them along with docs/.
+id/_contributors-top.md (the home page). Do not edit them. Commit them with your change.
 
 Like tools/tutorials.py it never fails the render on purpose, because a failed pre-render step
-leaves no docs/ folder at all (Quarto 1.11.9): on any problem it warns and leaves the four files
+leaves no output folder at all (Quarto 1.11.9): on any problem it warns and leaves the four files
 as they were. With --check or --refresh it exits 1 instead.
 
 The board loads nothing from GitHub in the visitor's browser (no avatars), so it adds no outside

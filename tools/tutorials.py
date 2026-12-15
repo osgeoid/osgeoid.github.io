@@ -13,8 +13,9 @@ It warns, and changes no forwarding page, when:
 - a published card's `path` is not https://osgeo.id/<repo>/en/ (or /id/ in the Indonesian list);
 - a tutorial is published in one list but not in the other;
 - a tutorial's name is already used by this site (a folder or page under en/, id/ or the root).
-It never fails the render on purpose: when a pre-render step fails, Quarto 1.11.9 leaves no docs/
-folder at all (tested 2026-12-13), which would take the published site out of the working tree.
+It never fails the render on purpose: when a pre-render step fails, Quarto 1.11.9 leaves no output
+folder at all (tested 2026-12-13, when the output was the committed docs/). The GitHub build runs
+--check first instead, which stops the build, so a broken list never goes live.
 Read the render output for "WARNING" after changing the lists. `python tools/tutorials.py --check`
 checks without writing anything and exits 1 when something is wrong.
 

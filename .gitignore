@@ -1,5 +1,7 @@
 /.quarto/
 _site/
+# Rendered output before December 2026, when GitHub started building the site.
+/docs/
 
 **/*.quarto_ipynb
 

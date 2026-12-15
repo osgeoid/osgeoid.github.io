@@ -2,10 +2,10 @@
 // Hide events whose last day has passed, and sort what remains soonest-first.
 //
 // This runs in the reader's browser rather than at render time on purpose.
-// The site has no scheduled build - docs/ is rendered and committed by hand -
-// so anything decided during `quarto render` would be frozen at the moment of
-// the last push and go stale as soon as a date passed. Evaluating on page load
-// means the list is correct on every visit without anyone touching the repo.
+// GitHub rebuilds the site once a day, but a render-time decision would still
+// be up to a day late (and stale for good if the daily build is paused after
+// 60 quiet days). Evaluating on page load means the list is correct on every
+// visit without anyone touching the repo.
 //
 // Authoring contract (see the comment block in events.qmd):
 //   <div class="event-item" data-end="YYYY-MM-DD">  ← last day the event runs

@@ -1,0 +1,70 @@
+# Render the site with Quarto and publish it with GitHub Pages. In the repository settings,
+# Pages > Source must be "GitHub Actions", and the custom domain (osgeo.id) is set on that same
+# page: with this kind of publishing GitHub ignores the CNAME file.
+#
+# It runs on every push to master, once a day, and by hand (Actions > Publish site > Run workflow).
+# Every run first counts commits and merged pull requests in the osgeoid repositories again, so the
+# contributors board is at most a day behind, also for work pushed to a tutorial's own repository.
+# GitHub turns the daily run off after 60 days without activity in this repository; any push turns
+# it back on. Pull requests are built and checked but not published.
+#
+# The site runs no code when it renders, so the build needs only Quarto and Python with PyYAML.
+name: Publish site
+
+on:
+  push:
+    branches: [master]
+  pull_request:
+  schedule:
+    - cron: "17 22 * * *"   # every day at 05:17 in Jakarta (22:17 UTC)
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pyyaml
+      - uses: quarto-dev/quarto-actions/setup@v2
+        with:
+          version: 1.11.9
+      - name: Check the tutorial lists
+        # A local render only warns about a broken list. Here the build stops instead, and the
+        # site stays as it was.
+        run: python tools/tutorials.py --check
+      - name: Count GitHub activity for the contributors board
+        # If GitHub does not answer, publish anyway: the render then counts from the snapshot
+        # committed in tools/contributors-github.json, and this step shows as a warning.
+        continue-on-error: true
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python tools/contributors.py --refresh
+      - name: Render
+        run: quarto render
+      - if: github.event_name != 'pull_request'
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+  deploy:
+    if: github.event_name != 'pull_request'
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

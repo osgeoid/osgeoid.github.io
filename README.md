@@ -16,9 +16,19 @@ Live at **[osgeo.id](https://osgeo.id)** · bilingual English / Bahasa Indonesia
 
 ## How the site is built
 
-[Quarto](https://quarto.org/) renders the `.qmd` sources to `docs/`, which is
-what GitHub Pages serves. The rendered output is committed to the repo: there
-is no CI build step, so **you must render before you push**.
+[Quarto](https://quarto.org/) renders the `.qmd` sources, and GitHub builds and
+publishes the site with [`.github/workflows/publish.yml`](.github/workflows/publish.yml):
+
+- on every push to `master`;
+- once a day, so the contributors board picks up work in the other `osgeoid`
+  repositories;
+- by hand, from Actions > Publish site > Run workflow.
+
+Pull requests are built and checked but not published. The rendered site is not
+committed: a local render writes to `_site/`, which git ignores, so you only need to
+render to preview. If a build fails, the site stays as it was; the error is in the
+Actions tab. GitHub turns the daily run off after 60 days without activity in this
+repository, and any push turns it back on.
 
 ```
 index.qmd            root page: sends visitors to id/ or en/ by browser language
@@ -51,7 +61,8 @@ assets/js/consent.js consent banner and Google Analytics (only after consent; se
                      en/privacy.qmd). Every tutorial loads it from
                      https://osgeo.id/assets/js/consent.js, so keep its path and test a
                      change on a tutorial page too
-docs/                rendered site: GitHub Pages source
+.github/workflows/   publish.yml: builds and publishes the site with GitHub Pages
+_site/               local render output, not committed
 ```
 
 ### Languages
@@ -94,12 +105,13 @@ Rendering runs [`tools/tutorials.py`](tools/tutorials.py) first (`pre-render` in
 `en/<repo>/index.qmd` and `id/<repo>/index.qmd`, so readers who guess the site's
 language-first pattern (`osgeo.id/en/<repo>/`) are sent to `osgeo.id/<repo>/en/`
 instead of a 404. It removes them again when a card goes. Do not edit those pages: edit
-the card. Commit the pages it writes along with `docs/`.
+the card. Commit the pages it writes along with the card.
 
 If the two lists disagree, a `path` is malformed, or a tutorial's name clashes with a
 folder of this site, it prints a `WARNING` and leaves the forwarding pages as they were.
-It never fails the render, because a failed pre-render step leaves no `docs/` at all
-(Quarto 1.11.9). So read the render output after changing the lists, or check first:
+A local render only warns, because a failed pre-render step leaves no output folder at
+all (Quarto 1.11.9). The GitHub build runs the same check with `--check` and stops on a
+problem, so a broken list never goes live. To check before you push:
 
 ```
 python tools/tutorials.py --check
@@ -135,12 +147,15 @@ menu) ranks people by points, and the home page shows the top three. Rendering r
   organisation, from the snapshot `tools/contributors-github.json`.
 
 It writes `_contributors-board.md` and `_contributors-top.md` under `en/` and `id/`,
-which the pages include. Do not edit those four files; commit them along with `docs/`.
-Like `tutorials.py`, it warns and never fails the render.
+which the pages include. Do not edit those four files. Like `tutorials.py`, it warns and
+never fails the render.
 
-A render never contacts GitHub. To bring commits and pull requests up to date, run this
-before rendering (it uses `GITHUB_TOKEN` or the GitHub CLI's login when there is one) and
-commit the snapshot:
+The GitHub build counts commits and pull requests again before every render (on each
+push and once a day), so the live board is at most a day behind and nobody needs to
+refresh it by hand. If GitHub does not answer, the build publishes anyway with the
+counts in the snapshot. A local render never contacts GitHub and counts from the
+snapshot, so your preview can be a little behind the live board. To update the
+snapshot (it uses `GITHUB_TOKEN` or the GitHub CLI's login when there is one):
 
 ```
 python tools/contributors.py --refresh
@@ -162,20 +177,20 @@ avatars, so it adds no outside host for the privacy pages.
    ```sh
    quarto preview
    ```
-4. Render and commit:
+4. Commit and push. GitHub renders and publishes the site in a few minutes:
    ```sh
-   quarto render
    git add -A && git commit -m ":ok_hand: IMPROVE: ..." && git push
    ```
 
-Pages redeploys from `master` `/docs` on push.
+Commit the files the render writes outside `_site/` (the forwarding pages and the
+contributors board), as they are part of the sources.
 
-### CNAME
+### Custom domain
 
-`CNAME` at the repo root is the source of truth for the custom domain. It is
-declared under `project.resources` in `_quarto.yml` so `quarto render` copies it
-into `docs/`: without that, Quarto cleans the output directory, deletes
-`docs/CNAME`, and the custom domain gets dropped on the next deploy.
+The custom domain, osgeo.id, is set in the repository's Settings > Pages, and GitHub
+ignores the `CNAME` file when a workflow publishes the site. `CNAME` stays in the repo
+and under `project.resources` in `_quarto.yml` only so that a switch back to publishing
+from a branch keeps the domain.
 
 ## Git commit standard (Emoji-Log)
 

@@ -38,7 +38,7 @@ Bahasa Inggris, bahasa Indonesia, atau keduanya sama-sama diterima. Tutorial dal
 2. **Dapatkan repositori.** Pemilik (owner) organisasi `osgeoid` membuatkan repositori dan memberi Anda akses tulis, atau Anda memindahkan (transfer) repositori milik Anda ke organisasi. Keduanya bisa dibuat dari [templat](#template). Nama repositori menjadi alamatnya, jadi pilihlah dengan cermat (lihat [Penamaan](#naming)).
 3. **Tulis dan terbitkan.** Jika memakai templat, ikuti [Mulai dari templat](#template). Jika memakai susunan sendiri, bangun situsnya lalu aktifkan GitHub Pages di pengaturan repositori (dari folder sebuah branch, misalnya `docs/`, atau lewat workflow GitHub Actions); untuk Quarto, isi `site-url: https://osgeo.id/<repo>/` di `_quarto.yml`.
 4. **Minta tinjauan.** Seorang anggota lain mencoba tutorialnya dari awal dan melaporkan bagian yang membuatnya tersendat. Perbaiki temuannya.
-5. **Tambahkan kartunya.** Buka pull request di [`osgeoid.github.io`](https://github.com/osgeoid/osgeoid.github.io) yang menambahkan entri ke `en/learn/tutorials-list.yml` dan `id/learn/tutorials-list.yml` (lihat [Kartu tutorial](#the-card)). Maintainer akan merender situs dan melakukan merge. Proses render juga membuat alamat pendek `osgeo.id/id/<repo>/` dan `osgeo.id/en/<repo>/` yang meneruskan ke tutorial, dan memberi peringatan jika kedua daftar tidak cocok. Tutorial mana yang tampil di beranda ditentukan oleh maintainer.
+5. **Tambahkan kartunya.** Buka pull request di [`osgeoid.github.io`](https://github.com/osgeoid/osgeoid.github.io) yang menambahkan entri ke `en/learn/tutorials-list.yml` dan `id/learn/tutorials-list.yml` (lihat [Kartu tutorial](#the-card)). GitHub memeriksa pull request tersebut, dan pemeriksaan gagal jika kedua daftar tidak cocok. Setelah maintainer melakukan merge, situs dibangun ulang dalam beberapa menit, lengkap dengan alamat pendek `osgeo.id/id/<repo>/` dan `osgeo.id/en/<repo>/` yang meneruskan ke tutorial. Tutorial mana yang tampil di beranda ditentukan oleh maintainer.
 
 Tutorial boleh didaftarkan sebelum selesai: kosongkan `path` dan isi `status`, maka kartunya tampil sebagai sedang disiapkan.
 
@@ -77,7 +77,7 @@ Anda memerlukan Git, conda (atau mamba), dan [Quarto](https://quarto.org/docs/ge
 ## Penamaan {#naming}
 
 - Huruf kecil yang disambung tanda hubung, dalam bahasa tutorialnya: `qgis-dasar`, `pygrass-climate-analysis`.
-- Jangan memakai nama yang sudah menjadi folder atau halaman situs ini: `en`, `id`, `assets`, dan `site_libs`, juga `about`, `learn`, `posts`, `blog`, `community`, `contributors`, `events`, `osgeo`, dan `privacy`, karena tutorial juga mendapat halaman penerus di `osgeo.id/id/<repo>/`. Render situs akan memberi peringatan jika namanya bentrok. Dokumentasi GitHub tidak menjelaskan mana yang menang bila situs proyek dan folder situs organisasi memakai path yang sama, jadi hindari bentrokan itu.
+- Jangan memakai nama yang sudah menjadi folder atau halaman situs ini: `en`, `id`, `assets`, dan `site_libs`, juga `about`, `learn`, `posts`, `blog`, `community`, `contributors`, `events`, `osgeo`, dan `privacy`, karena tutorial juga mendapat halaman penerus di `osgeo.id/id/<repo>/`. Pemeriksaan pull request Anda akan gagal jika namanya bentrok. Dokumentasi GitHub tidak menjelaskan mana yang menang bila situs proyek dan folder situs organisasi memakai path yang sama, jadi hindari bentrokan itu.
 
 ## Kartu tutorial {#the-card}
 

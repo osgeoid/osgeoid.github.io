@@ -1,6 +1,8 @@
 project:
   type: website
-  output-dir: docs
+  # GitHub builds and publishes the site (.github/workflows/publish.yml); a local render
+  # writes to _site/, which git ignores.
+  output-dir: _site
   # Before every render (both need Python with PyYAML):
   # - tutorials.py checks the two tutorial lists and writes the forwarding pages
   #   en/<repo>/ and id/<repo>/ from them;
@@ -14,8 +16,9 @@ project:
     - "index.qmd"
     - "en/**/*.qmd"
     - "id/**/*.qmd"
-  # Copied into docs/ on every render. Without CNAME here, `quarto render`
-  # cleans the output dir and drops the GitHub Pages custom-domain file.
+  # Copied into _site/ on every render. Publishing with GitHub Actions ignores CNAME (the
+  # custom domain is set in Settings > Pages); it is kept so a switch back to publishing from
+  # a branch keeps osgeo.id.
   resources:
     - CNAME
     - .nojekyll

@@ -24,8 +24,9 @@ later translates it, both of you are credited.
 4. Put any images in that same folder and reference them by filename
 5. Open a pull request
 
-You do **not** need to install Quarto or build the site. A maintainer will
-render it. If the build breaks, we will tell you what to fix.
+You do **not** need to install Quarto or build the site. GitHub builds every pull
+request to check it and publishes the site once it is merged. If the build breaks,
+we will tell you what to fix.
 
 ## Post template
 
@@ -146,7 +147,7 @@ We are not fussy about prose style. Things that will get comments:
 - anything that conflicts with the
   [OSGeo Code of Conduct](https://www.osgeo.org/code_of_conduct/)
 
-Merged posts appear on <https://osgeo.id/en/blog.html> (or <https://osgeo.id/id/blog.html>) once the site is rebuilt.
+Merged posts appear on <https://osgeo.id/en/blog.html> (or <https://osgeo.id/id/blog.html>) a few minutes after it is merged.
 
 ## Building locally (optional)
 
@@ -155,12 +156,10 @@ Only needed if you want to preview your own work:
 ```sh
 # install Quarto from https://quarto.org/docs/get-started/  (last built with 1.11.9)
 quarto preview          # live preview at localhost
-quarto render           # writes docs/
+quarto render           # writes _site/, which is not committed
 ```
 
-`docs/` is the published output and is committed to the repository. If you
-render, include the resulting `docs/` changes in your pull request; if you
-would rather not, leave it and a maintainer will render for you.
+GitHub renders and publishes the site itself, so do not commit `_site/`.
 
 ## Licence
 
@@ -183,7 +182,8 @@ penulis.
 4. Letakkan gambar di folder yang sama
 5. Buka pull request
 
-Anda **tidak perlu** memasang Quarto. Maintainer yang akan merender situsnya.
+Anda **tidak perlu** memasang Quarto. GitHub membangun setiap pull request untuk
+memeriksanya dan menerbitkan situs setelah digabung.
 
 Dengan berkontribusi, Anda setuju teks dan gambar Anda diterbitkan dengan lisensi
 [CC BY 4.0](LICENSE-CONTENT.md) dan kode Anda dengan
