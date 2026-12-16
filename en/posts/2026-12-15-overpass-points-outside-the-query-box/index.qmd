@@ -1,0 +1,52 @@
+---
+title: "Why two Overpass points fell outside my query box in Jakarta"
+description: |
+  Convert a small OpenStreetMap extract near Tebet to CSV, then check which
+  coordinates represent nodes and which represent the centres of bounding boxes.
+author:
+  - name: Zuch Huang
+    affiliation: Developer, Spreadsheet to App
+date: 2026-12-15
+categories: [tips-and-tricks, openstreetmap, qgis]
+---
+
+When I turn a tagged OpenStreetMap extract into a spreadsheet for checking, I want to keep a link back to each object and know where the point on the map came from. An Overpass result around Tebet gave me a good test. I selected 48 park and playground objects in and around my query rectangle. Two of the points I exported were outside it.
+
+## Keep the query and the original response
+
+This is the Overpass QL query. The bounding box gives south, west, north and east, in that order.
+
+```text
+[out:json][timeout:20][bbox:-6.251,106.829,-6.217,106.874];
+nwr["leisure"~"^(park|playground)$"];
+out center;
+```
+
+The [dated Tebet extract and CSV](https://spreadsheettoapp.ai/case-studies/tebet-osm-park-records) contain the original query, the saved response and a Python 3 conversion script. The source response reports an OSM data timestamp of 02:12:52 UTC on 15 December 2026. Using that response lets you check the same observations after the live map changes.
+
+## Keep node coordinates and way centres distinguishable
+
+For an OSM node, save its longitude and latitude. With [Overpass's `out center` modifier](https://wiki.openstreetmap.org/wiki/Overpass_API/Overpass_QL#out), a way's point is the centre of its bounding box. The query may match the way because one of its nodes is in the query rectangle even when that representative point is outside. A bounding-box centre also does not tell you where the entrance is or how large the park is.
+
+I kept a `coordinate_source` column, an `inside_query_bbox` column, and an `osm_key` combining object type and ID. The key makes a better reference than the name. This extract has 26 objects without a name and two different objects named Tebet Eco Park.
+
+Download the full CSV and run the following check in the same directory. It uses only Python's standard library.
+
+```python
+from collections import Counter
+import csv
+
+with open("records.csv", newline="", encoding="utf-8") as file:
+    records = list(csv.DictReader(file))
+
+print(Counter(row["coordinate_source"] for row in records))
+print([row["osm_key"] for row in records if row["inside_query_bbox"] == "no"])
+```
+
+The snapshot has four node coordinates and 44 bounding-box centres. The two centres outside the query rectangle belong to `way/483587694` and `way/845589292`. I checked the full ways separately in the OSM API. Three of the first way's nine nodes and seven of the second way's twelve nodes were inside the rectangle. The calculated centres still landed outside. A point filter applied after the conversion would leave 46 rows. Keep all 48 if your task is to audit the response that Overpass returned.
+
+## Use the point layer as a check
+
+For a map check in QGIS, use [Add Delimited Text Layer](https://docs.qgis.org/3.44/en/docs/user_manual/managing_data_source/opening_data.html#importing-a-delimited-text-file). Set X to `longitude`, Y to `latitude` and the geometry CRS to WGS 84 (EPSG:4326). Use `"inside_query_bbox" = 'no'` to select the two rows in the attribute table, then open their OSM objects from the IDs. If you need park boundaries, request and retain the original object geometries instead of reconstructing them from the table of points.
+
+The extract describes the mapped objects returned by this query. A missing access tag leaves access unknown. The data and derived CSV are © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright) under the Open Database License. I built the linked inspection table at Spreadsheet to App. Codex assisted with checking the conversion and preparing this article.
