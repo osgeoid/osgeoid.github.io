@@ -33,7 +33,8 @@ repository, and any push turns it back on.
 ```
 index.qmd            root page: sends visitors to id/ or en/ by browser language
 en/                  English: index, community, contributors, events, blog, osgeo, privacy
-en/about/            About menu: osgeoid (OSGeo Indonesia), brand, contact
+en/about/            osgeoid (OSGeo Indonesia), brand, contact. The About menu also
+                     holds community and contributors, which stay in en/ for their addresses
 en/learn/            Learn menu: tutorials (cards from tutorials-list.yml), software, contribute
 en/posts/            English blog posts
 en/<tutorial>/       one forwarding page per tutorial, written by tools/tutorials.py
@@ -142,7 +143,7 @@ change a privacy page, update the "Last run" note at its top and the review date
 
 ### Contributors board
 
-The Contributors page (`en/contributors.qmd`, `id/contributors.qmd`, in the Community
+The Contributors page (`en/contributors.qmd`, `id/contributors.qmd`, in the About
 menu) ranks people by points, and the home page shows the top three. Rendering runs
 [`tools/contributors.py`](tools/contributors.py) after `tutorials.py`. It counts:
 
