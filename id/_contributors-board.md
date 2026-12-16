@@ -8,9 +8,9 @@
     <div class="lb-who">
       <a class="lb-name" href="https://github.com/bennyistanto">Benny Istanto</a>
       <ul class="lb-badges"><li class="lb-badge"><i class="bi bi-mortarboard" aria-hidden="true"></i> Penulis tutorial</li><li class="lb-badge"><i class="bi bi-code-slash" aria-hidden="true"></i> Kontributor kode</li></ul>
-      <p class="lb-detail">8 tutorial · 1 pull request · 51 commit</p>
+      <p class="lb-detail">8 tutorial · 1 pull request · 64 commit</p>
     </div>
-    <span class="lb-points"><strong>133</strong> poin</span>
+    <span class="lb-points"><strong>146</strong> poin</span>
   </li>
   <li class="lb-row lb-rank-2">
     <span class="lb-rank"><span class="visually-hidden">Peringkat 2</span><span aria-hidden="true">2</span></span>
@@ -18,12 +18,22 @@
     <div class="lb-who">
       <a class="lb-name" href="https://github.com/firmanhadi">Firman Hadi</a>
       <ul class="lb-badges"><li class="lb-badge"><i class="bi bi-pencil-square" aria-hidden="true"></i> Penulis</li><li class="lb-badge"><i class="bi bi-translate" aria-hidden="true"></i> Penerjemah</li><li class="lb-badge"><i class="bi bi-code-slash" aria-hidden="true"></i> Kontributor kode</li></ul>
-      <p class="lb-detail">2 tulisan · 2 terjemahan · 8 commit</p>
+      <p class="lb-detail">2 tulisan · 2 terjemahan · 1 pull request · 10 commit</p>
     </div>
-    <span class="lb-points"><strong>24</strong> poin</span>
+    <span class="lb-points"><strong>28</strong> poin</span>
+  </li>
+  <li class="lb-row lb-rank-3">
+    <span class="lb-rank"><span class="visually-hidden">Peringkat 3</span><span aria-hidden="true">3</span></span>
+    <span class="lb-avatar" aria-hidden="true">ZH</span>
+    <div class="lb-who">
+      <a class="lb-name" href="https://github.com/laotoutou">Zuch Huang</a>
+      <ul class="lb-badges"><li class="lb-badge"><i class="bi bi-pencil-square" aria-hidden="true"></i> Penulis</li><li class="lb-badge"><i class="bi bi-code-slash" aria-hidden="true"></i> Kontributor kode</li></ul>
+      <p class="lb-detail">1 tulisan · 1 pull request · 1 commit</p>
+    </div>
+    <span class="lb-points"><strong>8</strong> poin</span>
   </li>
 </ol>
-<p class="lb-note">Tutorial dan tulisan dihitung dari isi situs saat ini. Aktivitas GitHub dihitung di repositori <a href="https://github.com/osgeoid">osgeoid</a> sejak 1 September 2026 hingga 14 Desember 2026.</p>
+<p class="lb-note">Tutorial dan tulisan dihitung dari isi situs saat ini. Aktivitas GitHub dihitung di repositori <a href="https://github.com/osgeoid">osgeoid</a> sejak 1 September 2026 hingga 16 Desember 2026.</p>
 ```
 
 ## Cara memperoleh poin

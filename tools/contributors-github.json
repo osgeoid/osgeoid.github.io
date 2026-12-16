@@ -1,7 +1,23 @@
 {
-  "fetched": "2026-12-14",
+  "fetched": "2026-12-16",
   "since": "2026-09-01",
   "repos": {
+    "basic-atlas": [
+      {
+        "login": "bennyistanto",
+        "name": "Benny Istanto",
+        "commits": 3,
+        "pull_requests": 0
+      }
+    ],
+    "earthquake-expressions": [
+      {
+        "login": "bennyistanto",
+        "name": "Benny Istanto",
+        "commits": 2,
+        "pull_requests": 0
+      }
+    ],
     "gdal-oneliners": [
       {
         "login": "bennyistanto",
@@ -30,19 +46,31 @@
       {
         "login": "bennyistanto",
         "name": "Benny Istanto",
-        "commits": 14,
+        "commits": 18,
         "pull_requests": 1
       },
       {
         "login": "firmanhadi",
         "name": "Firman Hadi",
         "commits": 1,
-        "pull_requests": 0
+        "pull_requests": 1
       },
       {
         "login": "firmanhadi21",
         "name": "Firman Hadi",
-        "commits": 7,
+        "commits": 9,
+        "pull_requests": 0
+      },
+      {
+        "login": "laotoutou",
+        "name": "Zuch Huang",
+        "commits": 0,
+        "pull_requests": 1
+      },
+      {
+        "login": null,
+        "name": "Zuch Huang",
+        "commits": 1,
         "pull_requests": 0
       }
     ],
@@ -66,7 +94,7 @@
       {
         "login": "bennyistanto",
         "name": "Benny Istanto",
-        "commits": 3,
+        "commits": 6,
         "pull_requests": 0
       }
     ],
@@ -82,7 +110,7 @@
       {
         "login": "bennyistanto",
         "name": "Benny Istanto",
-        "commits": 8,
+        "commits": 9,
         "pull_requests": 0
       }
     ]

@@ -8,9 +8,9 @@
     <div class="lb-who">
       <a class="lb-name" href="https://github.com/bennyistanto">Benny Istanto</a>
       <ul class="lb-badges"><li class="lb-badge"><i class="bi bi-mortarboard" aria-hidden="true"></i> Tutorial author</li><li class="lb-badge"><i class="bi bi-code-slash" aria-hidden="true"></i> Code contributor</li></ul>
-      <p class="lb-detail">8 tutorials · 1 pull request · 51 commits</p>
+      <p class="lb-detail">8 tutorials · 1 pull request · 64 commits</p>
     </div>
-    <span class="lb-points"><strong>133</strong> points</span>
+    <span class="lb-points"><strong>146</strong> points</span>
   </li>
   <li class="lb-row lb-rank-2">
     <span class="lb-rank"><span class="visually-hidden">Rank 2</span><span aria-hidden="true">2</span></span>
@@ -18,12 +18,22 @@
     <div class="lb-who">
       <a class="lb-name" href="https://github.com/firmanhadi">Firman Hadi</a>
       <ul class="lb-badges"><li class="lb-badge"><i class="bi bi-pencil-square" aria-hidden="true"></i> Writer</li><li class="lb-badge"><i class="bi bi-translate" aria-hidden="true"></i> Translator</li><li class="lb-badge"><i class="bi bi-code-slash" aria-hidden="true"></i> Code contributor</li></ul>
-      <p class="lb-detail">2 posts · 2 translations · 8 commits</p>
+      <p class="lb-detail">2 posts · 2 translations · 1 pull request · 10 commits</p>
     </div>
-    <span class="lb-points"><strong>24</strong> points</span>
+    <span class="lb-points"><strong>28</strong> points</span>
+  </li>
+  <li class="lb-row lb-rank-3">
+    <span class="lb-rank"><span class="visually-hidden">Rank 3</span><span aria-hidden="true">3</span></span>
+    <span class="lb-avatar" aria-hidden="true">ZH</span>
+    <div class="lb-who">
+      <a class="lb-name" href="https://github.com/laotoutou">Zuch Huang</a>
+      <ul class="lb-badges"><li class="lb-badge"><i class="bi bi-pencil-square" aria-hidden="true"></i> Writer</li><li class="lb-badge"><i class="bi bi-code-slash" aria-hidden="true"></i> Code contributor</li></ul>
+      <p class="lb-detail">1 post · 1 pull request · 1 commit</p>
+    </div>
+    <span class="lb-points"><strong>8</strong> points</span>
   </li>
 </ol>
-<p class="lb-note">Tutorials and posts are counted from the site as it is today. GitHub activity is counted in the <a href="https://github.com/osgeoid">osgeoid</a> repositories from 1 September 2026 to 14 December 2026.</p>
+<p class="lb-note">Tutorials and posts are counted from the site as it is today. GitHub activity is counted in the <a href="https://github.com/osgeoid">osgeoid</a> repositories from 1 September 2026 to 16 December 2026.</p>
 ```
 
 ## How points are earned

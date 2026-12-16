@@ -302,6 +302,18 @@ def fetch_github(org: str, since: datetime.date) -> dict:
                 tally.setdefault((pr["user"]["login"], None), [0, 0])[1] += 1
         if tally:
             repos[repo["name"]] = tally
+    # An account seen only on pull requests (its commits use an email the account does not list)
+    # has no name yet: take the name on its GitHub profile, so the board can match it to the same
+    # person's byline and commits.
+    for login in sorted({login for t in repos.values() for login, _ in t if login} - login_names.keys()):
+        try:
+            with urllib.request.urlopen(urllib.request.Request(f"{api}/users/{login}", headers=headers),
+                                        timeout=30) as r:
+                profile_name = (json.load(r).get("name") or "").strip()
+        except urllib.error.HTTPError:
+            profile_name = ""
+        if profile_name:
+            login_names[login] = profile_name
     return {
         "fetched": datetime.date.today().isoformat(),
         "since": since.isoformat(),

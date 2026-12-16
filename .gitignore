@@ -10,3 +10,5 @@ _site/
 
 
 temp/
+# Session notes, not part of the site.
+HANDOFF.md

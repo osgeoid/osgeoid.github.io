@@ -20,8 +20,9 @@ points:
 top: 3
 
 # Only needed when the script cannot tell that two names are one person. It already
-# matches a byline to a GitHub account by the byline's `url`, and by the name on the
-# account's commits, and it ignores titles (Dr., Prof., Ir.) and degrees after a comma.
+# matches a byline to a GitHub account by the byline's `url`, by the name on the account's
+# commits, and, for an account with no commits of its own, by the name on its GitHub profile.
+# It ignores titles (Dr., Prof., Ir.) and degrees after a comma.
 #   name:    shown on the board
 #   github:  every account of this person; the first one is linked
 #   aliases: other spellings used in bylines or commits
