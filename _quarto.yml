@@ -75,10 +75,17 @@ website:
       - href: id/index.qmd
         text: '<span class="id-only">Beranda</span>'
 
+      # Community and Contributors sit in About, but their pages stay beside the home page,
+      # not in about/: community.html is an address people already link to.
       - text: '<span class="en-only">About</span>'
         menu:
           - href: en/about/osgeoid.qmd
             text: OSGeo Indonesia
+          - href: en/community.qmd
+            text: Community
+          - href: en/contributors.qmd
+            text: Contributors
+          - text: "---"
           - href: en/about/brand.qmd
             text: Logo & brand
           - href: en/about/contact.qmd
@@ -87,25 +94,20 @@ website:
         menu:
           - href: id/about/osgeoid.qmd
             text: OSGeo Indonesia
+          - href: id/community.qmd
+            text: Komunitas
+          - href: id/contributors.qmd
+            text: Kontributor
+          - text: "---"
           - href: id/about/brand.qmd
             text: Logo & branding
           - href: id/about/contact.qmd
             text: Kontak
 
-      # Both Community pages sit beside the home page, not in a community/
-      # folder: community.html is an address people already link to.
-      - text: '<span class="en-only">Community</span>'
-        menu:
-          - href: en/community.qmd
-            text: Community
-          - href: en/contributors.qmd
-            text: Contributors
-      - text: '<span class="id-only">Komunitas</span>'
-        menu:
-          - href: id/community.qmd
-            text: Komunitas
-          - href: id/contributors.qmd
-            text: Kontributor
+      - href: en/blog.qmd
+        text: '<span class="en-only">Blog</span>'
+      - href: id/blog.qmd
+        text: '<span class="id-only">Blog</span>'
 
       - href: en/events.qmd
         text: '<span class="en-only">Events</span>'
@@ -128,11 +130,6 @@ website:
             text: Perangkat lunak
           - href: id/learn/contribute.qmd
             text: Menambahkan tutorial
-
-      - href: en/blog.qmd
-        text: '<span class="en-only">Blog</span>'
-      - href: id/blog.qmd
-        text: '<span class="id-only">Blog</span>'
 
       - text: '<span class="en-only">OSGeo</span>'
         menu:
