@@ -12,6 +12,9 @@ listing:
   filter-ui: true
   # Daftar kategori di samping kartu, dari isian `categories` setiap entri (seperti di Blog).
   categories: true
+  # Group the cards by level, with a heading per group (assets/listing/tutorial-card.ejs).
+  template-params:
+    group-by-level: true
 ---
 
 ::: {.page-header}

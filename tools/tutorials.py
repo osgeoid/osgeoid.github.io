@@ -12,6 +12,7 @@ id/learn/tutorials-list.yml: edit those, never the forwarding pages.
 It warns, and changes no forwarding page, when:
 - a published card's `path` is not https://osgeo.id/<repo>/en/ (or /id/ in the Indonesian list);
 - a tutorial is published in one list but not in the other;
+- a card's `level` is not one of LEVELS (the Tutorials pages group the cards by it);
 - a tutorial's name is already used by this site (a folder or page under en/, id/ or the root).
 It never fails the render on purpose: when a pre-render step fails, Quarto 1.11.9 leaves no output
 folder at all (tested 2026-12-13, when the output was the committed docs/). The GitHub build runs
@@ -35,6 +36,12 @@ ROOT = Path(__file__).resolve().parents[1]
 LANGS = ("en", "id")
 MARKER = "# Written by tools/tutorials.py from learn/tutorials-list.yml. Do not edit: edit the card."
 PATH_RE = re.compile(r"^https://osgeo\.id/([a-z0-9][a-z0-9-]*)/(en|id)/$")
+# The only values `level` may take, easiest first. assets/listing/tutorial-card.ejs groups the cards
+# by them with the same lists: keep the two the same.
+LEVELS = {
+    "en": ["Beginner", "Beginner to Intermediate", "Intermediate", "Intermediate to Advanced", "Advanced"],
+    "id": ["Pemula", "Pemula sampai Menengah", "Menengah", "Menengah sampai Mahir", "Mahir"],
+}
 
 # Names this site uses at the root of osgeo.id, besides the folders and files in the repository.
 ROOT_NAMES = {"site_libs", "search.json", "sitemap.xml", "listings.json", "robots.txt", "404.html"}
@@ -102,6 +109,10 @@ def main() -> int:
         cards = yaml.safe_load((ROOT / src).read_text(encoding="utf-8")) or []
         published[lang] = {}
         for card in cards:
+            level = str(card.get("level") or "").strip()
+            if level not in LEVELS[lang]:
+                problems.append(f"{src}: level {level or '(none)'!r} of {card.get('title')!r} should be one "
+                                f"of: {', '.join(LEVELS[lang])}")
             path = card.get("path")
             if not path:
                 continue                                   # in preparation: no forwarding page yet

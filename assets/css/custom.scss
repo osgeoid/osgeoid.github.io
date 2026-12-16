@@ -785,6 +785,21 @@ main.content.column-page > :not(.hero-banner):not(.page-header):not(.section-blo
   gap: 1.5rem;
 }
 
+/* Level groups on the Tutorials pages (template-params group-by-level): the heading takes a
+   whole row, and a line separates it from the group before. */
+.tutorial-level-heading {
+  grid-column: 1 / -1;
+  margin: 0;
+  font-size: 1.35rem;
+  color: $osgeo-dark;
+}
+
+.tutorial-level-heading:not(.first) {
+  margin-top: 1rem;
+  padding-top: 2rem;
+  border-top: 1px solid #dfe5e5;
+}
+
 /* Exactly four cards: two rows of two, not three and one. */
 @media (min-width: 992px) {
   .tutorial-grid:has(> .tutorial-card:nth-child(4):last-child) {
@@ -809,13 +824,13 @@ main.content.column-page > :not(.hero-banner):not(.page-header):not(.section-blo
   border-bottom: 4px solid $osgeo-green;
 }
 
-.tutorial-card-head h3 {
+.tutorial-card-head :is(h3, h4) {
   color: #ffffff;
   font-size: 1.25rem;
   margin: 0;
 }
 
-.tutorial-card-head h3 a {
+.tutorial-card-head :is(h3, h4) a {
   color: #ffffff;
 }
 

@@ -118,7 +118,12 @@ python tools/tutorials.py --check
 ```
 
 The Tutorials page shows every entry, with a filter box and a category list (from each
-entry's `categories`). The home page shows only the tutorials named by `repo` under
+entry's `categories`), grouped by the level a reader can start at: Beginner (with
+Beginner to Intermediate), Intermediate (with Intermediate to Advanced) and Advanced. A
+group with no tutorial gets no heading, and a search or a category shows the matches as
+one list. `level` must be one of those five values (Indonesian: Pemula, Pemula sampai
+Menengah, Menengah, Menengah sampai Mahir, Mahir); `tools/tutorials.py` warns, and the
+GitHub build stops, on anything else. The home page shows only the tutorials named by `repo` under
 `include` in both `index.qmd` files: add a tutorial there to feature it on the home page.
 
 Every tutorial loads the consent banner and Analytics from this site
