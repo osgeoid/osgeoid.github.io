@@ -7,10 +7,15 @@ project:
   # - tutorials.py checks the two tutorial lists and writes the forwarding pages
   #   en/<repo>/ and id/<repo>/ from them;
   # - contributors.py scores contributions and writes the contributors board that
-  #   contributors.qmd and index.qmd include (_contributors-*.md).
+  #   contributors.qmd and index.qmd include (_contributors-*.md);
+  # - opendata.py checks the Open data lists (learn/open-data-list.yml);
+  # - jobs.py writes the list of recent posts from the GIS jobs Telegram channel
+  #   that community.qmd includes (_jobs.md).
   pre-render:
     - tools/tutorials.py
+    - tools/opendata.py
     - tools/contributors.py
+    - tools/jobs.py
   # CONTRIBUTING.md and README.md are for GitHub, not pages on the site.
   render:
     - "index.qmd"
@@ -25,6 +30,8 @@ project:
     - assets/fonts/
     - assets/brand/
     - assets/symbols/
+    # Logos of related communities (Community page, related-communities.yml).
+    - assets/logos/
     # Served at osgeo.id/assets/js/consent.js and loaded by every tutorial: keep the path.
     - assets/js/
 
@@ -120,6 +127,9 @@ website:
             text: Tutorials
           - href: en/learn/software.qmd
             text: Software
+          - href: en/learn/open-data.qmd
+            text: Open data
+          - text: "---"
           - href: en/learn/contribute.qmd
             text: Add a tutorial
       - text: '<span class="id-only">Belajar</span>'
@@ -128,6 +138,9 @@ website:
             text: Tutorial
           - href: id/learn/software.qmd
             text: Perangkat lunak
+          - href: id/learn/open-data.qmd
+            text: Data terbuka
+          - text: "---"
           - href: id/learn/contribute.qmd
             text: Menambahkan tutorial
 
@@ -192,7 +205,7 @@ website:
     # Community channels as icons (each with a hidden text name for screen
     # readers and a title for the tooltip), then privacy and cookie settings.
     right: |
-      <span class="footer-icons"><a href="https://lists.osgeo.org/mailman/listinfo/indonesia" title="Mailing list / Milis"><i class="bi bi-envelope" aria-hidden="true"></i><span class="visually-hidden"><span class="t-en">Mailing list</span><span class="t-id">Milis</span></span></a><a href="https://t.me/osgeoid" title="Telegram"><i class="bi bi-telegram" aria-hidden="true"></i><span class="visually-hidden">Telegram</span></a><a href="https://github.com/osgeoid" title="GitHub"><i class="bi bi-github" aria-hidden="true"></i><span class="visually-hidden">GitHub</span></a><a href="https://twitter.com/osgeoid" title="X (Twitter)"><i class="bi bi-twitter-x" aria-hidden="true"></i><span class="visually-hidden">X (Twitter)</span></a><a href="https://wiki.osgeo.org/wiki/OSGeoID" title="OSGeo Wiki"><i class="bi bi-book" aria-hidden="true"></i><span class="visually-hidden">OSGeo Wiki</span></a></span><br>
+      <span class="footer-icons"><a href="https://lists.osgeo.org/mailman/listinfo/indonesia" title="Mailing list / Milis"><i class="bi bi-envelope" aria-hidden="true"></i><span class="visually-hidden"><span class="t-en">Mailing list</span><span class="t-id">Milis</span></span></a><a href="https://t.me/osgeoid" title="Telegram"><i class="bi bi-telegram" aria-hidden="true"></i><span class="visually-hidden">Telegram</span></a><a href="https://github.com/osgeoid" title="GitHub"><i class="bi bi-github" aria-hidden="true"></i><span class="visually-hidden">GitHub</span></a><a href="https://twitter.com/osgeoid" title="X (Twitter)"><i class="bi bi-twitter-x" aria-hidden="true"></i><span class="visually-hidden">X (Twitter)</span></a><a href="https://wiki.osgeo.org/wiki/Indonesia" title="OSGeo Wiki"><i class="bi bi-book" aria-hidden="true"></i><span class="visually-hidden">OSGeo Wiki</span></a></span><br>
       <span class="footer-legal"><a class="t-en" href="/en/privacy.html">Privacy</a><a class="t-id" href="/id/privacy.html">Privasi</a> &middot; <a href="#" class="consent-settings"><span class="t-en">Cookie settings</span><span class="t-id">Pengaturan cookie</span></a><br><span class="t-en">Text</span><span class="t-id">Teks</span> <a href="https://github.com/osgeoid/osgeoid.github.io/blob/master/LICENSE-CONTENT.md">CC BY 4.0</a>, <span class="t-en">code</span><span class="t-id">kode</span> <a href="https://github.com/osgeoid/osgeoid.github.io/blob/master/LICENSE">MPL 2.0</a></span>
 
 format:

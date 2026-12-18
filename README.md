@@ -10,7 +10,7 @@ Live at **[osgeo.id](https://osgeo.id)** · bilingual English / Bahasa Indonesia
 | Channel | Where |
 |---|---|
 | Mailing list | [lists.osgeo.org/mailman/listinfo/indonesia](https://lists.osgeo.org/mailman/listinfo/indonesia) |
-| Wiki | [wiki.osgeo.org/wiki/OSGeoID](https://wiki.osgeo.org/wiki/OSGeoID) |
+| Wiki | [wiki.osgeo.org/wiki/Indonesia](https://wiki.osgeo.org/wiki/Indonesia) |
 | Telegram | [t.me/osgeoid](https://t.me/osgeoid) |
 | Twitter/X | [@osgeoid](https://twitter.com/osgeoid) |
 
@@ -21,7 +21,7 @@ publishes the site with [`.github/workflows/publish.yml`](.github/workflows/publ
 
 - on every push to `master`;
 - once a day, so the contributors board picks up work in the other `osgeoid`
-  repositories;
+  repositories, and the Community page picks up new posts in the GIS jobs channel;
 - by hand, from Actions > Publish site > Run workflow.
 
 Pull requests are built and checked but not published. The rendered site is not
@@ -56,6 +56,11 @@ tools/hosts.py       run by hand: lists the outside hosts every published page l
 tools/contributors.py  runs before every render: scores contributions and writes the
                      contributors board (settings in contributors.yml, GitHub activity
                      in contributors-github.json)
+tools/opendata.py    runs before every render: checks the Open data lists
+                     (en/learn/open-data-list.yml, id/learn/open-data-list.yml)
+tools/jobs.py        runs before every render: lists recent posts from the GIS jobs
+                     Telegram channel on the Community page (snapshot in
+                     jobs-telegram.json)
 assets/html/         lang-switcher.html (EN/ID toggle, language hint), events-filter.html
                      (hides past events) and consent.html, which loads assets/js/consent.js
 assets/js/consent.js consent banner and Google Analytics (only after consent; see
@@ -174,6 +179,49 @@ off the board (a byline that is not a person, or anyone who asks) are in
 [`tools/contributors.yml`](tools/contributors.yml). The board shows initials, not GitHub
 avatars, so it adds no outside host for the privacy pages.
 
+### Open data list
+
+The Open data page (`en/learn/open-data.qmd`, `id/learn/open-data.qmd`, in the Learn menu)
+lists datasets from `learn/open-data-list.yml` in `en/` and `id/`, one entry per dataset in
+each, with the same `id`. The rows are grouped by `openness`: `open`, `conditions` or
+`restricted`, judged against the [Open Definition](https://opendefinition.org/od/2.1/en/).
+Read the licence on the provider's own site, link it in `licence-url`, and write the day
+you read it in `checked`. Themes go in `categories` and must be one of the themes listed in
+[`tools/opendata.py`](tools/opendata.py), which checks the lists before every render (the
+GitHub build stops when they are wrong). `python tools/opendata.py --check` checks them
+by hand.
+
+### Related communities
+
+The "Related communities" rows on the Community page come from `related-communities.yml` in
+`en/` and `id/` (same `id` in both), drawn by `assets/listing/community-list.ejs`. Each entry
+has a name, a short `focus`, a description, `links` (the first is the main page), and
+optionally a member count with where and when you read it. A row shows the community's logo
+if `logo` names a file in `assets/logos/` (square PNG or SVG, about 128 px), and its
+`initials` on a tile until then. Ask the community before adding its logo.
+
+### GIS jobs list
+
+The Community page lists recent posts from the
+[GIS/RS Jobs - Indonesia](https://t.me/gis_id_jobs) Telegram channel. Rendering runs
+[`tools/jobs.py`](tools/jobs.py) after `contributors.py`. It shows posts from the last
+60 days (at most 10): the date, the first line of text, and links to the post and to the
+first web page it links to. A post that is only an image shows as "Job poster (image)",
+so give each poster a one-line caption (role, employer, deadline) when you post it.
+Contact details in a first line are left out.
+
+It writes `en/_jobs.md` and `id/_jobs.md`, which the Community pages include. Do not
+edit them. The GitHub build reads the channel again before every render, from its public
+page `t.me/s/gis_id_jobs`; if Telegram does not answer, it publishes with the snapshot
+`tools/jobs-telegram.json`. A local render reads only the snapshot. To update it:
+
+```
+python tools/jobs.py --refresh
+```
+
+Nothing loads from Telegram in the visitor's browser, so the list sets no cookies and
+adds no outside host for the privacy pages.
+
 ### Editing
 
 1. Install [Quarto](https://quarto.org/docs/get-started/) (last built with 1.11.9).
@@ -188,8 +236,8 @@ avatars, so it adds no outside host for the privacy pages.
    git add -A && git commit -m ":ok_hand: IMPROVE: ..." && git push
    ```
 
-Commit the files the render writes outside `_site/` (the forwarding pages and the
-contributors board), as they are part of the sources.
+Commit the files the render writes outside `_site/` (the forwarding pages, the
+contributors board and the job list), as they are part of the sources.
 
 ### Custom domain
 

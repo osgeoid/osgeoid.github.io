@@ -4,7 +4,8 @@
 #
 # It runs on every push to master, once a day, and by hand (Actions > Publish site > Run workflow).
 # Every run first counts commits and merged pull requests in the osgeoid repositories again, so the
-# contributors board is at most a day behind, also for work pushed to a tutorial's own repository.
+# contributors board is at most a day behind, also for work pushed to a tutorial's own repository,
+# and reads the GIS jobs Telegram channel again for the Community page.
 # GitHub turns the daily run off after 60 days without activity in this repository; any push turns
 # it back on. Pull requests are built and checked but not published.
 #
@@ -44,6 +45,8 @@ jobs:
         # A local render only warns about a broken list. Here the build stops instead, and the
         # site stays as it was.
         run: python tools/tutorials.py --check
+      - name: Check the Open data lists
+        run: python tools/opendata.py --check
       - name: Count GitHub activity for the contributors board
         # If GitHub does not answer, publish anyway: the render then counts from the snapshot
         # committed in tools/contributors-github.json, and this step shows as a warning.
@@ -51,6 +54,11 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ github.token }}
         run: python tools/contributors.py --refresh
+      - name: Read the GIS jobs channel for the Community page
+        # Same rule: if Telegram does not answer, publish with the list in
+        # tools/jobs-telegram.json.
+        continue-on-error: true
+        run: python tools/jobs.py --refresh
       - name: Render
         run: quarto render
       - if: github.event_name != 'pull_request'
