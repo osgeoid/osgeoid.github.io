@@ -1,0 +1,21 @@
+---
+title: "Lowongan GIS"
+pagetitle: "Lowongan GIS"
+description: "Lowongan terbaru di bidang GIS, penginderaan jauh, dan bidang terkait di Indonesia, dari kanal Telegram lowongan GIS, diperbarui setiap hari."
+---
+
+::: {.page-header}
+# Lowongan GIS
+Lowongan kerja di bidang GIS, penginderaan jauh, dan bidang terkait di Indonesia
+:::
+
+::: {.section-block}
+::: {.content-container}
+
+Lowongan kerja di bidang GIS, penginderaan jauh, dan bidang terkait di Indonesia dibagikan di kanal Telegram yang dikelola anggota komunitas, Benny Istanto. Lowongan terbaru ada di bawah ini, dan daftarnya diperbarui setiap hari. Untuk membagikan lowongan, [hubungi kami](contact.qmd).
+
+<!-- Ditulis oleh tools/jobs.py dari kanal; lihat README.md, "GIS jobs list". -->
+{{< include _jobs.md >}}
+
+:::
+:::

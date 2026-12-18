@@ -5,7 +5,7 @@
 # It runs on every push to master, once a day, and by hand (Actions > Publish site > Run workflow).
 # Every run first counts commits and merged pull requests in the osgeoid repositories again, so the
 # contributors board is at most a day behind, also for work pushed to a tutorial's own repository,
-# and reads the GIS jobs Telegram channel again for the Community page.
+# and reads the GIS jobs Telegram channel again for the GIS jobs page.
 # GitHub turns the daily run off after 60 days without activity in this repository; any push turns
 # it back on. Pull requests are built and checked but not published.
 #
@@ -54,7 +54,7 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ github.token }}
         run: python tools/contributors.py --refresh
-      - name: Read the GIS jobs channel for the Community page
+      - name: Read the GIS jobs channel for the GIS jobs page
         # Same rule: if Telegram does not answer, publish with the list in
         # tools/jobs-telegram.json.
         continue-on-error: true

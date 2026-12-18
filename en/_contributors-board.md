@@ -8,9 +8,9 @@
     <div class="lb-who">
       <a class="lb-name" href="https://github.com/bennyistanto">Benny Istanto</a>
       <ul class="lb-badges"><li class="lb-badge"><i class="bi bi-mortarboard" aria-hidden="true"></i> Tutorial author</li><li class="lb-badge"><i class="bi bi-code-slash" aria-hidden="true"></i> Code contributor</li></ul>
-      <p class="lb-detail">8 tutorials · 1 pull request · 64 commits</p>
+      <p class="lb-detail">9 tutorials · 1 pull request · 64 commits</p>
     </div>
-    <span class="lb-points"><strong>146</strong> points</span>
+    <span class="lb-points"><strong>156</strong> points</span>
   </li>
   <li class="lb-row lb-rank-2">
     <span class="lb-rank"><span class="visually-hidden">Rank 2</span><span aria-hidden="true">2</span></span>
@@ -40,8 +40,8 @@
 
 | Contribution | Points | Counted from |
 |---|---:|---|
-| A tutorial on the [Learn page](learn/tutorials.qmd) | 10 | the `maintainer` of its card |
-| A [blog](blog.qmd) post | 5 | the post's byline |
+| A tutorial on the [Learn page](tutorials.qmd) | 10 | the `maintainer` of its card |
+| A [blog](blog/index.qmd) post | 5 | the post's byline |
 | A post published in both languages | 3 | its `translator`, or the authors bylined on both versions |
 | A merged pull request | 2 | any repository in [github.com/osgeoid](https://github.com/osgeoid) |
 | A commit | 1 | the same repositories, since 1 September 2026 |

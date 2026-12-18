@@ -21,7 +21,7 @@ These keep their own terms:
 
 | What | Where | Terms |
 |---|---|---|
-| OSGeo Indonesia logo and emblem | `assets/brand/` | Belong to OSGeo Indonesia. Use them to refer to the community, not as your own mark; the [brand page](https://osgeo.id/en/about/brand.html) says how. |
+| OSGeo Indonesia logo and emblem | `assets/brand/` | Belong to OSGeo Indonesia. Use them to refer to the community, not as your own mark; the [brand page](https://osgeo.id/en/brand.html) says how. |
 | OSGeo logo and emblem | `assets/brand/logo/osgeo-*` | Belong to the Open Source Geospatial Foundation, under its own trademark terms. |
 | OSGeo project symbols | `assets/symbols/` | Their licence is in `assets/symbols/OFL-OSGeo-symbols.txt`. |
 | Fonts (Miriam Libre, Sintony) | `assets/fonts/` | SIL Open Font License, in the `OFL-*.txt` files next to them. |

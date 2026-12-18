@@ -1,0 +1,50 @@
+---
+title: "Open data"
+pagetitle: "Open data"
+description: "Geospatial data for Indonesia, grouped by how open its licence is, with the licence and the date we checked it."
+listing:
+  id: datasets
+  contents: open-data-list.yml
+  template: ../assets/listing/dataset-list.ejs
+  filter-ui: true
+  # Show every dataset on one page: the template groups them by openness.
+  page-size: 200
+  # Theme list beside the rows, from each entry's `categories` (checked by tools/opendata.py).
+  categories: true
+---
+
+::: {.page-header}
+# Open data
+Geospatial data for Indonesia, and how open each dataset really is
+:::
+
+::: {.section-block}
+::: {.content-container}
+
+## Why openness matters
+
+Data you can download for free is not always data you may use freely. A licence decides whether you may use it at work, share it with colleagues, publish a map made from it, or build it into a product. Open data lets everyone, from a student to a government agency, do all of these, asking only to be credited. OSGeo Indonesia [works for](about.qmd#what-we-work-for) open access to geospatial data in Indonesia, and this page is part of that: a list of useful datasets, each with what its licence actually allows.
+
+## How we sort the data
+
+We read each licence on the provider's own website, link it in the dataset details, and record the day we read it. We then place the dataset in one of three groups, using the [Open Definition](https://opendefinition.org/od/2.1/en/) as the yardstick:
+
+- **Open**: anyone may use, change and share it for any purpose, at most with credit to the source and sharing changes under the same terms. Examples are CC0, CC BY, CC BY-SA, ODbL and public domain data, and a provider's own terms when they ask for nothing more than credit, as the Copernicus licence does.
+- **Free, with conditions**: free to get, but with terms that are not open, such as non-commercial use only, no redistribution, or other limits in the provider's own terms. Data published with no licence at all is here too, because nobody can be sure what they may do with it.
+- **Restricted**: paid, or available only to some users.
+
+This is a guide, not legal advice. Licences change: before you rely on a dataset, read its terms yourself.
+
+## Datasets
+
+Use the themes on the right to filter, or search by name, provider, licence or format.
+
+::: {#datasets}
+:::
+
+## Suggest a dataset
+
+Know a dataset that belongs here, or a licence that has changed? Add it to [`en/open-data-list.yml` and `id/open-data-list.yml`](https://github.com/osgeoid/osgeoid.github.io/tree/master/en/learn) with a pull request, or share it in the [GIS ID data channel on Telegram](https://t.me/gis_id_data), where many of these datasets were first posted. Please link the provider's licence page, so we can check it.
+
+:::
+:::

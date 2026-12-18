@@ -1,0 +1,696 @@
+# Daftar data untuk halaman Data terbuka (id/open-data.qmd).
+# Satu entri per data. Daftar berbahasa Inggris ada di en/open-data-list.yml: tambahkan setiap
+# data ke keduanya, dengan `id` yang sama, dan teks dalam bahasa masing-masing. tools/opendata.py
+# memeriksa kedua daftar.
+#
+# openness: open, conditions, atau restricted (lihat tools/opendata.py dan halamannya).
+# licence-url: halaman penyedia yang menyebut lisensinya; kosongkan hanya bila penyedia sama sekali
+#   tidak menyebut lisensi, lalu tulis "Tidak ada lisensi" di `licence`.
+# checked: tanggal Anda membaca halaman lisensi itu.
+# categories: tema, dari daftar di tools/opendata.py.
+
+- id: cod-ab-idn
+  title: "Batas administrasi Indonesia (COD-AB)"
+  provider: "BPS (Statistics Indonesia), published by UN OCHA on HDX"
+  description: >
+    Batas provinsi, kabupaten/kota, kecamatan, dan desa dari Badan Pusat Statistik, diterbitkan sebagai Common Operational Dataset untuk kerja kemanusiaan.
+  categories: [Batas wilayah]
+  coverage: "Indonesia, tingkat administrasi 1 sampai 4"
+  formats: [Shapefile, GeoJSON, Geodatabase, XLSX]
+  licence: "CC BY-IGO 3.0"
+  licence-url: https://data.humdata.org/dataset/cod-ab-idn
+  openness: open
+  registration: false
+  path: https://data.humdata.org/dataset/cod-ab-idn
+  checked: 2026-12-17
+  used-in:
+    - title: "Satu Baris, Satu Peta"
+      path: https://osgeo.id/gdal-oneliners/id/
+  lang: id
+
+- id: big-rbi
+  title: "Peta Rupabumi Indonesia dan batas wilayah (BIG)"
+  provider: "Badan Informasi Geospasial (BIG)"
+  description: >
+    Peta dasar dan batas administrasi resmi Indonesia, hingga tingkat desa, dari badan pemetaan nasional. Baik portal maupun berkasnya tidak menyebut lisensi.
+  categories: [Batas wilayah, Peta dasar]
+  coverage: "Indonesia"
+  formats: [File Geodatabase]
+  licence: "Tidak ada lisensi"
+  openness: conditions
+  path: https://tanahair.indonesia.go.id/portal-web/
+  checked: 2026-12-17
+  used-in:
+    - title: "Dasar QGIS: Memetakan Kabupaten"
+      path: https://osgeo.id/basic-atlas/id/
+    - title: "Ekspresi di QGIS: Gempa Bumi di Indonesia"
+      path: https://osgeo.id/earthquake-expressions/id/
+    - title: "Traveling Salesman Problem"
+      path: https://osgeo.id/traveling-salesman-problem/id/
+    - title: "Asuransi pertanian berbasis indeks"
+      path: https://osgeo.id/postgis-crop-insurance/id/
+  lang: id
+
+- id: osm-indonesia
+  title: "Data OpenStreetMap untuk Indonesia"
+  provider: "OpenStreetMap contributors; extracts by Geofabrik"
+  description: >
+    Peta dunia yang bebas dan dapat disunting, dibuat oleh para relawan: jalan, bangunan, tempat, penggunaan lahan, dan banyak lagi. Geofabrik menyediakan unduhan siap pakai untuk Indonesia.
+  categories: [Peta dasar, Infrastruktur]
+  coverage: "Indonesia"
+  formats: [PBF]
+  licence: "ODbL 1.0"
+  licence-url: https://www.openstreetmap.org/copyright
+  openness: open
+  registration: false
+  path: https://download.geofabrik.de/asia/indonesia.html
+  checked: 2026-12-17
+  used-in:
+    - title: "Dasar QGIS: Memetakan Kabupaten"
+      path: https://osgeo.id/basic-atlas/id/
+    - title: "Traveling Salesman Problem"
+      path: https://osgeo.id/traveling-salesman-problem/id/
+  lang: id
+
+- id: geonames
+  title: "Gazetir GeoNames"
+  provider: "GeoNames"
+  description: >
+    Nama, jenis, dan koordinat tempat di seluruh dunia, dengan unduhan per negara, termasuk Indonesia.
+  categories: [Peta dasar]
+  coverage: "Global, per negara"
+  formats: [TSV]
+  licence: "CC BY 4.0"
+  licence-url: https://download.geonames.org/export/dump/readme.txt
+  openness: open
+  registration: false
+  path: https://download.geonames.org/export/dump/
+  checked: 2026-12-17
+  used-in:
+    - title: "Satu Baris, Satu Peta"
+      path: https://osgeo.id/gdal-oneliners/id/
+  lang: id
+
+- id: copernicus-dem
+  title: "Copernicus DEM GLO-30"
+  provider: "European Space Agency (ESA), Copernicus programme"
+  description: >
+    Model permukaan digital global beresolusi 30 m. Sebagai model permukaan, data ini mencakup puncak bangunan dan pepohonan.
+  categories: [Elevasi]
+  coverage: "Global, 30 m"
+  formats: [GeoTIFF]
+  licence: "Lisensi Copernicus DEM"
+  licence-url: https://documentation.dataspace.copernicus.eu/APIs/SentinelHub/Data/DEM/resources/license/License-COPDEM-30.pdf
+  openness: open
+  registration: true
+  path: https://dataspace.copernicus.eu/explore-data/data-collections/copernicus-contributing-missions/collections-description/COP-DEM
+  checked: 2026-12-17
+  used-in:
+    - title: "Dasar QGIS: Memetakan Kabupaten"
+      path: https://osgeo.id/basic-atlas/id/
+    - title: "Satu Baris, Satu Peta"
+      path: https://osgeo.id/gdal-oneliners/id/
+    - title: "Data Elevasi Terbuka"
+      path: https://osgeo.id/open-elevation/id/
+  lang: id
+
+- id: demnas
+  title: "DEMNAS, model elevasi nasional (BIG)"
+  provider: "Badan Informasi Geospasial (BIG)"
+  description: >
+    Model elevasi digital nasional Indonesia dari badan pemetaan nasional. Kami tidak menemukan lisensi di halaman BIG.
+  categories: [Elevasi]
+  coverage: "Indonesia"
+  formats: [GeoTIFF]
+  licence: "Tidak ada lisensi"
+  openness: conditions
+  path: https://tanahair.indonesia.go.id/portal-web/
+  checked: 2026-12-17
+  lang: id
+
+- id: gedtm30
+  title: "GEDTM30, model medan global"
+  provider: "OpenGeoHub"
+  description: >
+    Model medan digital (permukaan tanah) global beresolusi 30 m. Rilis pertamanya ditandai untuk keperluan pengujian.
+  categories: [Elevasi]
+  coverage: "Global, 30 m"
+  formats: [GeoTIFF]
+  licence: "CC BY 4.0"
+  licence-url: https://zenodo.org/records/18887460
+  openness: open
+  registration: false
+  path: https://zenodo.org/records/18887460
+  checked: 2026-12-17
+  used-in:
+    - title: "Data Elevasi Terbuka"
+      path: https://osgeo.id/open-elevation/id/
+  lang: id
+
+- id: deltadtm
+  title: "DeltaDTM, model medan pesisir"
+  provider: "Pronk et al., on 4TU.ResearchData"
+  description: >
+    Elevasi permukaan tanah di wilayah pesisir seluruh dunia beresolusi 30 m, untuk kajian banjir dan kenaikan muka laut.
+  categories: [Laut dan pesisir, Elevasi]
+  coverage: "Pesisir global, 30 m"
+  formats: [GeoTIFF]
+  licence: "CC BY 4.0"
+  licence-url: https://data.4tu.nl/datasets/1da2e70f-6c4d-4b03-86bd-b53e789cc629
+  openness: open
+  registration: false
+  path: https://data.4tu.nl/datasets/1da2e70f-6c4d-4b03-86bd-b53e789cc629
+  checked: 2026-12-17
+  used-in:
+    - title: "Satu Baris, Satu Peta"
+      path: https://osgeo.id/gdal-oneliners/id/
+  lang: id
+
+- id: gebco-2025
+  title: "GEBCO 2025 Grid"
+  provider: "General Bathymetric Chart of the Oceans (GEBCO)"
+  description: >
+    Model medan global untuk dasar laut dan daratan, pada grid 15 detik busur.
+  categories: [Laut dan pesisir, Elevasi]
+  coverage: "Global, 15 detik busur"
+  formats: [NetCDF, GeoTIFF]
+  licence: "Domain publik"
+  licence-url: https://www.gebco.net/data-products-gridded-bathymetry-data/gebco2025-grid
+  openness: open
+  registration: false
+  path: https://www.gebco.net/data-products-gridded-bathymetry-data/gebco2025-grid
+  checked: 2026-12-17
+  used-in:
+    - title: "Data Elevasi Terbuka"
+      path: https://osgeo.id/open-elevation/id/
+  lang: id
+
+- id: etopo-2022
+  title: "ETOPO 2022, model relief global"
+  provider: "NOAA National Centers for Environmental Information"
+  description: >
+    Elevasi daratan dan kedalaman laut dalam satu grid global yang menyatu, pada 15, 30, dan 60 detik busur.
+  categories: [Elevasi, Laut dan pesisir]
+  coverage: "Global"
+  formats: [GeoTIFF, NetCDF]
+  licence: "CC0 1.0"
+  licence-url: https://catalog.data.gov/dataset/etopo-2022-15-arc-second-global-relief-model
+  openness: open
+  registration: false
+  path: https://www.ncei.noaa.gov/products/etopo-global-relief-model
+  checked: 2026-12-17
+  used-in:
+    - title: "Satu Baris, Satu Peta"
+      path: https://osgeo.id/gdal-oneliners/id/
+  lang: id
+
+- id: hydrorivers
+  title: "HydroSHEDS dan HydroRIVERS"
+  provider: "HydroSHEDS (WWF and partners)"
+  description: >
+    Jaringan sungai, daerah aliran sungai, dan danau yang diturunkan dari data elevasi satelit. Lisensinya membolehkan penggunaan komersial, tetapi tidak membolehkan data disebarkan ulang sebagai produk tersendiri.
+  categories: [Air]
+  coverage: "Global"
+  formats: [Shapefile]
+  licence: "Perjanjian lisensi HydroSHEDS"
+  licence-url: https://www.hydrosheds.org/products/hydrosheds
+  openness: conditions
+  registration: false
+  path: https://www.hydrosheds.org/products/hydrorivers
+  checked: 2026-12-17
+  lang: id
+
+- id: chirps
+  title: "Curah hujan CHIRPS"
+  provider: "Climate Hazards Center, University of California, Santa Barbara"
+  description: >
+    Perkiraan curah hujan dari data satelit dan penakar hujan pada grid 0,05 derajat, sejak 1981 hingga hampir waktu nyata.
+  categories: [Iklim dan cuaca]
+  coverage: "60° LU sampai 60° LS"
+  formats: [NetCDF, GeoTIFF]
+  licence: "Domain publik"
+  licence-url: https://www.chc.ucsb.edu/data/chirps
+  openness: open
+  registration: false
+  path: https://www.chc.ucsb.edu/data/chirps
+  checked: 2026-12-17
+  used-in:
+    - title: "Satu Baris, Satu Peta"
+      path: https://osgeo.id/gdal-oneliners/id/
+    - title: "Asuransi pertanian berbasis indeks"
+      path: https://osgeo.id/postgis-crop-insurance/id/
+  lang: id
+
+- id: agera5
+  title: "Indikator agrometeorologi AgERA5"
+  provider: "Copernicus Climate Change Service (C3S), ECMWF"
+  description: >
+    Variabel cuaca harian untuk pertanian, seperti suhu, hujan, angin, dan radiasi matahari, pada grid 0,1 derajat sejak 1979.
+  categories: [Iklim dan cuaca]
+  coverage: "Global, 0,1°"
+  formats: [NetCDF]
+  licence: "CC BY 4.0"
+  licence-url: https://cds.climate.copernicus.eu/datasets/sis-agrometeorological-indicators?tab=overview
+  openness: open
+  registration: true
+  path: https://cds.climate.copernicus.eu/datasets/sis-agrometeorological-indicators
+  checked: 2026-12-17
+  used-in:
+    - title: "Analisis kekeringan dan musim hujan"
+      path: https://osgeo.id/pygrass-climate-analysis/id/
+  lang: id
+
+- id: usgs-comcat
+  title: "Katalog gempa bumi USGS (ComCat)"
+  provider: "U.S. Geological Survey"
+  description: >
+    Gempa bumi di seluruh dunia, dapat dicari menurut wilayah, waktu, dan magnitudo, dengan unduhan CSV dan GeoJSON.
+  categories: [Bencana]
+  coverage: "Global"
+  formats: [CSV, GeoJSON]
+  licence: "Domain publik AS"
+  licence-url: https://www.usgs.gov/information-policies-and-instructions/copyrights-and-credits
+  openness: open
+  registration: false
+  path: https://earthquake.usgs.gov/earthquakes/search/
+  checked: 2026-12-17
+  used-in:
+    - title: "Ekspresi di QGIS: Gempa Bumi di Indonesia"
+      path: https://osgeo.id/earthquake-expressions/id/
+    - title: "Satu Baris, Satu Peta"
+      path: https://osgeo.id/gdal-oneliners/id/
+  lang: id
+
+- id: bmkg-gempabumi
+  title: "Data gempa bumi BMKG"
+  provider: "Badan Meteorologi, Klimatologi, dan Geofisika (BMKG)"
+  description: >
+    Gempa bumi terbaru, 15 gempa terbaru bermagnitudo 5,0 ke atas, dan 15 gempa terbaru yang dirasakan, dalam format JSON dan XML. BMKG wajib disebut sebagai sumber; kami tidak dapat membaca lisensi di situsnya.
+  categories: [Bencana]
+  coverage: "Indonesia"
+  formats: [JSON, XML]
+  licence: "Lisensi tidak ditemukan; sebutkan BMKG"
+  licence-url: https://github.com/infoBMKG/data-gempabumi
+  openness: conditions
+  registration: false
+  path: https://www.bmkg.go.id/data/gempabumi
+  checked: 2026-12-17
+  lang: id
+
+- id: bnpb-dibi
+  title: "Data dan Informasi Bencana Indonesia (DIBI)"
+  provider: "Badan Nasional Penanggulangan Bencana (BNPB)"
+  description: >
+    Catatan nasional kejadian bencana di Indonesia beserta dampaknya. Kami tidak menemukan lisensi atau ketentuan penggunaan di situsnya.
+  categories: [Bencana]
+  coverage: "Indonesia"
+  licence: "Tidak ada lisensi"
+  openness: conditions
+  path: https://dibi.bnpb.go.id/
+  checked: 2026-12-17
+  lang: id
+
+- id: nasa-firms
+  title: "Titik panas kebakaran NASA FIRMS"
+  provider: "NASA Fire Information for Resource Management System"
+  description: >
+    Deteksi titik api aktif dari sensor satelit MODIS dan VIIRS, hampir waktu nyata dan sebagai arsip. Unduhan memerlukan kunci gratis atau akun Earthdata.
+  categories: [Bencana]
+  coverage: "Global"
+  formats: [CSV]
+  licence: "Panduan data terbuka NASA"
+  licence-url: https://www.earthdata.nasa.gov/engage/open-data-services-software-policies/data-use-guidance
+  openness: open
+  registration: true
+  path: https://firms.modaps.eosdis.nasa.gov/
+  checked: 2026-12-17
+  lang: id
+
+- id: esa-worldcover
+  title: "Tutupan lahan ESA WorldCover"
+  provider: "European Space Agency (ESA)"
+  description: >
+    Peta tutupan lahan global dalam 11 kelas beresolusi 10 m, dibuat dari citra Sentinel-1 dan Sentinel-2.
+  categories: [Tutupan lahan]
+  coverage: "Global, 10 m"
+  formats: [GeoTIFF]
+  licence: "CC BY 4.0"
+  licence-url: https://esa-worldcover.org/en/data-access
+  openness: open
+  registration: false
+  path: https://esa-worldcover.org/en/data-access
+  checked: 2026-12-17
+  used-in:
+    - title: "Dasar QGIS: Memetakan Kabupaten"
+      path: https://osgeo.id/basic-atlas/id/
+    - title: "Satu Baris, Satu Peta"
+      path: https://osgeo.id/gdal-oneliners/id/
+    - title: "Data Elevasi Terbuka"
+      path: https://osgeo.id/open-elevation/id/
+  lang: id
+
+- id: hansen-gfc
+  title: "Global Forest Change"
+  provider: "University of Maryland (Hansen et al.), with Google, USGS and NASA"
+  description: >
+    Tutupan pohon pada tahun 2000 dan kehilangan hutan dari tahun ke tahun sejak itu, dipetakan dari citra Landsat.
+  categories: [Tutupan lahan]
+  coverage: "Global, 30 m"
+  formats: [GeoTIFF]
+  licence: "CC BY 4.0"
+  licence-url: https://storage.googleapis.com/earthenginepartners-hansen/GFC-2024-v1.12/download.html
+  openness: open
+  registration: false
+  path: https://storage.googleapis.com/earthenginepartners-hansen/GFC-2024-v1.12/download.html
+  checked: 2026-12-17
+  used-in:
+    - title: "Satu Baris, Satu Peta"
+      path: https://osgeo.id/gdal-oneliners/id/
+  lang: id
+
+- id: worldpop-idn
+  title: "Penduduk Indonesia dari WorldPop"
+  provider: "WorldPop, University of Southampton"
+  description: >
+    Perkiraan jumlah penduduk di setiap sel grid 100 m, untuk setiap tahun dari 2015 sampai 2030.
+  categories: [Penduduk]
+  coverage: "Indonesia, 100 m"
+  formats: [GeoTIFF]
+  licence: "CC BY 4.0"
+  licence-url: https://hub.worldpop.org/geodata/summary?id=73823
+  openness: open
+  registration: false
+  path: https://hub.worldpop.org/geodata/summary?id=73823
+  checked: 2026-12-17
+  used-in:
+    - title: "Dasar QGIS: Memetakan Kabupaten"
+      path: https://osgeo.id/basic-atlas/id/
+    - title: "Satu Baris, Satu Peta"
+      path: https://osgeo.id/gdal-oneliners/id/
+  lang: id
+
+- id: meta-population-idn
+  title: "Kepadatan penduduk resolusi tinggi Indonesia (Meta)"
+  provider: "Data for Good at Meta, on HDX"
+  description: >
+    Tujuh peta penduduk Indonesia: kepadatan keseluruhan, perempuan, laki-laki, anak di bawah lima tahun, pemuda, lansia, dan perempuan usia subur.
+  categories: [Penduduk]
+  coverage: "Indonesia"
+  formats: [CSV]
+  licence: "CC BY"
+  licence-url: https://data.humdata.org/dataset/indonesia-high-resolution-population-density-maps-demographic-estimates
+  openness: open
+  registration: false
+  path: https://data.humdata.org/dataset/indonesia-high-resolution-population-density-maps-demographic-estimates
+  checked: 2026-12-17
+  lang: id
+
+- id: wsf-2019
+  title: "World Settlement Footprint 2019"
+  provider: "German Aerospace Center (DLR)"
+  description: >
+    Sebaran permukiman di seluruh dunia, dipetakan pada resolusi 10 m untuk tahun 2019 dari citra Sentinel-1 dan Sentinel-2.
+  categories: [Penduduk]
+  coverage: "Global, 10 m"
+  formats: [GeoTIFF]
+  licence: "CC BY 4.0"
+  licence-url: https://geoservice.dlr.de/web/maps/eoc:wsf2019
+  openness: open
+  registration: false
+  path: https://geoservice.dlr.de/web/maps/eoc:wsf2019
+  checked: 2026-12-17
+  lang: id
+
+- id: overture-buildings
+  title: "Bangunan Overture Maps"
+  provider: "Overture Maps Foundation"
+  description: >
+    Jejak bangunan di seluruh dunia, gabungan OpenStreetMap dengan bangunan hasil deteksi Google, Microsoft, dan lainnya.
+  categories: [Infrastruktur]
+  coverage: "Global"
+  formats: [GeoParquet]
+  licence: "ODbL"
+  licence-url: https://docs.overturemaps.org/attribution/
+  openness: open
+  registration: false
+  path: https://docs.overturemaps.org/guides/buildings/
+  checked: 2026-12-17
+  used-in:
+    - title: "Data Elevasi Terbuka"
+      path: https://osgeo.id/open-elevation/id/
+  lang: id
+
+- id: healthsites-idn
+  title: "Fasilitas kesehatan di Indonesia (healthsites.io)"
+  provider: "healthsites.io, from OpenStreetMap, on HDX"
+  description: >
+    Rumah sakit, klinik, apotek, dan fasilitas kesehatan lain di Indonesia, sebagaimana dipetakan di OpenStreetMap.
+  categories: [Infrastruktur]
+  coverage: "Indonesia"
+  formats: [CSV, GeoJSON, Shapefile]
+  licence: "ODbL"
+  licence-url: https://data.humdata.org/dataset/indonesia-healthsites
+  openness: open
+  registration: false
+  path: https://data.humdata.org/dataset/indonesia-healthsites
+  checked: 2026-12-17
+  used-in:
+    - title: "Traveling Salesman Problem"
+      path: https://osgeo.id/traveling-salesman-problem/id/
+  lang: id
+
+- id: transjakarta-gtfs
+  title: "GTFS TransJakarta"
+  provider: "PT Transportasi Jakarta"
+  description: >
+    Rute, halte, dan jadwal jaringan bus TransJakarta dalam GTFS, format umum untuk jadwal angkutan umum. Tidak ada lisensi yang disebut, dan berkasnya menyatakan hak cipta dilindungi.
+  categories: [Infrastruktur]
+  coverage: "Jakarta"
+  formats: [GTFS]
+  licence: "Tidak ada lisensi"
+  openness: conditions
+  registration: false
+  path: https://mobilitydatabase.org/feeds/gtfs/mdb-1909
+  checked: 2026-12-17
+  used-in:
+    - title: "Satu Baris, Satu Peta"
+      path: https://osgeo.id/gdal-oneliners/id/
+  lang: id
+
+- id: gfw-sar-vessels
+  title: "Deteksi kapal SAR Global Fishing Watch"
+  provider: "Global Fishing Watch"
+  description: >
+    Kapal yang terdeteksi dalam citra radar Sentinel-1, dengan unduhan bulanan. Gratis untuk penggunaan nonkomersial.
+  categories: [Laut dan pesisir]
+  coverage: "Global"
+  formats: [CSV]
+  licence: "CC BY-NC 4.0"
+  licence-url: https://globalfishingwatch.org/our-apis/documentation/docs/license-rate-limits
+  openness: conditions
+  registration: true
+  path: https://globalfishingwatch.org/data-download/
+  checked: 2026-12-17
+  used-in:
+    - title: "Deteksi kapal dengan Sentinel-1"
+      path: https://osgeo.id/sentinel1-ship-detection/id/
+  lang: id
+
+- id: sentinel-1
+  title: "Citra radar Copernicus Sentinel-1"
+  provider: "European Space Agency (ESA), Copernicus programme"
+  description: >
+    Citra satelit radar, yang dapat menembus awan siang dan malam. Pencarian terbuka; mengunduh satu adegan penuh memerlukan akun gratis.
+  categories: [Citra satelit]
+  coverage: "Global"
+  formats: [SAFE, COG]
+  licence: "Ketentuan data Sentinel"
+  licence-url: https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice
+  openness: open
+  registration: true
+  path: https://dataspace.copernicus.eu/explore-data/data-collections/sentinel-data/sentinel-1
+  checked: 2026-12-17
+  used-in:
+    - title: "Deteksi kapal dengan Sentinel-1"
+      path: https://osgeo.id/sentinel1-ship-detection/id/
+  lang: id
+
+- id: sentinel-2
+  title: "Citra optis Copernicus Sentinel-2"
+  provider: "European Space Agency (ESA), Copernicus programme"
+  description: >
+    Citra satelit optis multispektral untuk daratan dan pesisir.
+  categories: [Citra satelit]
+  coverage: "Global"
+  formats: [SAFE, COG]
+  licence: "Ketentuan data Sentinel"
+  licence-url: https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice
+  openness: open
+  path: https://dataspace.copernicus.eu/explore-data/data-collections/sentinel-data/sentinel-2
+  checked: 2026-12-17
+  used-in:
+    - title: "Satu Baris, Satu Peta"
+      path: https://osgeo.id/gdal-oneliners/id/
+    - title: "Data Elevasi Terbuka"
+      path: https://osgeo.id/open-elevation/id/
+  lang: id
+
+- id: gmw-mangroves
+  title: "Sebaran mangrove Global Mangrove Watch"
+  provider: "Global Mangrove Watch (Aberystwyth University, Wetlands International, JAXA, TNC and others)"
+  description: >
+    Sebaran mangrove dan perubahannya dari tahun ke tahun, 1985 sampai 2025, dibangun dari peta dasar 10 m (versi 4.1).
+  categories: [Laut dan pesisir, Tutupan lahan]
+  coverage: "Global"
+  formats: [GeoPackage, GeoTIFF]
+  licence: "CC BY 4.0"
+  licence-url: https://zenodo.org/doi/10.5281/zenodo.21346456
+  openness: open
+  registration: false
+  path: https://doi.org/10.5281/zenodo.21346456
+  checked: 2026-12-17
+  lang: id
+
+- id: oil-palm-planting-year
+  title: "Sebaran dan tahun tanam kelapa sawit"
+  provider: "Descals, Gaveau, Wich, Szantoi and Meijaard"
+  description: >
+    Kebun kelapa sawit industri dan rakyat pada 2021 beresolusi 10 m, beserta tahun tanamnya, 1990 sampai 2021, beresolusi 30 m.
+  categories: [Tutupan lahan]
+  coverage: "Global, di wilayah tumbuhnya sawit"
+  formats: [GeoTIFF, Shapefile]
+  licence: "CC BY 4.0"
+  licence-url: https://zenodo.org/records/11034131
+  openness: open
+  registration: false
+  path: https://zenodo.org/records/11034131
+  checked: 2026-12-17
+  lang: id
+
+- id: peat-ml
+  title: "Sebaran lahan gambut global Peat-ML"
+  provider: "Melton et al. (Environment and Climate Change Canada and partners)"
+  description: >
+    Persentase luas lahan gambut di setiap sel grid 5 menit busur (sekitar 9 km), hasil pembelajaran mesin.
+  categories: [Tutupan lahan, Air]
+  coverage: "Global, 5 menit busur"
+  formats: [NetCDF, GeoTIFF]
+  licence: "CC BY 4.0"
+  licence-url: https://zenodo.org/records/7352284
+  openness: open
+  registration: false
+  path: https://zenodo.org/records/7352284
+  checked: 2026-12-17
+  lang: id
+
+- id: land-subsidence
+  title: "Peta penurunan muka tanah global"
+  provider: "Hasan et al., Colorado State University, on HydroShare"
+  description: >
+    Lokasi yang kemungkinan mengalami penurunan muka tanah, beserta peluangnya, hasil prediksi pembelajaran mesin pada resolusi sekitar 2 km.
+  categories: [Bencana, Air]
+  coverage: "Global, sekitar 2 km"
+  formats: [GeoTIFF, CSV, Shapefile]
+  licence: "CC BY 4.0"
+  licence-url: https://www.hydroshare.org/resource/dc7c5bfb3a86479b889d3b30ab0e4ef7
+  openness: open
+  registration: false
+  path: https://www.hydroshare.org/resource/dc7c5bfb3a86479b889d3b30ab0e4ef7
+  checked: 2026-12-17
+  lang: id
+
+- id: s2coast-2023
+  title: "Garis pantai global S2Coast-2023"
+  provider: "Duan, Sanchez-Azofeifa, Tian et al."
+  description: >
+    Garis pantai dunia tahun 2023 beresolusi 10 m, ditelusuri dari citra Sentinel-2, dengan celah yang diisi dari OpenStreetMap.
+  categories: [Laut dan pesisir]
+  coverage: "Global, 10 m"
+  formats: [Shapefile]
+  licence: "CC BY 4.0"
+  licence-url: https://zenodo.org/records/17092775
+  openness: open
+  registration: false
+  path: https://doi.org/10.5281/zenodo.17092775
+  checked: 2026-12-17
+  lang: id
+
+- id: surface-water-transitions
+  title: "Surface Water Transitions 1984-2022"
+  provider: "Nagel, Darby and Leyland, University of Southampton"
+  description: >
+    Maju dan mundurnya sungai, danau, dan waduk dari tahun ke tahun, 1984 sampai 2022, dipetakan dari Landsat.
+  categories: [Air]
+  coverage: "Global"
+  formats: [GeoTIFF, GeoJSON]
+  licence: "CC BY 4.0"
+  licence-url: https://springernature.figshare.com/articles/dataset/Surface_Water_Transitions_1984-2022_A_Global_Dataset_at_Annual_Resolution/28138643/1
+  openness: open
+  registration: false
+  path: https://springernature.figshare.com/articles/dataset/Surface_Water_Transitions_1984-2022_A_Global_Dataset_at_Annual_Resolution/28138643/1
+  checked: 2026-12-17
+  lang: id
+
+- id: gabam
+  title: "Peta area terbakar tahunan global (GABAM)"
+  provider: "Aerospace Information Research Institute, Chinese Academy of Sciences"
+  description: >
+    Area terbakar setiap tahun beresolusi 30 m, dipetakan dari Landsat, 1990 sampai 2024.
+  categories: [Bencana, Tutupan lahan]
+  coverage: "80° LU sampai 60° LS, 30 m"
+  formats: [GeoTIFF]
+  licence: "CC0 1.0"
+  licence-url: https://doi.org/10.7910/DVN/3CTMKP
+  openness: open
+  registration: false
+  path: https://doi.org/10.7910/DVN/3CTMKP
+  checked: 2026-12-17
+  lang: id
+
+- id: ghsl
+  title: "Global Human Settlement Layer (GHSL)"
+  provider: "European Commission, Joint Research Centre"
+  description: >
+    Luas area terbangun, grid penduduk, serta kelas perkotaan dan perdesaan, untuk beberapa tahun dan resolusi.
+  categories: [Penduduk, Infrastruktur]
+  coverage: "Global"
+  formats: [GeoTIFF, Shapefile, CSV]
+  licence: "CC BY 4.0"
+  licence-url: https://human-settlement.emergency.copernicus.eu/GHSLhowToCite.php
+  openness: open
+  registration: false
+  path: https://human-settlement.emergency.copernicus.eu/download.php
+  checked: 2026-12-17
+  lang: id
+
+- id: open-buildings-combined
+  title: "Google-Microsoft Open Buildings"
+  provider: "VIDA, on Source Cooperative"
+  description: >
+    Jejak bangunan dari Google dan Microsoft yang digabung menjadi satu data, dibagi per negara.
+  categories: [Infrastruktur, Penduduk]
+  coverage: "Global"
+  formats: [GeoParquet, FlatGeobuf, PMTiles]
+  licence: "ODbL 1.0"
+  licence-url: https://source.coop/repositories/vida/google-microsoft-open-buildings/description
+  openness: open
+  registration: false
+  path: https://source.coop/repositories/vida/google-microsoft-open-buildings/description
+  checked: 2026-12-17
+  lang: id
+
+- id: ms-road-detections
+  title: "Microsoft Road Detections"
+  provider: "Microsoft"
+  description: >
+    Jalan yang dideteksi dengan pembelajaran mesin dari citra udara dan satelit di seluruh dunia, dengan berkas per kawasan, termasuk Asia Tenggara.
+  categories: [Infrastruktur]
+  coverage: "Global"
+  formats: [GeoJSON]
+  licence: "ODbL"
+  licence-url: https://github.com/microsoft/RoadDetections
+  openness: open
+  registration: false
+  path: https://github.com/microsoft/RoadDetections
+  checked: 2026-12-17
+  lang: id

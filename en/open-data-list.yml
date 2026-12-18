@@ -1,0 +1,695 @@
+# Datasets for the Open data page (en/open-data.qmd).
+# One entry per dataset. The Indonesian list is id/open-data-list.yml: add every dataset to
+# both, with the same `id`, and text in that language. tools/opendata.py checks both lists.
+#
+# openness: open, conditions or restricted (see tools/opendata.py and the page for what each means).
+# licence-url: the provider's own page that states the licence; leave it out only when the provider
+#   states no licence at all, and then write "No licence stated" in `licence`.
+# checked: the day you read that licence page.
+# categories: themes, from the list in tools/opendata.py.
+
+- id: cod-ab-idn
+  title: "Administrative boundaries of Indonesia (COD-AB)"
+  provider: "BPS (Statistics Indonesia), published by UN OCHA on HDX"
+  description: >
+    Province, kabupaten/kota, kecamatan and desa boundaries from Statistics Indonesia, published as a Common Operational Dataset for humanitarian work.
+  categories: [Boundaries]
+  coverage: "Indonesia, admin levels 1 to 4"
+  formats: [Shapefile, GeoJSON, Geodatabase, XLSX]
+  licence: "CC BY-IGO 3.0"
+  licence-url: https://data.humdata.org/dataset/cod-ab-idn
+  openness: open
+  registration: false
+  path: https://data.humdata.org/dataset/cod-ab-idn
+  checked: 2026-12-17
+  used-in:
+    - title: "One Line, One Map"
+      path: https://osgeo.id/gdal-oneliners/en/
+  lang: en
+
+- id: big-rbi
+  title: "Rupabumi Indonesia base maps and boundaries (BIG)"
+  provider: "Badan Informasi Geospasial (BIG)"
+  description: >
+    Indonesia's official base maps and administrative boundaries, down to desa, from the national mapping agency. Neither the portal nor the files state a licence.
+  categories: [Boundaries, Base maps]
+  coverage: "Indonesia"
+  formats: [File Geodatabase]
+  licence: "No licence stated"
+  openness: conditions
+  path: https://tanahair.indonesia.go.id/portal-web/
+  checked: 2026-12-17
+  used-in:
+    - title: "QGIS Basics: Mapping a Kabupaten"
+      path: https://osgeo.id/basic-atlas/en/
+    - title: "Expressions in QGIS: Earthquakes in Indonesia"
+      path: https://osgeo.id/earthquake-expressions/en/
+    - title: "Traveling Salesman Problem"
+      path: https://osgeo.id/traveling-salesman-problem/en/
+    - title: "Crop index insurance with PostGIS"
+      path: https://osgeo.id/postgis-crop-insurance/en/
+  lang: en
+
+- id: osm-indonesia
+  title: "OpenStreetMap data for Indonesia"
+  provider: "OpenStreetMap contributors; extracts by Geofabrik"
+  description: >
+    The free, editable map of the world, made by volunteers: roads, buildings, places, land use and much more. Geofabrik offers ready-made downloads for Indonesia.
+  categories: [Base maps, Infrastructure]
+  coverage: "Indonesia"
+  formats: [PBF]
+  licence: "ODbL 1.0"
+  licence-url: https://www.openstreetmap.org/copyright
+  openness: open
+  registration: false
+  path: https://download.geofabrik.de/asia/indonesia.html
+  checked: 2026-12-17
+  used-in:
+    - title: "QGIS Basics: Mapping a Kabupaten"
+      path: https://osgeo.id/basic-atlas/en/
+    - title: "Traveling Salesman Problem"
+      path: https://osgeo.id/traveling-salesman-problem/en/
+  lang: en
+
+- id: geonames
+  title: "GeoNames gazetteer"
+  provider: "GeoNames"
+  description: >
+    Names, types and coordinates of places worldwide, with a download for each country, Indonesia included.
+  categories: [Base maps]
+  coverage: "Global, by country"
+  formats: [TSV]
+  licence: "CC BY 4.0"
+  licence-url: https://download.geonames.org/export/dump/readme.txt
+  openness: open
+  registration: false
+  path: https://download.geonames.org/export/dump/
+  checked: 2026-12-17
+  used-in:
+    - title: "One Line, One Map"
+      path: https://osgeo.id/gdal-oneliners/en/
+  lang: en
+
+- id: copernicus-dem
+  title: "Copernicus DEM GLO-30"
+  provider: "European Space Agency (ESA), Copernicus programme"
+  description: >
+    Global digital surface model at 30 m. As a surface model it includes the tops of buildings and trees.
+  categories: [Elevation]
+  coverage: "Global, 30 m"
+  formats: [GeoTIFF]
+  licence: "Copernicus DEM licence"
+  licence-url: https://documentation.dataspace.copernicus.eu/APIs/SentinelHub/Data/DEM/resources/license/License-COPDEM-30.pdf
+  openness: open
+  registration: true
+  path: https://dataspace.copernicus.eu/explore-data/data-collections/copernicus-contributing-missions/collections-description/COP-DEM
+  checked: 2026-12-17
+  used-in:
+    - title: "QGIS Basics: Mapping a Kabupaten"
+      path: https://osgeo.id/basic-atlas/en/
+    - title: "One Line, One Map"
+      path: https://osgeo.id/gdal-oneliners/en/
+    - title: "Open Elevation Data"
+      path: https://osgeo.id/open-elevation/en/
+  lang: en
+
+- id: demnas
+  title: "DEMNAS national elevation model (BIG)"
+  provider: "Badan Informasi Geospasial (BIG)"
+  description: >
+    Indonesia's national digital elevation model, from the national mapping agency. We found no licence on BIG's pages.
+  categories: [Elevation]
+  coverage: "Indonesia"
+  formats: [GeoTIFF]
+  licence: "No licence stated"
+  openness: conditions
+  path: https://tanahair.indonesia.go.id/portal-web/
+  checked: 2026-12-17
+  lang: en
+
+- id: gedtm30
+  title: "GEDTM30 global terrain model"
+  provider: "OpenGeoHub"
+  description: >
+    Global bare-earth digital terrain model at 30 m. Its first release is marked for testing purposes.
+  categories: [Elevation]
+  coverage: "Global, 30 m"
+  formats: [GeoTIFF]
+  licence: "CC BY 4.0"
+  licence-url: https://zenodo.org/records/18887460
+  openness: open
+  registration: false
+  path: https://zenodo.org/records/18887460
+  checked: 2026-12-17
+  used-in:
+    - title: "Open Elevation Data"
+      path: https://osgeo.id/open-elevation/en/
+  lang: en
+
+- id: deltadtm
+  title: "DeltaDTM coastal terrain model"
+  provider: "Pronk et al., on 4TU.ResearchData"
+  description: >
+    Ground elevation of the world's coastal zones at 30 m, for work on floods and sea-level rise.
+  categories: [Oceans and coasts, Elevation]
+  coverage: "Global coasts, 30 m"
+  formats: [GeoTIFF]
+  licence: "CC BY 4.0"
+  licence-url: https://data.4tu.nl/datasets/1da2e70f-6c4d-4b03-86bd-b53e789cc629
+  openness: open
+  registration: false
+  path: https://data.4tu.nl/datasets/1da2e70f-6c4d-4b03-86bd-b53e789cc629
+  checked: 2026-12-17
+  used-in:
+    - title: "One Line, One Map"
+      path: https://osgeo.id/gdal-oneliners/en/
+  lang: en
+
+- id: gebco-2025
+  title: "GEBCO 2025 Grid"
+  provider: "General Bathymetric Chart of the Oceans (GEBCO)"
+  description: >
+    Global terrain model of the sea floor and the land, on a 15 arc-second grid.
+  categories: [Oceans and coasts, Elevation]
+  coverage: "Global, 15 arc-seconds"
+  formats: [NetCDF, GeoTIFF]
+  licence: "Public domain"
+  licence-url: https://www.gebco.net/data-products-gridded-bathymetry-data/gebco2025-grid
+  openness: open
+  registration: false
+  path: https://www.gebco.net/data-products-gridded-bathymetry-data/gebco2025-grid
+  checked: 2026-12-17
+  used-in:
+    - title: "Open Elevation Data"
+      path: https://osgeo.id/open-elevation/en/
+  lang: en
+
+- id: etopo-2022
+  title: "ETOPO 2022 global relief model"
+  provider: "NOAA National Centers for Environmental Information"
+  description: >
+    Land elevation and ocean depth in one seamless global grid, at 15, 30 and 60 arc-seconds.
+  categories: [Elevation, Oceans and coasts]
+  coverage: "Global"
+  formats: [GeoTIFF, NetCDF]
+  licence: "CC0 1.0"
+  licence-url: https://catalog.data.gov/dataset/etopo-2022-15-arc-second-global-relief-model
+  openness: open
+  registration: false
+  path: https://www.ncei.noaa.gov/products/etopo-global-relief-model
+  checked: 2026-12-17
+  used-in:
+    - title: "One Line, One Map"
+      path: https://osgeo.id/gdal-oneliners/en/
+  lang: en
+
+- id: hydrorivers
+  title: "HydroSHEDS and HydroRIVERS"
+  provider: "HydroSHEDS (WWF and partners)"
+  description: >
+    River networks, watersheds and lakes derived from satellite elevation data. The licence allows commercial use but not redistributing the data as a product of its own.
+  categories: [Water]
+  coverage: "Global"
+  formats: [Shapefile]
+  licence: "HydroSHEDS licence agreement"
+  licence-url: https://www.hydrosheds.org/products/hydrosheds
+  openness: conditions
+  registration: false
+  path: https://www.hydrosheds.org/products/hydrorivers
+  checked: 2026-12-17
+  lang: en
+
+- id: chirps
+  title: "CHIRPS rainfall"
+  provider: "Climate Hazards Center, University of California, Santa Barbara"
+  description: >
+    Rainfall estimates from satellite and rain-gauge data on a 0.05 degree grid, from 1981 to near real time.
+  categories: [Climate and weather]
+  coverage: "60° N to 60° S"
+  formats: [NetCDF, GeoTIFF]
+  licence: "Public domain"
+  licence-url: https://www.chc.ucsb.edu/data/chirps
+  openness: open
+  registration: false
+  path: https://www.chc.ucsb.edu/data/chirps
+  checked: 2026-12-17
+  used-in:
+    - title: "One Line, One Map"
+      path: https://osgeo.id/gdal-oneliners/en/
+    - title: "Crop index insurance with PostGIS"
+      path: https://osgeo.id/postgis-crop-insurance/en/
+  lang: en
+
+- id: agera5
+  title: "AgERA5 agrometeorological indicators"
+  provider: "Copernicus Climate Change Service (C3S), ECMWF"
+  description: >
+    Daily weather variables for agriculture, such as temperature, rain, wind and solar radiation, on a 0.1 degree grid from 1979.
+  categories: [Climate and weather]
+  coverage: "Global, 0.1°"
+  formats: [NetCDF]
+  licence: "CC BY 4.0"
+  licence-url: https://cds.climate.copernicus.eu/datasets/sis-agrometeorological-indicators?tab=overview
+  openness: open
+  registration: true
+  path: https://cds.climate.copernicus.eu/datasets/sis-agrometeorological-indicators
+  checked: 2026-12-17
+  used-in:
+    - title: "Drought and rainy-season analysis"
+      path: https://osgeo.id/pygrass-climate-analysis/en/
+  lang: en
+
+- id: usgs-comcat
+  title: "USGS earthquake catalogue (ComCat)"
+  provider: "U.S. Geological Survey"
+  description: >
+    Earthquakes worldwide, searchable by area, time and magnitude, with downloads in CSV and GeoJSON.
+  categories: [Hazards]
+  coverage: "Global"
+  formats: [CSV, GeoJSON]
+  licence: "U.S. public domain"
+  licence-url: https://www.usgs.gov/information-policies-and-instructions/copyrights-and-credits
+  openness: open
+  registration: false
+  path: https://earthquake.usgs.gov/earthquakes/search/
+  checked: 2026-12-17
+  used-in:
+    - title: "Expressions in QGIS: Earthquakes in Indonesia"
+      path: https://osgeo.id/earthquake-expressions/en/
+    - title: "One Line, One Map"
+      path: https://osgeo.id/gdal-oneliners/en/
+  lang: en
+
+- id: bmkg-gempabumi
+  title: "BMKG earthquake feeds"
+  provider: "Badan Meteorologi, Klimatologi, dan Geofisika (BMKG)"
+  description: >
+    The latest earthquake, the latest 15 of magnitude 5.0 or more, and the latest 15 that were felt, as JSON and XML feeds. BMKG asks to be credited as the source; we could not read a licence on its site.
+  categories: [Hazards]
+  coverage: "Indonesia"
+  formats: [JSON, XML]
+  licence: "No licence found; credit BMKG"
+  licence-url: https://github.com/infoBMKG/data-gempabumi
+  openness: conditions
+  registration: false
+  path: https://www.bmkg.go.id/data/gempabumi
+  checked: 2026-12-17
+  lang: en
+
+- id: bnpb-dibi
+  title: "Indonesian disaster database (DIBI)"
+  provider: "Badan Nasional Penanggulangan Bencana (BNPB)"
+  description: >
+    Indonesia's national record of disaster events and their impacts. We found no licence or terms on the site.
+  categories: [Hazards]
+  coverage: "Indonesia"
+  licence: "No licence stated"
+  openness: conditions
+  path: https://dibi.bnpb.go.id/
+  checked: 2026-12-17
+  lang: en
+
+- id: nasa-firms
+  title: "NASA FIRMS fire hotspots"
+  provider: "NASA Fire Information for Resource Management System"
+  description: >
+    Active fire detections from the MODIS and VIIRS satellite sensors, in near real time and as an archive. Downloads need a free key or Earthdata account.
+  categories: [Hazards]
+  coverage: "Global"
+  formats: [CSV]
+  licence: "NASA open data guidance"
+  licence-url: https://www.earthdata.nasa.gov/engage/open-data-services-software-policies/data-use-guidance
+  openness: open
+  registration: true
+  path: https://firms.modaps.eosdis.nasa.gov/
+  checked: 2026-12-17
+  lang: en
+
+- id: esa-worldcover
+  title: "ESA WorldCover land cover"
+  provider: "European Space Agency (ESA)"
+  description: >
+    Global land cover map in 11 classes at 10 m, made from Sentinel-1 and Sentinel-2 images.
+  categories: [Land cover]
+  coverage: "Global, 10 m"
+  formats: [GeoTIFF]
+  licence: "CC BY 4.0"
+  licence-url: https://esa-worldcover.org/en/data-access
+  openness: open
+  registration: false
+  path: https://esa-worldcover.org/en/data-access
+  checked: 2026-12-17
+  used-in:
+    - title: "QGIS Basics: Mapping a Kabupaten"
+      path: https://osgeo.id/basic-atlas/en/
+    - title: "One Line, One Map"
+      path: https://osgeo.id/gdal-oneliners/en/
+    - title: "Open Elevation Data"
+      path: https://osgeo.id/open-elevation/en/
+  lang: en
+
+- id: hansen-gfc
+  title: "Global Forest Change"
+  provider: "University of Maryland (Hansen et al.), with Google, USGS and NASA"
+  description: >
+    Tree cover in 2000 and forest loss year by year since then, mapped from Landsat images.
+  categories: [Land cover]
+  coverage: "Global, 30 m"
+  formats: [GeoTIFF]
+  licence: "CC BY 4.0"
+  licence-url: https://storage.googleapis.com/earthenginepartners-hansen/GFC-2024-v1.12/download.html
+  openness: open
+  registration: false
+  path: https://storage.googleapis.com/earthenginepartners-hansen/GFC-2024-v1.12/download.html
+  checked: 2026-12-17
+  used-in:
+    - title: "One Line, One Map"
+      path: https://osgeo.id/gdal-oneliners/en/
+  lang: en
+
+- id: worldpop-idn
+  title: "WorldPop population for Indonesia"
+  provider: "WorldPop, University of Southampton"
+  description: >
+    Estimated number of people in each 100 m grid cell, for every year from 2015 to 2030.
+  categories: [Population]
+  coverage: "Indonesia, 100 m"
+  formats: [GeoTIFF]
+  licence: "CC BY 4.0"
+  licence-url: https://hub.worldpop.org/geodata/summary?id=73823
+  openness: open
+  registration: false
+  path: https://hub.worldpop.org/geodata/summary?id=73823
+  checked: 2026-12-17
+  used-in:
+    - title: "QGIS Basics: Mapping a Kabupaten"
+      path: https://osgeo.id/basic-atlas/en/
+    - title: "One Line, One Map"
+      path: https://osgeo.id/gdal-oneliners/en/
+  lang: en
+
+- id: meta-population-idn
+  title: "High resolution population density for Indonesia (Meta)"
+  provider: "Data for Good at Meta, on HDX"
+  description: >
+    Seven population maps for Indonesia: overall density, women, men, children under five, youth, the elderly, and women of reproductive age.
+  categories: [Population]
+  coverage: "Indonesia"
+  formats: [CSV]
+  licence: "CC BY"
+  licence-url: https://data.humdata.org/dataset/indonesia-high-resolution-population-density-maps-demographic-estimates
+  openness: open
+  registration: false
+  path: https://data.humdata.org/dataset/indonesia-high-resolution-population-density-maps-demographic-estimates
+  checked: 2026-12-17
+  lang: en
+
+- id: wsf-2019
+  title: "World Settlement Footprint 2019"
+  provider: "German Aerospace Center (DLR)"
+  description: >
+    Where people have built settlements, mapped worldwide at 10 m for 2019 from Sentinel-1 and Sentinel-2 images.
+  categories: [Population]
+  coverage: "Global, 10 m"
+  formats: [GeoTIFF]
+  licence: "CC BY 4.0"
+  licence-url: https://geoservice.dlr.de/web/maps/eoc:wsf2019
+  openness: open
+  registration: false
+  path: https://geoservice.dlr.de/web/maps/eoc:wsf2019
+  checked: 2026-12-17
+  lang: en
+
+- id: overture-buildings
+  title: "Overture Maps buildings"
+  provider: "Overture Maps Foundation"
+  description: >
+    Building footprints worldwide, combining OpenStreetMap with buildings detected by Google, Microsoft and others.
+  categories: [Infrastructure]
+  coverage: "Global"
+  formats: [GeoParquet]
+  licence: "ODbL"
+  licence-url: https://docs.overturemaps.org/attribution/
+  openness: open
+  registration: false
+  path: https://docs.overturemaps.org/guides/buildings/
+  checked: 2026-12-17
+  used-in:
+    - title: "Open Elevation Data"
+      path: https://osgeo.id/open-elevation/en/
+  lang: en
+
+- id: healthsites-idn
+  title: "Health facilities in Indonesia (healthsites.io)"
+  provider: "healthsites.io, from OpenStreetMap, on HDX"
+  description: >
+    Hospitals, clinics, pharmacies and other health facilities in Indonesia, as mapped in OpenStreetMap.
+  categories: [Infrastructure]
+  coverage: "Indonesia"
+  formats: [CSV, GeoJSON, Shapefile]
+  licence: "ODbL"
+  licence-url: https://data.humdata.org/dataset/indonesia-healthsites
+  openness: open
+  registration: false
+  path: https://data.humdata.org/dataset/indonesia-healthsites
+  checked: 2026-12-17
+  used-in:
+    - title: "Traveling Salesman Problem"
+      path: https://osgeo.id/traveling-salesman-problem/en/
+  lang: en
+
+- id: transjakarta-gtfs
+  title: "TransJakarta GTFS"
+  provider: "PT Transportasi Jakarta"
+  description: >
+    Routes, stops and timetables of the TransJakarta bus network in GTFS, the common format for public transport schedules. No licence is named, and the files say all rights are reserved.
+  categories: [Infrastructure]
+  coverage: "Jakarta"
+  formats: [GTFS]
+  licence: "No licence stated"
+  openness: conditions
+  registration: false
+  path: https://mobilitydatabase.org/feeds/gtfs/mdb-1909
+  checked: 2026-12-17
+  used-in:
+    - title: "One Line, One Map"
+      path: https://osgeo.id/gdal-oneliners/en/
+  lang: en
+
+- id: gfw-sar-vessels
+  title: "Global Fishing Watch SAR vessel detections"
+  provider: "Global Fishing Watch"
+  description: >
+    Vessels detected in Sentinel-1 radar images, with monthly downloads. Free for non-commercial use.
+  categories: [Oceans and coasts]
+  coverage: "Global"
+  formats: [CSV]
+  licence: "CC BY-NC 4.0"
+  licence-url: https://globalfishingwatch.org/our-apis/documentation/docs/license-rate-limits
+  openness: conditions
+  registration: true
+  path: https://globalfishingwatch.org/data-download/
+  checked: 2026-12-17
+  used-in:
+    - title: "Ship detection with Sentinel-1"
+      path: https://osgeo.id/sentinel1-ship-detection/en/
+  lang: en
+
+- id: sentinel-1
+  title: "Copernicus Sentinel-1 radar images"
+  provider: "European Space Agency (ESA), Copernicus programme"
+  description: >
+    Radar satellite images, which see through cloud by day and night. Searching is open; downloading a full scene needs a free account.
+  categories: [Satellite imagery]
+  coverage: "Global"
+  formats: [SAFE, COG]
+  licence: "Sentinel data legal notice"
+  licence-url: https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice
+  openness: open
+  registration: true
+  path: https://dataspace.copernicus.eu/explore-data/data-collections/sentinel-data/sentinel-1
+  checked: 2026-12-17
+  used-in:
+    - title: "Ship detection with Sentinel-1"
+      path: https://osgeo.id/sentinel1-ship-detection/en/
+  lang: en
+
+- id: sentinel-2
+  title: "Copernicus Sentinel-2 optical images"
+  provider: "European Space Agency (ESA), Copernicus programme"
+  description: >
+    Multispectral optical satellite images of the land and coasts.
+  categories: [Satellite imagery]
+  coverage: "Global"
+  formats: [SAFE, COG]
+  licence: "Sentinel data legal notice"
+  licence-url: https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice
+  openness: open
+  path: https://dataspace.copernicus.eu/explore-data/data-collections/sentinel-data/sentinel-2
+  checked: 2026-12-17
+  used-in:
+    - title: "One Line, One Map"
+      path: https://osgeo.id/gdal-oneliners/en/
+    - title: "Open Elevation Data"
+      path: https://osgeo.id/open-elevation/en/
+  lang: en
+
+- id: gmw-mangroves
+  title: "Global Mangrove Watch mangrove extent"
+  provider: "Global Mangrove Watch (Aberystwyth University, Wetlands International, JAXA, TNC and others)"
+  description: >
+    Mangrove extent and change year by year, 1985 to 2025, built on a 10 m baseline map (version 4.1).
+  categories: [Oceans and coasts, Land cover]
+  coverage: "Global"
+  formats: [GeoPackage, GeoTIFF]
+  licence: "CC BY 4.0"
+  licence-url: https://zenodo.org/doi/10.5281/zenodo.21346456
+  openness: open
+  registration: false
+  path: https://doi.org/10.5281/zenodo.21346456
+  checked: 2026-12-17
+  lang: en
+
+- id: oil-palm-planting-year
+  title: "Oil palm extent and planting year"
+  provider: "Descals, Gaveau, Wich, Szantoi and Meijaard"
+  description: >
+    Industrial and smallholder oil palm plantations in 2021 at 10 m, with the year each was planted, 1990 to 2021, at 30 m.
+  categories: [Land cover]
+  coverage: "Global, where oil palm grows"
+  formats: [GeoTIFF, Shapefile]
+  licence: "CC BY 4.0"
+  licence-url: https://zenodo.org/records/11034131
+  openness: open
+  registration: false
+  path: https://zenodo.org/records/11034131
+  checked: 2026-12-17
+  lang: en
+
+- id: peat-ml
+  title: "Peat-ML global peatland extent"
+  provider: "Melton et al. (Environment and Climate Change Canada and partners)"
+  description: >
+    The share of each grid cell covered by peatland, on a 5 arc-minute grid (about 9 km), from machine learning.
+  categories: [Land cover, Water]
+  coverage: "Global, 5 arc-minutes"
+  formats: [NetCDF, GeoTIFF]
+  licence: "CC BY 4.0"
+  licence-url: https://zenodo.org/records/7352284
+  openness: open
+  registration: false
+  path: https://zenodo.org/records/7352284
+  checked: 2026-12-17
+  lang: en
+
+- id: land-subsidence
+  title: "Global land subsidence maps"
+  provider: "Hasan et al., Colorado State University, on HydroShare"
+  description: >
+    Where land is likely to be sinking, and how likely, predicted by machine learning at about 2 km.
+  categories: [Hazards, Water]
+  coverage: "Global, about 2 km"
+  formats: [GeoTIFF, CSV, Shapefile]
+  licence: "CC BY 4.0"
+  licence-url: https://www.hydroshare.org/resource/dc7c5bfb3a86479b889d3b30ab0e4ef7
+  openness: open
+  registration: false
+  path: https://www.hydroshare.org/resource/dc7c5bfb3a86479b889d3b30ab0e4ef7
+  checked: 2026-12-17
+  lang: en
+
+- id: s2coast-2023
+  title: "S2Coast-2023 global coastline"
+  provider: "Duan, Sanchez-Azofeifa, Tian et al."
+  description: >
+    The world's coastline in 2023 at 10 m, traced from Sentinel-2 images, with gaps filled from OpenStreetMap.
+  categories: [Oceans and coasts]
+  coverage: "Global, 10 m"
+  formats: [Shapefile]
+  licence: "CC BY 4.0"
+  licence-url: https://zenodo.org/records/17092775
+  openness: open
+  registration: false
+  path: https://doi.org/10.5281/zenodo.17092775
+  checked: 2026-12-17
+  lang: en
+
+- id: surface-water-transitions
+  title: "Surface Water Transitions 1984-2022"
+  provider: "Nagel, Darby and Leyland, University of Southampton"
+  description: >
+    Year-by-year advance and retreat of rivers, lakes and reservoirs from 1984 to 2022, mapped from Landsat.
+  categories: [Water]
+  coverage: "Global"
+  formats: [GeoTIFF, GeoJSON]
+  licence: "CC BY 4.0"
+  licence-url: https://springernature.figshare.com/articles/dataset/Surface_Water_Transitions_1984-2022_A_Global_Dataset_at_Annual_Resolution/28138643/1
+  openness: open
+  registration: false
+  path: https://springernature.figshare.com/articles/dataset/Surface_Water_Transitions_1984-2022_A_Global_Dataset_at_Annual_Resolution/28138643/1
+  checked: 2026-12-17
+  lang: en
+
+- id: gabam
+  title: "Global Annual Burned Area Maps (GABAM)"
+  provider: "Aerospace Information Research Institute, Chinese Academy of Sciences"
+  description: >
+    Burned area each year at 30 m, mapped from Landsat, 1990 to 2024.
+  categories: [Hazards, Land cover]
+  coverage: "80° N to 60° S, 30 m"
+  formats: [GeoTIFF]
+  licence: "CC0 1.0"
+  licence-url: https://doi.org/10.7910/DVN/3CTMKP
+  openness: open
+  registration: false
+  path: https://doi.org/10.7910/DVN/3CTMKP
+  checked: 2026-12-17
+  lang: en
+
+- id: ghsl
+  title: "Global Human Settlement Layer (GHSL)"
+  provider: "European Commission, Joint Research Centre"
+  description: >
+    Built-up surface, population grids and urban and rural classes, for several years and resolutions.
+  categories: [Population, Infrastructure]
+  coverage: "Global"
+  formats: [GeoTIFF, Shapefile, CSV]
+  licence: "CC BY 4.0"
+  licence-url: https://human-settlement.emergency.copernicus.eu/GHSLhowToCite.php
+  openness: open
+  registration: false
+  path: https://human-settlement.emergency.copernicus.eu/download.php
+  checked: 2026-12-17
+  lang: en
+
+- id: open-buildings-combined
+  title: "Google-Microsoft Open Buildings"
+  provider: "VIDA, on Source Cooperative"
+  description: >
+    Building footprints from Google and Microsoft merged into one dataset, split by country.
+  categories: [Infrastructure, Population]
+  coverage: "Global"
+  formats: [GeoParquet, FlatGeobuf, PMTiles]
+  licence: "ODbL 1.0"
+  licence-url: https://source.coop/repositories/vida/google-microsoft-open-buildings/description
+  openness: open
+  registration: false
+  path: https://source.coop/repositories/vida/google-microsoft-open-buildings/description
+  checked: 2026-12-17
+  lang: en
+
+- id: ms-road-detections
+  title: "Microsoft Road Detections"
+  provider: "Microsoft"
+  description: >
+    Roads detected by machine learning in aerial and satellite imagery, worldwide, with a file per region that includes Southeast Asia.
+  categories: [Infrastructure]
+  coverage: "Global"
+  formats: [GeoJSON]
+  licence: "ODbL"
+  licence-url: https://github.com/microsoft/RoadDetections
+  openness: open
+  registration: false
+  path: https://github.com/microsoft/RoadDetections
+  checked: 2026-12-17
+  lang: en

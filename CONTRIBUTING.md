@@ -18,7 +18,7 @@ later translates it, both of you are credited.
 ## The short version
 
 1. Fork <https://github.com/osgeoid/osgeoid.github.io>
-2. Create a folder: `en/posts/YYYY-MM-DD-short-title/` (or `id/posts/…` for a
+2. Create a folder: `en/blog/YYYY-MM-DD-short-title/` (or `id/blog/…` for a
    post in Bahasa Indonesia)
 3. Add `index.qmd` inside it, using the template below
 4. Put any images in that same folder and reference them by filename
@@ -30,7 +30,7 @@ we will tell you what to fix.
 
 ## Post template
 
-Copy this into `en/posts/YYYY-MM-DD-short-title/index.qmd`:
+Copy this into `en/blog/YYYY-MM-DD-short-title/index.qmd`:
 
 ```yaml
 ---
@@ -64,7 +64,7 @@ Normal paragraphs. **Bold**, *italic*, [links](https://osgeo.id).
 | `date` | yes | `YYYY-MM-DD`. The date you wrote it. |
 | `categories` | recommended | Lowercase. Reuse existing ones where they fit. |
 | `translator` | if someone else translated | Who translated the post, written like `author`. Add it to **both** posts. Translators earn the translation points on the [Contributors page](https://osgeo.id/en/contributors.html). |
-| `translation` | if translated | Path of the same post in the other language, e.g. `id/posts/2026-09-04-kontribusi-situs/index.qmd` (or the `en/posts/...` path, from an Indonesian post). Add it to **both** posts; the EN/ID toggle then switches between them. |
+| `translation` | if translated | Path of the same post in the other language, e.g. `id/blog/2026-09-04-kontribusi-situs/index.qmd` (or the `en/blog/...` path, from an Indonesian post). Add it to **both** posts; the EN/ID toggle then switches between them. |
 
 ### Multiple authors
 
@@ -92,7 +92,7 @@ Topics: `community` · `qgis` ·
 
 Longer, self-paced tutorials are published as their own repositories under
 the `osgeoid` organisation and listed on the Learn page. See
-[Add a tutorial](https://osgeo.id/en/learn/contribute.html). To start quickly, use
+[Add a tutorial](https://osgeo.id/en/contribute.html). To start quickly, use
 the [tutorial template](https://github.com/osgeoid/tutorial-template): a bilingual
 Quarto site with checks and publishing set up
 ([live example](https://osgeo.id/tutorial-template/)).
@@ -147,7 +147,7 @@ We are not fussy about prose style. Things that will get comments:
 - anything that conflicts with the
   [OSGeo Code of Conduct](https://www.osgeo.org/code_of_conduct/)
 
-Merged posts appear on <https://osgeo.id/en/blog.html> (or <https://osgeo.id/id/blog.html>) a few minutes after it is merged.
+Merged posts appear on <https://osgeo.id/en/blog/> (or <https://osgeo.id/id/blog/>) a few minutes after it is merged.
 
 ## Building locally (optional)
 
@@ -177,7 +177,7 @@ Siapa pun boleh menulis untuk situs ini, dan nama Anda tetap tercantum sebagai
 penulis.
 
 1. Fork <https://github.com/osgeoid/osgeoid.github.io>
-2. Buat folder `id/posts/YYYY-MM-DD-judul-singkat/`
+2. Buat folder `id/blog/YYYY-MM-DD-judul-singkat/`
 3. Tambahkan `index.qmd` memakai templat di atas
 4. Letakkan gambar di folder yang sama
 5. Buka pull request
@@ -198,7 +198,7 @@ nama Anda tetap sebagai penulis.
 
 **Ingin menulis tutorial?** Mulailah dari
 [templat tutorial](https://github.com/osgeoid/tutorial-template) dan ikuti
-[Menambahkan tutorial](https://osgeo.id/id/learn/contribute.html).
+[Menambahkan tutorial](https://osgeo.id/id/contribute.html).
 
 Setiap halaman punya tautan **Edit this page** untuk perbaikan kecil: cukup
 klik, sunting di GitHub, dan pull request dibuatkan otomatis.

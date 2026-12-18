@@ -1,0 +1,43 @@
+---
+title: "Page not found"
+pagetitle: "Page not found"
+description: "This address is not a page on osgeo.id."
+search: false
+# GitHub Pages shows this page (404.html) for any address on osgeo.id that has no page. It holds
+# both languages; the script picks one from the address (/id/... shows Indonesian), and the
+# en-only / id-only rules in custom.scss do the rest. Pages are not redirected when they move, so
+# old links land here: keep the links below pointing at the main sections.
+include-in-header:
+  - text: |
+      <meta name="robots" content="noindex">
+      <script>
+      if (/^\/id(\/|$)/.test(window.location.pathname)) document.documentElement.lang = "id";
+      </script>
+---
+
+::: {.page-header}
+# [Oops! Page not found]{.en-only}[Halaman tidak ditemukan]{.id-only} {.unnumbered .unlisted}
+[This address is not a page on osgeo.id.]{.en-only}[Alamat ini bukan halaman di osgeo.id.]{.id-only}
+:::
+
+::: {.section-block}
+::: {.content-container}
+
+::: {.en-only}
+The page you're looking for doesn't exist or has been moved.
+
+[Return to Home](en/index.qmd){.btn .btn-primary}
+
+Or try one of these: [Tutorials](en/tutorials.qmd) · [Blog](en/blog/index.qmd) · [Events](en/events.qmd) · [About](en/about.qmd). The search button at the top right searches the whole site.
+:::
+
+::: {.id-only}
+Halaman yang Anda cari tidak ada atau sudah dipindahkan.
+
+[Kembali ke Beranda](id/index.qmd){.btn .btn-primary}
+
+Atau coba salah satu ini: [Tutorial](id/tutorials.qmd) · [Blog](id/blog/index.qmd) · [Kegiatan](id/events.qmd) · [Tentang](id/about.qmd). Tombol cari di kanan atas mencari di seluruh situs.
+:::
+
+:::
+:::

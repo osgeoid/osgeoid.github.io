@@ -22,7 +22,7 @@ OSGeo Indonesia is part of a worldwide community. Here is what the Open Source G
 
 The Open Source Geospatial Foundation (OSGeo) is a not-for-profit organisation whose mission is to foster global adoption of open geospatial technology. It gives its projects financial, organisational and legal support, through a United States entity and a Dutch foundation (*stichting*).
 
-OSGeo also has **local chapters**, where members in one country, region or language meet. OSGeo Indonesia is the community for Indonesia; a proposal to become an official chapter was discussed with OSGeo Board members at FOSS4G 2026 ([report](posts/2026-10-24-foss4g-2026-hiroshima/index.qmd)).
+OSGeo also has **local chapters**, where members in one country, region or language meet. OSGeo Indonesia is the community for Indonesia; a proposal to become an official chapter was discussed with OSGeo Board members at FOSS4G 2026 ([report](blog/2026-10-24-foss4g-2026-hiroshima/index.qmd)).
 
 [About OSGeo on osgeo.org](https://www.osgeo.org/about/){.read-more} · [Local chapters](https://www.osgeo.org/local-chapters/)
 :::
@@ -32,7 +32,7 @@ OSGeo also has **local chapters**, where members in one country, region or langu
 
 OSGeo lists two kinds of software. **OSGeo Projects** have been through OSGeo's mentoring (incubation) process; **OSGeo Community** projects have joined the foundation without it. Between them they cover desktop GIS, spatial databases, web mapping and the libraries underneath, such as QGIS, GRASS, PostGIS, GDAL and GeoServer.
 
-Our own [software page](learn/software.qmd) introduces the tools taught in our tutorials and workshops.
+Our own [software page](software.qmd) introduces the tools taught in our tutorials and workshops.
 
 [All projects on osgeo.org](https://www.osgeo.org/projects/){.read-more}
 :::
@@ -48,7 +48,7 @@ OSGeoLive is a self-contained bootable distribution of open source geospatial so
 ::: {.osgeo-section}
 ## ![](../assets/symbols/foss4g.svg){alt=""} FOSS4G {#foss4g}
 
-FOSS4G (Free and Open Source Software for Geospatial) is OSGeo's annual global conference, held in a different city each year since 2004. Many regions and countries also host smaller FOSS4G events. Members of OSGeo Indonesia took part in [FOSS4G 2026 in Hiroshima](posts/2026-10-24-foss4g-2026-hiroshima/index.qmd).
+FOSS4G (Free and Open Source Software for Geospatial) is OSGeo's annual global conference, held in a different city each year since 2004. Many regions and countries also host smaller FOSS4G events. Members of OSGeo Indonesia took part in [FOSS4G 2026 in Hiroshima](blog/2026-10-24-foss4g-2026-hiroshima/index.qmd).
 
 [FOSS4G on osgeo.org](https://www.osgeo.org/initiatives/foss4g/){.read-more}
 :::

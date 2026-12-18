@@ -1,0 +1,132 @@
+---
+title: "Menambahkan tutorial"
+pagetitle: "Menambahkan tutorial"
+description: "Cara anggota menerbitkan tutorial sebagai repositori tersendiri di organisasi osgeoid, yang tampil di osgeo.id/<repo>/."
+---
+
+::: {.page-header}
+# Menambahkan tutorial
+Terbitkan tutorial Anda sebagai situs tersendiri di `osgeo.id/<nama>/`, tetap kelola sebagai proyek Anda, dan tampilkan di sini.
+:::
+
+::: {.section-block}
+::: {.content-container}
+
+## Cara kerjanya
+
+Setiap tutorial disimpan di **repositorinya sendiri** dalam [organisasi `osgeoid` di GitHub](https://github.com/osgeoid) dan diterbitkan dengan GitHub Pages. Karena situs organisasi (situs ini, dari repositori `osgeoid.github.io`) memakai domain kustom `osgeo.id`, GitHub menayangkan setiap situs Pages lain milik organisasi di bawah domain yang sama: repositori bernama `qgis-dasar` akan tampil di `https://osgeo.id/qgis-dasar/`. Dokumentasi GitHub menyebutkan bahwa domain kustom situs organisasi "will be used for all project sites owned by the same account" ([About custom domains and GitHub Pages](https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site/about-custom-domains-and-github-pages)).
+
+Dengan begitu, sebuah tutorial:
+
+- punya **pengelolanya sendiri**, daftar issue sendiri, dan jadwal rilis sendiri;
+- **tidak perlu mengubah kode situs ini** untuk tayang, cukup ditambahkan kartunya di [halaman Belajar](tutorials.qmd);
+- boleh dibuat dengan perangkat apa pun yang menghasilkan situs statis. Kami menyarankan [Quarto](https://quarto.org/), yang juga dipakai situs ini dan bisa langsung merender notebook Jupyter. [Templat tutorial](https://osgeo.id/tutorial-template/) kami adalah situs Quarto siap pakai yang bisa menjadi [titik awal Anda](#template).
+
+## Yang kami cari
+
+- **Perangkat geospasial sumber terbuka**: QGIS, GRASS, PostGIS, GDAL, GeoServer, dan sejenisnya, atau pustaka di sekitarnya.
+- **Berguna di Indonesia**: sebisa mungkin memakai data, lokasi, atau persoalan Indonesia.
+- **Dapat direproduksi**: pembaca bisa mengikutinya dari komputer yang masih bersih. Sebutkan versi yang Anda pakai dan asal setiap dataset.
+- **Lisensi terbuka**: misalnya CC BY 4.0 untuk teks dan MPL 2.0, MIT, atau GPL untuk kode. Cantumkan dalam berkas `LICENSE`. Templat dan situs ini memakai CC BY 4.0 dan MPL 2.0.
+- **Pengelola yang jelas**, yang menjawab issue atau menyerahkan tutorialnya kepada orang lain saat mundur.
+
+Bahasa Inggris, bahasa Indonesia, atau keduanya sama-sama diterima. Tutorial dalam satu bahasa saja tidak masalah; terjemahannya bisa menyusul.
+
+## Langkah-langkah
+
+1. **Ajukan idenya.** Kirim garis besar singkat (topik, perangkat, sasaran pembaca, bahasa) ke [milis](https://lists.osgeo.org/mailman/listinfo/indonesia), [grup Telegram](https://t.me/osgeoid), atau sebagai [issue di repositori situs ini](https://github.com/osgeoid/osgeoid.github.io/issues). Dengan begitu tidak ada dua orang yang menulis hal yang sama.
+2. **Dapatkan repositori.** Pemilik (owner) organisasi `osgeoid` membuatkan repositori dan memberi Anda akses tulis, atau Anda memindahkan (transfer) repositori milik Anda ke organisasi. Keduanya bisa dibuat dari [templat](#template). Nama repositori menjadi alamatnya, jadi pilihlah dengan cermat (lihat [Penamaan](#naming)).
+3. **Tulis dan terbitkan.** Jika memakai templat, ikuti [Mulai dari templat](#template). Jika memakai susunan sendiri, bangun situsnya lalu aktifkan GitHub Pages di pengaturan repositori (dari folder sebuah branch, misalnya `docs/`, atau lewat workflow GitHub Actions); untuk Quarto, isi `site-url: https://osgeo.id/<repo>/` di `_quarto.yml`.
+4. **Minta tinjauan.** Seorang anggota lain mencoba tutorialnya dari awal dan melaporkan bagian yang membuatnya tersendat. Perbaiki temuannya.
+5. **Tambahkan kartunya.** Buka pull request di [`osgeoid.github.io`](https://github.com/osgeoid/osgeoid.github.io) yang menambahkan entri ke `en/tutorials-list.yml` dan `id/tutorials-list.yml` (lihat [Kartu tutorial](#the-card)). GitHub memeriksa pull request tersebut, dan pemeriksaan gagal jika kedua daftar tidak cocok. Setelah maintainer melakukan merge, situs dibangun ulang dalam beberapa menit, lengkap dengan alamat pendek `osgeo.id/id/<repo>/` dan `osgeo.id/en/<repo>/` yang meneruskan ke tutorial. Tutorial mana yang tampil di beranda ditentukan oleh maintainer.
+
+Tutorial boleh didaftarkan sebelum selesai: kosongkan `path` dan isi `status`, maka kartunya tampil sebagai sedang disiapkan.
+
+## Mulai dari templat {#template}
+
+[Templat tutorial](https://osgeo.id/tutorial-template/) adalah situs tutorial dwibahasa yang sudah berfungsi, dengan gaya osgeo.id. Anda menulis bab sebagai notebook Jupyter atau halaman biasa; templat mengurus menu, pengalih bahasa EN/ID, pemeriksaan, dan penerbitannya. Pemakaiannya tidak wajib. Lihat [contoh yang sudah tayang](https://osgeo.id/tutorial-template/) dan [repositorinya](https://github.com/osgeoid/tutorial-template).
+
+Anda memerlukan Git, conda (atau mamba), dan [Quarto](https://quarto.org/docs/get-started/) 1.11 atau lebih baru.
+
+1. Di [halaman GitHub templat](https://github.com/osgeoid/tutorial-template), pilih **Use this template > Create a new repository**, lalu clone repositori baru Anda.
+2. Jalankan penyiapan sekali saja. Skrip ini menanyakan judul dalam kedua bahasa dan repositorinya, lalu menuliskannya di semua tempat yang memerlukannya. Jika Anda memulai di akun sendiri dan akan memindahkan repositorinya nanti, jawab dengan `osgeoid/<repo>` agar tautannya sesuai dengan alamat akhirnya.
+
+   ```bash
+   python tools/init_tutorial.py
+   ```
+
+   Tambahkan `--remove-examples` untuk menghapus dua bab contoh. Sebaiknya baca dulu bab kedua: [Writing a chapter](https://osgeo.id/tutorial-template/en/02-writing-a-chapter.html) (dalam bahasa Inggris) menjelaskan gaya penulisannya.
+3. Buat dan aktifkan environment, lalu tambahkan paket yang diperlukan bab-bab Anda ke `environment.yml`.
+
+   ```bash
+   conda env create -f environment.yml
+   conda activate tutorial
+   ```
+
+4. Mulai sebuah bab dan lihat pratinjau situsnya sambil menulis. Nomornya adalah urutan bab dalam tutorial: pakai `01` jika bab contoh sudah dihapus, atau `03` jika masih ada. Hapus `--lang id` dari perintah pertama untuk menulis dalam bahasa Inggris lebih dulu.
+
+   ```bash
+   python tools/new_chapter.py 01 data "Mengambil data" --lang id
+   python tools/site.py preview
+   ```
+
+5. Di **Settings > Pages** repositori, atur **Source** menjadi **GitHub Actions** sekali saja. Setelah itu, setiap push ke `main` memeriksa dan menerbitkan situsnya.
+
+[README templat](https://github.com/osgeoid/tutorial-template/blob/main/README.id.md) menjelaskan setiap bagiannya, dan [panduan kontribusinya](https://github.com/osgeoid/tutorial-template/blob/main/CONTRIBUTING.id.md) membahas cara menulis, menerjemahkan, dan memeriksa bab.
+
+## Penamaan {#naming}
+
+- Huruf kecil yang disambung tanda hubung, dalam bahasa tutorialnya: `qgis-dasar`, `pygrass-climate-analysis`.
+- Jangan memakai nama yang sudah dipakai di tingkat teratas osgeo.id: `en`, `id`, `assets`, `site_libs`, atau folder dan berkas lain di tingkat teratas [repositori situs](https://github.com/osgeoid/osgeoid.github.io). Tutorial disajikan di `osgeo.id/<repo>/`, sehingga keduanya akan berbagi alamat. Pemeriksaan pull request Anda akan gagal jika namanya bentrok. Dokumentasi GitHub tidak menjelaskan mana yang menang bila situs proyek dan folder situs organisasi memakai path yang sama, jadi hindari bentrokan itu.
+
+## Kartu tutorial {#the-card}
+
+Setiap entri di `en/tutorials-list.yml` (Inggris) dan `id/tutorials-list.yml` (bahasa Indonesia) menjadi satu kartu:
+
+```yaml
+- title: "Analisis kekeringan dan musim hujan dengan GRASS dan Python"
+  description: >
+    Satu atau dua kalimat: apa yang bisa dilakukan pembaca setelah selesai.
+  tools: [GRASS, Python, pygrass]     # tampil sebagai label
+  categories: [GRASS, Python]         # tampil di daftar kategori
+  level: Menengah                     # salah satu dari lima nilai di bawah
+  languages: "Inggris, Bahasa Indonesia"
+  time: "Sekitar 6 jam"
+  maintainer: "Nama Anda"
+  path: https://osgeo.id/repo-anda/id/  # kosongkan sampai terbit
+  repo: https://github.com/osgeoid/repo-anda
+  status: "Sedang disiapkan"          # opsional, tampil sebagai lencana
+  lang: id                            # id di id/tutorials-list.yml, en di en/
+```
+
+| Isian | Wajib | Catatan |
+|---|---|---|
+| `title` | ya | Judul tutorial. |
+| `description` | ya | Apa yang bisa dilakukan pembaca setelahnya. |
+| `tools` | ya | Perangkat lunak dan paket, ditulis seperti penulisan resmi proyeknya. |
+| `categories` | disarankan | Perangkat dan topik untuk daftar kategori di halaman Tutorial. Pakai kategori yang sudah ada jika cocok. |
+| `level` | ya | Salah satu dari Pemula, Pemula sampai Menengah, Menengah, Menengah sampai Mahir, atau Mahir (di daftar bahasa Inggris: Beginner, Beginner to Intermediate, Intermediate, Intermediate to Advanced, Advanced). Halaman Tutorial mengelompokkan kartu menurut tingkat awal pembaca: Pemula, Menengah, dan Mahir. Pemeriksaan pull request Anda gagal jika nilainya lain. |
+| `languages` | ya | Bahasa yang tersedia. |
+| `time` | disarankan | Perkiraan jujur untuk pertama kali mengerjakan. |
+| `maintainer` | ya | Siapa yang menjawab issue. |
+| `path` | saat tayang | Alamat halaman bahasa Indonesia tutorial, `https://osgeo.id/<repo>/id/` (`/en/` di daftar bahasa Inggris). Isi di kedua daftar sekaligus. |
+| `repo` | disarankan | Repositori kode sumber. |
+| `status` | opsional | Misalnya "Sedang disiapkan" atau "Sedang diperbarui". |
+| `lang` | ya | `id` atau `en`: menentukan bahasa label kartu. |
+
+## Isi repositori tutorial
+
+Daftar periksa singkat untuk repositorinya. [Templat](#template) sudah menyediakan README, lisensi (MPL 2.0 untuk kode, CC BY 4.0 untuk teks dan gambar), `environment.yml`, dan tautan kembali ke osgeo.id; catatan data dan versi paket perlu Anda isi sendiri.
+
+- `README.md`: apa yang diajarkan, untuk siapa, cara menjalankannya, dan siapa pengelolanya.
+- `LICENSE`: lisensi untuk teks dan kode.
+- Berkas lingkungan (`environment.yml`, `requirements.txt`, atau sejenisnya) lengkap dengan versinya.
+- Data: asal setiap dataset, lisensinya, dan cara mengunduhnya. Jangan meng-commit berkas data yang besar.
+- Tautan kembali ke [osgeo.id](https://osgeo.id/) agar pembaca bisa menemukan bagian lain komunitas ini.
+- Banner cookie bersama: muat `https://osgeo.id/assets/js/consent.js` di setiap halaman dan pasang tautan ke [halaman privasi](privacy.qmd) dan Pengaturan cookie (`<a href="#" class="consent-settings">`) di footer. Templat sudah melakukannya. Statistik pengunjung lalu dihitung, dengan persetujuan pengunjung, bersama bagian lain osgeo.id.
+- Tidak memuat apa pun dari host lain (font, skrip, peta, video) kecuali memang perlu. Jika perlu, sebutkan di pull request yang menambahkan kartunya, agar halaman privasi bisa mencantumkan host tersebut.
+
+Ada pertanyaan? Tanyakan di [milis](https://lists.osgeo.org/mailman/listinfo/indonesia) atau [grup Telegram](https://t.me/osgeoid).
+
+:::
+:::

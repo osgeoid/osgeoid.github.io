@@ -14,8 +14,9 @@
 // than showing a stale one.
 (function () {
   function run() {
+    // No early return when there are no items: the empty-state message
+    // below must still be shown on a page with no events listed.
     var items = document.querySelectorAll(".event-item[data-end], .event-item");
-    if (!items.length) return;
 
     // Local midnight today. Comparing date-only avoids an event vanishing
     // during the morning of the day it is actually happening.

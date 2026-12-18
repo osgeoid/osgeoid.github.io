@@ -5,8 +5,8 @@ _quarto.yml runs it as a pre-render step. It can also be run on its own:
     python tools/opendata.py           check, and warn about problems
     python tools/opendata.py --check   check, and exit 1 when something is wrong
 
-The Open data pages (en/learn/open-data.qmd, id/learn/open-data.qmd) list datasets from
-en/learn/open-data-list.yml and id/learn/open-data-list.yml, one entry per dataset in each, with the
+The Open data pages (en/open-data.qmd, id/open-data.qmd) list datasets from
+en/open-data-list.yml and id/open-data-list.yml, one entry per dataset in each, with the
 same `id` in both. It checks that:
 - every entry has the fields the list needs, and `id` is unique in its list;
 - `openness` is one of OPENNESS (assets/listing/dataset-list.ejs groups the rows by it);
@@ -57,7 +57,7 @@ def main() -> int:
 
     problems, seen = [], {}
     for lang in LANGS:
-        src = f"{lang}/learn/open-data-list.yml"
+        src = f"{lang}/open-data-list.yml"
         entries = yaml.safe_load((ROOT / src).read_text(encoding="utf-8")) or []
         seen[lang] = {}
         for e in entries:
@@ -89,7 +89,7 @@ def main() -> int:
 
     for a, b in (("en", "id"), ("id", "en")):
         for i in sorted(seen[a].keys() - seen[b].keys()):
-            problems.append(f"{i!r} is in {a}/learn/open-data-list.yml but not in {b}/learn/open-data-list.yml")
+            problems.append(f"{i!r} is in {a}/open-data-list.yml but not in {b}/open-data-list.yml")
     for i in sorted(seen["en"].keys() & seen["id"].keys()):
         en, id_ = seen["en"][i], seen["id"][i]
         for k in ("openness", "licence-url", "path", "checked"):   # `licence` may be translated

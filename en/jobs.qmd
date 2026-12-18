@@ -1,0 +1,21 @@
+---
+title: "GIS jobs"
+pagetitle: "GIS jobs"
+description: "Recent vacancies in GIS, remote sensing and related fields in Indonesia, from the GIS jobs Telegram channel, updated every day."
+---
+
+::: {.page-header}
+# GIS jobs
+Vacancies in GIS, remote sensing and related fields in Indonesia
+:::
+
+::: {.section-block}
+::: {.content-container}
+
+Vacancies in GIS, remote sensing and related fields in Indonesia are shared in a Telegram channel run by community member Benny Istanto. The latest are below, and the list is updated every day. To share a vacancy, [get in touch](contact.qmd).
+
+<!-- Written by tools/jobs.py from the channel; see README.md, "GIS jobs list". -->
+{{< include _jobs.md >}}
+
+:::
+:::

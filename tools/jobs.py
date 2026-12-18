@@ -16,7 +16,8 @@ A render never contacts Telegram: it reads the snapshot. The GitHub build
 (.github/workflows/publish.yml) runs --refresh before every render, so the live list is at most a
 day behind; the committed snapshot is what a local render, and a build whose refresh failed, use.
 
-It writes en/_jobs.md and id/_jobs.md, which the Community pages include. Do not edit them.
+It writes en/_jobs.md and id/_jobs.md, which the GIS jobs pages (jobs.qmd) include. Do not edit them.
+A first line written "Position, Company" shows as the position, with the company below it.
 Commit them, and the snapshot, with your change.
 
 Nothing loads from Telegram in the visitor's browser (no embeds, no images), so the list sets no
@@ -212,6 +213,20 @@ def label(p: dict, lang: str) -> str:
     return t["image"] if p.get("image") else t["file"] if p.get("file") else t["post"]
 
 
+def split_company(title: str) -> tuple:
+    """'Position, Company' -> ('Position', 'Company'), the way the channel writes first lines.
+
+    Splits at the last comma, so a position with a comma in it stays whole; a trailing 'Tbk'
+    (as in 'PT SMART, Tbk') stays with the company. A title with no comma has no company.
+    """
+    parts = [s.strip() for s in title.split(",")]
+    if len(parts) > 2 and re.fullmatch(r"Tbk\.?", parts[-1], re.I):
+        parts = parts[:-2] + [f"{parts[-2]}, {parts[-1]}"]
+    if len(parts) < 2 or not parts[-1] or not ", ".join(parts[:-1]):
+        return title, ""
+    return ", ".join(parts[:-1]), parts[-1]
+
+
 def fmt_number(n: int, lang: str) -> str:
     return f"{n:,}".replace(",", "." if lang == "id" else ",")
 
@@ -235,12 +250,16 @@ def jobs_html(snapshot: dict, lang: str, today: datetime.date) -> str:
             if p.get("link"):
                 links.append(f'<a href="{html.escape(p["link"])}" rel="nofollow noopener">'
                              f'{t["page"]} ({html.escape(domain(p["link"]))})</a>')
+            title, company = label(p, lang), ""
+            if p.get("line") and not URL_RE.match(p["line"]):
+                title, company = split_company(title)
             out += [
                 '  <li class="job-item">',
                 f'    <time class="job-date" datetime="{day.isoformat()}">'
                 f'<span class="day">{day.day}</span> <span class="month">{month}</span></time>',
                 '    <div class="job-info">',
-                f'      <p class="job-title">{html.escape(label(p, lang))}</p>',
+                f'      <p class="job-title">{html.escape(title)}</p>',
+                *([f'      <p class="job-company">{html.escape(company)}</p>'] if company else []),
                 f'      <p class="job-links">{" · ".join(links)}</p>',
                 '    </div>',
                 '  </li>',

@@ -8,7 +8,7 @@ It needs the network and takes a minute or two, so it is not part of the render.
 
 What it does:
 1. Takes the sites to check: the main site, tutorial-template, and every tutorial with a `path` in
-   en/learn/tutorials-list.yml.
+   en/tutorials-list.yml.
 2. For each site, reads its sitemap.xml and follows its links to other pages under the same address
    (pages outside Quarto's sitemap, such as a map page, are found this way).
 3. On each page, collects the hosts it loads from: <script src>, stylesheets and other <link> loads,
@@ -120,7 +120,7 @@ def host_of(url: str) -> str | None:
 
 def sites() -> list[str]:
     import yaml
-    cards = yaml.safe_load((ROOT / "en/learn/tutorials-list.yml").read_text(encoding="utf-8")) or []
+    cards = yaml.safe_load((ROOT / "en/tutorials-list.yml").read_text(encoding="utf-8")) or []
     repos = list(EXTRA_SITES)
     for c in cards:
         m = re.match(r"^https://osgeo\.id/([a-z0-9-]+)/en/$", c.get("path") or "")

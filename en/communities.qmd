@@ -1,0 +1,28 @@
+---
+title: "Related communities"
+pagetitle: "Related communities"
+description: "Other communities in Indonesia that work with open source geospatial software, with their links and member counts."
+listing:
+  id: communities
+  contents: related-communities.yml
+  template: ../assets/listing/community-list.ejs
+  # Keep the order of related-communities.yml.
+  sort: false
+---
+
+::: {.page-header}
+# Related communities
+Other communities in Indonesia that work with open source geospatial software
+:::
+
+::: {.section-block}
+::: {.content-container}
+
+Each of these communities has its own focus, shown under its name. Click a row for details. To suggest a community, [get in touch](contact.qmd).
+
+<!-- Rows from related-communities.yml (template assets/listing/community-list.ejs). -->
+::: {#communities}
+:::
+
+:::
+:::

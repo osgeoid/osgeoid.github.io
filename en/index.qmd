@@ -4,7 +4,7 @@ pagetitle: "OSGeo Indonesia: open source geospatial community"
 description: "The Indonesian community for open source geospatial software, open data and open education."
 listing:
   - id: home-tutorials
-    contents: learn/tutorials-list.yml
+    contents: tutorials-list.yml
     template: ../assets/listing/tutorial-card.ejs
     # The home page shows only these tutorials; the Learn page lists them all.
     include:
@@ -12,7 +12,7 @@ listing:
         - https://github.com/osgeoid/pygrass-climate-analysis
         - https://github.com/osgeoid/traveling-salesman-problem
   - id: home-news
-    contents: posts
+    contents: "blog/*/index.qmd"
     type: grid
     sort: "date desc"
     max-items: 3
@@ -34,7 +34,7 @@ Your open source geospatial compass in Indonesia
 
 A community of people across the archipelago who use, teach and build open source geospatial software: QGIS, GRASS, PostGIS, GDAL and more.
 
-[Start learning](learn/tutorials.qmd){.btn-hero}
+[Start learning](tutorials.qmd){.btn-hero}
 [Join the community](community.qmd){.btn-hero-outline}
 
 
@@ -64,7 +64,7 @@ OSGeo Indonesia brings the work of the [Open Source Geospatial Foundation](osgeo
 :::
 
 ### Learn together
-Tutorials and workshop material written by members, from first steps in QGIS to scripted analysis in GRASS and Python. [See the tutorials](learn/tutorials.qmd).
+Tutorials and workshop material written by members, from first steps in QGIS to scripted analysis in GRASS and Python. [See the tutorials](tutorials.qmd).
 :::
 
 ::: {.feature-card}
@@ -82,7 +82,7 @@ Workshops, meetups and conference reports, run by volunteers in cities across In
 :::
 
 ### Build in the open
-Everything we make is open: this site, the tutorials and the code. Anyone can suggest a change or [add a tutorial](learn/contribute.qmd).
+Everything we make is open: this site, the tutorials and the code. Anyone can suggest a change or [add a tutorial](contribute.qmd).
 :::
 
 :::
@@ -95,7 +95,7 @@ Everything we make is open: this site, the tutorials and the code. Anyone can su
 ::: {.content-container}
 
 <!-- Sources: 2007 and 2019 from osgeoid/README.md (organisation repository);
-     2026 from the post posts/2026-10-24-foss4g-2026-hiroshima.
+     2026 from the post blog/2026-10-24-foss4g-2026-hiroshima.
      The former stats block (34 provinces, 500+ members, 5+ workshops,
      3+ university partners) was taken out because no source was recorded;
      put numbers back only with a source. -->
@@ -138,7 +138,7 @@ Self-paced tutorials, each maintained by a community member in its own repositor
 :::
 
 ::: {.section-actions}
-[All tutorials](learn/tutorials.qmd){.btn-brand-outline}
+[All tutorials](tutorials.qmd){.btn-brand-outline}
 :::
 
 :::
@@ -182,7 +182,7 @@ From the blog
 :::
 
 ::: {.section-actions}
-[All posts](blog.qmd){.btn-brand-outline}
+[All posts](blog/index.qmd){.btn-brand-outline}
 :::
 
 :::
@@ -219,6 +219,6 @@ Members earn points for every tutorial, blog post, translation and code change.
 Developer, researcher, student, teacher or mapping enthusiast: there is a place for you in OSGeo Indonesia.
 
 [Join the community](community.qmd){.btn-hero}
-[Contact us](about/contact.qmd){.btn-hero-outline}
+[Contact us](contact.qmd){.btn-hero-outline}
 
 :::

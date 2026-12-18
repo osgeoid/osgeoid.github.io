@@ -23,7 +23,7 @@ OSGeo Indonesia adalah bagian dari komunitas dunia. Berikut gambaran singkat ten
 
 Open Source Geospatial Foundation (OSGeo) adalah organisasi nirlaba dengan misi mendorong pemakaian teknologi geospasial terbuka di seluruh dunia. OSGeo memberi dukungan keuangan, organisasi, dan hukum kepada proyek-proyeknya, melalui badan hukum di Amerika Serikat dan sebuah yayasan (*stichting*) di Belanda.
 
-OSGeo juga punya **chapter lokal**, tempat para anggota di satu negara, wilayah, atau bahasa saling terhubung. OSGeo Indonesia adalah komunitas untuk Indonesia; usulan untuk menjadi chapter resmi telah dibahas dengan anggota Board OSGeo di FOSS4G 2026 ([laporannya](posts/2026-10-24-foss4g-2026-hiroshima/index.qmd)).
+OSGeo juga punya **chapter lokal**, tempat para anggota di satu negara, wilayah, atau bahasa saling terhubung. OSGeo Indonesia adalah komunitas untuk Indonesia; usulan untuk menjadi chapter resmi telah dibahas dengan anggota Board OSGeo di FOSS4G 2026 ([laporannya](blog/2026-10-24-foss4g-2026-hiroshima/index.qmd)).
 
 [Tentang OSGeo di osgeo.org](https://www.osgeo.org/about/){.read-more} · [Chapter lokal](https://www.osgeo.org/local-chapters/)
 :::
@@ -33,7 +33,7 @@ OSGeo juga punya **chapter lokal**, tempat para anggota di satu negara, wilayah,
 
 OSGeo mengelompokkan perangkat lunaknya menjadi dua jenis. **OSGeo Project** sudah melewati proses pendampingan (inkubasi) OSGeo; proyek **OSGeo Community** bergabung dengan yayasan tanpa proses itu. Keduanya mencakup GIS desktop, basis data spasial, pemetaan web, dan pustaka yang mendasarinya, seperti QGIS, GRASS, PostGIS, GDAL, dan GeoServer.
 
-[Halaman perangkat lunak](learn/software.qmd) kami memperkenalkan perangkat yang diajarkan dalam tutorial dan lokakarya.
+[Halaman perangkat lunak](software.qmd) kami memperkenalkan perangkat yang diajarkan dalam tutorial dan lokakarya.
 
 [Semua proyek di osgeo.org](https://www.osgeo.org/projects/){.read-more}
 :::
@@ -49,7 +49,7 @@ OSGeoLive adalah distribusi *bootable* mandiri berisi perangkat lunak geospasial
 ::: {.osgeo-section}
 ## ![](../assets/symbols/foss4g.svg){alt=""} FOSS4G {#foss4g}
 
-FOSS4G (Free and Open Source Software for Geospatial) adalah konferensi global tahunan OSGeo, yang sejak 2004 diadakan di kota berbeda setiap tahun. Banyak wilayah dan negara juga menggelar acara FOSS4G yang lebih kecil. Anggota OSGeo Indonesia ikut serta di [FOSS4G 2026 di Hiroshima](posts/2026-10-24-foss4g-2026-hiroshima/index.qmd).
+FOSS4G (Free and Open Source Software for Geospatial) adalah konferensi global tahunan OSGeo, yang sejak 2004 diadakan di kota berbeda setiap tahun. Banyak wilayah dan negara juga menggelar acara FOSS4G yang lebih kecil. Anggota OSGeo Indonesia ikut serta di [FOSS4G 2026 di Hiroshima](blog/2026-10-24-foss4g-2026-hiroshima/index.qmd).
 
 [FOSS4G di osgeo.org](https://www.osgeo.org/initiatives/foss4g/){.read-more}
 :::

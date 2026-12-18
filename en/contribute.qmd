@@ -1,0 +1,132 @@
+---
+title: "Add a tutorial"
+pagetitle: "Add a tutorial"
+description: "How a member publishes a tutorial as its own repository under the osgeoid organisation, served at osgeo.id/<repo>/."
+---
+
+::: {.page-header}
+# Add a tutorial
+Publish your tutorial as its own site at `osgeo.id/<name>/`, keep it as your project, and have it listed here.
+:::
+
+::: {.section-block}
+::: {.content-container}
+
+## How it works
+
+Every tutorial lives in **its own repository** in the [`osgeoid` organisation on GitHub](https://github.com/osgeoid) and is published with GitHub Pages. Because the organisation site (this site, from the repository `osgeoid.github.io`) uses the custom domain `osgeo.id`, GitHub serves every other Pages site of the organisation under that domain: a repository called `qgis-dasar` appears at `https://osgeo.id/qgis-dasar/`. GitHub's documentation says the organisation site's custom domain "will be used for all project sites owned by the same account" ([About custom domains and GitHub Pages](https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site/about-custom-domains-and-github-pages)).
+
+So a tutorial:
+
+- has its **own maintainer(s)**, issues and release pace;
+- needs **no change to this site's code** to go live, only a card on the [Learn page](tutorials.qmd);
+- can use any tool that produces a static website. We recommend [Quarto](https://quarto.org/), which this site also uses and which renders Jupyter notebooks directly. Our [tutorial template](https://osgeo.id/tutorial-template/) is a ready-made Quarto site to [start from](#template).
+
+## What we look for
+
+- **Open source geospatial tools**: QGIS, GRASS, PostGIS, GDAL, GeoServer and the like, or the libraries around them.
+- **Useful in Indonesia**: Indonesian data, places or problems where possible.
+- **Reproducible**: a reader can follow it from a clean machine. Say which versions you used and where every dataset comes from.
+- **Open licence**: for example CC BY 4.0 for text and MPL 2.0, MIT or GPL for code. State it in a `LICENSE` file. The template and this site use CC BY 4.0 and MPL 2.0.
+- **A named maintainer** who answers issues, or hands the tutorial on when they step back.
+
+English, Bahasa Indonesia, or both are all welcome. A tutorial in one language is fine; a translation can come later.
+
+## Steps
+
+1. **Propose it.** Post a short outline (topic, tools, audience, language) on the [mailing list](https://lists.osgeo.org/mailman/listinfo/indonesia), in the [Telegram group](https://t.me/osgeoid), or as an [issue on this site's repository](https://github.com/osgeoid/osgeoid.github.io/issues). This avoids two people writing the same thing.
+2. **Get a repository.** An owner of the `osgeoid` organisation creates the repository and gives you write access, or you transfer an existing repository of yours into the organisation. Either way, it can be created from the [template](#template). The repository name becomes the address, so choose it with care (see [Naming](#naming)).
+3. **Write and publish.** With the template, follow [Start from the template](#template). With your own setup, build the site and turn on GitHub Pages in the repository settings (from a branch folder such as `docs/`, or with a GitHub Actions workflow); for Quarto, set `site-url: https://osgeo.id/<repo>/` in `_quarto.yml`.
+4. **Ask for a review.** Another member works through the tutorial from scratch and reports where they got stuck. Fix what they found.
+5. **Add the card.** Open a pull request on [`osgeoid.github.io`](https://github.com/osgeoid/osgeoid.github.io) that adds an entry to `en/tutorials-list.yml` and `id/tutorials-list.yml` (see [The card](#the-card)). GitHub checks the pull request, and the check fails if the two lists disagree. Once a maintainer merges it, the site is rebuilt within minutes, with the short addresses `osgeo.id/en/<repo>/` and `osgeo.id/id/<repo>/` that forward to the tutorial. Which tutorials appear on the home page is the maintainers' choice.
+
+A tutorial can be listed before it is finished: leave out `path` and set `status`, and the card shows it as in preparation.
+
+## Start from the template {#template}
+
+The [tutorial template](https://osgeo.id/tutorial-template/) is a working bilingual tutorial site in the style of osgeo.id. You write chapters as Jupyter notebooks or plain pages; it handles the menus, the EN/ID switch, the checks and the publishing. Using it is optional. See the [live example](https://osgeo.id/tutorial-template/) and the [repository](https://github.com/osgeoid/tutorial-template).
+
+You need Git, conda (or mamba), and [Quarto](https://quarto.org/docs/get-started/) 1.11 or later.
+
+1. On the [template's GitHub page](https://github.com/osgeoid/tutorial-template), choose **Use this template > Create a new repository**, then clone your new repository.
+2. Run the setup once. It asks for the title in both languages and the repository, and writes them everywhere they are needed. If you start in your own account and will transfer the repository later, answer `osgeoid/<repo>`, so the links match its final address.
+
+   ```bash
+   python tools/init_tutorial.py
+   ```
+
+   Add `--remove-examples` to delete the two example chapters. You may want to read the second one first: [Writing a chapter](https://osgeo.id/tutorial-template/en/02-writing-a-chapter.html) explains the house style.
+3. Create and activate the environment, then add the packages your chapters need to `environment.yml`.
+
+   ```bash
+   conda env create -f environment.yml
+   conda activate tutorial
+   ```
+
+4. Start a chapter and preview the site while you write. The number is the chapter's place in the tutorial: use `01` if you removed the example chapters, or `03` if you kept them. Add `--lang id` to the first command to write in Bahasa Indonesia first.
+
+   ```bash
+   python tools/new_chapter.py 01 data "Getting the data"
+   python tools/site.py preview
+   ```
+
+5. In the repository's **Settings > Pages**, set **Source** to **GitHub Actions** once. After that, every push to `main` checks and publishes the site.
+
+The template's [README](https://github.com/osgeoid/tutorial-template#readme) describes every part, and its [contributing guide](https://github.com/osgeoid/tutorial-template/blob/main/CONTRIBUTING.md) covers writing, translating and checking chapters.
+
+## Naming {#naming}
+
+- Lowercase words joined by hyphens, in the language of the tutorial: `qgis-dasar`, `pygrass-climate-analysis`.
+- Do not reuse a name already used at the top of osgeo.id: `en`, `id`, `assets`, `site_libs`, or any other folder or file at the top of the [site repository](https://github.com/osgeoid/osgeoid.github.io). The tutorial is served at `osgeo.id/<repo>/`, so the two would share an address. The check on your pull request fails if a name clashes. GitHub's documentation does not say which wins when a project site and a folder of the organisation site share a path, so avoid the clash.
+
+## The card {#the-card}
+
+Each entry in `en/tutorials-list.yml` (English) and `id/tutorials-list.yml` (Bahasa Indonesia) becomes one card:
+
+```yaml
+- title: "Drought and rainy-season analysis with GRASS and Python"
+  description: >
+    One or two sentences: what the reader will be able to do at the end.
+  tools: [GRASS, Python, pygrass]     # shown as tags
+  categories: [GRASS, Python]         # shown in the category list
+  level: Intermediate                 # one of the five values below
+  languages: "English, Bahasa Indonesia"
+  time: "About 6 hours"
+  maintainer: "Your Name"
+  path: https://osgeo.id/your-repo/en/  # leave out until it is published
+  repo: https://github.com/osgeoid/your-repo
+  status: "In preparation"            # optional, shown as a badge
+  lang: en                            # en in en/tutorials-list.yml, id in id/
+```
+
+| Field | Required | Notes |
+|---|---|---|
+| `title` | yes | Name of the tutorial. |
+| `description` | yes | What the reader will be able to do. |
+| `tools` | yes | Software and packages, written as their projects write them. |
+| `categories` | recommended | Tools and subjects for the category list on the Tutorials page. Reuse the ones already there where they fit. |
+| `level` | yes | One of Beginner, Beginner to Intermediate, Intermediate, Intermediate to Advanced or Advanced (in the Indonesian list: Pemula, Pemula sampai Menengah, Menengah, Menengah sampai Mahir, Mahir). The Tutorials page groups the cards by the level a reader can start at: Beginner, Intermediate and Advanced. The check on your pull request fails on any other value. |
+| `languages` | yes | Languages the tutorial is available in. |
+| `time` | recommended | Honest estimate for a first run through. |
+| `maintainer` | yes | Who answers issues. |
+| `path` | when live | Address of the tutorial's English pages, `https://osgeo.id/<repo>/en/` (`/id/` in the Indonesian list). Publish it in both lists at the same time. |
+| `repo` | recommended | Source repository. |
+| `status` | optional | For example "In preparation" or "Being updated". |
+| `lang` | yes | `en` or `id`: sets the card's labels. |
+
+## Inside the tutorial repository
+
+A short checklist for the repository itself. The [template](#template) starts you off with the README, the licences (MPL 2.0 for code, CC BY 4.0 for text and figures), an `environment.yml` and the link back to osgeo.id; the data notes and the package versions are yours to fill in.
+
+- `README.md`: what the tutorial teaches, who it is for, how to run it, who maintains it.
+- `LICENSE`: the licence for text and code.
+- An environment file (`environment.yml`, `requirements.txt` or similar) with versions.
+- Data: where each dataset comes from, under which licence, and how to download it. Do not commit large data files.
+- A link back to [osgeo.id](https://osgeo.id/) so readers can find the rest of the community.
+- The shared cookie banner: load `https://osgeo.id/assets/js/consent.js` on every page and put links to the [privacy page](privacy.qmd) and to Cookie settings (`<a href="#" class="consent-settings">`) in the footer. The template already does this. Visitor statistics are then counted, with the visitor's consent, together with the rest of osgeo.id.
+- Nothing loaded from other hosts (fonts, scripts, maps, videos) unless it is needed. If it is, say so in the pull request that adds the card, so the privacy page can name the host.
+
+Questions? Ask on the [mailing list](https://lists.osgeo.org/mailman/listinfo/indonesia) or in the [Telegram group](https://t.me/osgeoid).
+
+:::
+:::

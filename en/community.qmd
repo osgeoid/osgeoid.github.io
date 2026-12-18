@@ -1,15 +1,6 @@
 ---
 title: "Community"
 pagetitle: "Community"
-# Old address before English moved to en/ (2026-11); keeps shared links working.
-aliases:
-  - ../community.html
-listing:
-  id: communities
-  contents: related-communities.yml
-  template: ../assets/listing/community-list.ejs
-  # Keep the order of related-communities.yml.
-  sort: false
 ---
 
 ::: {.page-header}
@@ -95,36 +86,28 @@ Everything the chapter runs on is open and public - pick whichever suits you:
 | **Wiki** | Chapter status, activities, and history | [wiki.osgeo.org/wiki/Indonesia](https://wiki.osgeo.org/wiki/Indonesia) |
 | **GitHub** | Code, data, and this website | [github.com/osgeoid](https://github.com/osgeoid) |
 | **Twitter/X** | News and event announcements | [@osgeoid](https://twitter.com/osgeoid) |
-| **GIS jobs** | Vacancies in GIS and remote sensing | [t.me/gis_id_jobs](https://t.me/gis_id_jobs) |
+| **GIS jobs** | Vacancies in GIS and remote sensing ([latest](jobs.qmd)) | [t.me/gis_id_jobs](https://t.me/gis_id_jobs) |
 
 The mailing list is hosted on OSGeo's own infrastructure and is the channel of record for
 chapter business. New members are encouraged to subscribe there first.
 
-## GIS jobs
+## Jobs and related communities
 
-Vacancies in GIS, remote sensing and related fields in Indonesia are shared in a Telegram channel run by community member Benny Istanto. The latest are below, and the list is updated every day.
-
-<!-- Written by tools/jobs.py from the channel; see README.md, "GIS jobs list". -->
-{{< include _jobs.md >}}
-
-## Related communities
-
-Other communities in Indonesia that work with open source geospatial software. Click a row for details. To suggest one, [get in touch](about/contact.qmd).
-
-<!-- Rows from related-communities.yml (template assets/listing/community-list.ejs). -->
-::: {#communities}
-:::
+- [GIS jobs](jobs.qmd): recent vacancies in GIS and remote sensing in Indonesia, updated every day.
+- [Related communities](communities.qmd): QGIS Indonesia, OpenStreetMap Indonesia, PostGIS Indonesia and others.
 
 ## Where we meet
 
-So far, OSGeo Indonesia events have been held in Jakarta (the 2019 meetup) and Semarang (the 2026 Mergin Maps workshop), and online (the 2021 QGIS ID Virtual Meetup). The mailing list and Telegram group are open to anyone, wherever they are. If you would like an event in your city or institution, [get in touch](about/contact.qmd).
+So far, OSGeo Indonesia events have been held in Jakarta (the 2019 meetup) and Semarang (the 2023 guest lecture and FOSS4G meetup at Universitas Diponegoro, and the 2026 Mergin Maps workshop), and online (the 2021 QGIS ID Virtual Meetup). The mailing list and Telegram group are open to anyone, wherever they are. If you would like an event in your city or institution, [get in touch](contact.qmd).
 
 ## Universities
 
 Academic partners advancing open source geospatial education and research across Indonesia:
 
-- **Department of Geodetic Engineering, Universitas Diponegoro**: Semarang
+- **Department of Geodetic Engineering, Universitas Diponegoro**: Semarang\
   Contact person: Dr. Firman Hadi, S.Si., M.T.
+- **Department of Geodetic Engineering, Universitas Gadjah Mada**: Yogyakarta\
+  Contact person: Dr. Dany Laksono
 
 ## OSGeo initiatives
 

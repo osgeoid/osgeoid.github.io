@@ -1,12 +1,6 @@
 ---
 title: "Komunitas"
 pagetitle: "Komunitas"
-listing:
-  id: communities
-  contents: related-communities.yml
-  template: ../assets/listing/community-list.ejs
-  # Urutan mengikuti related-communities.yml.
-  sort: false
 ---
 
 ::: {.page-header}
@@ -92,36 +86,28 @@ Semua kanal yang digunakan komunitas ini bersifat terbuka dan publik - pilih yan
 | **Wiki** | Status chapter, kegiatan, dan riwayat | [wiki.osgeo.org/wiki/Indonesia](https://wiki.osgeo.org/wiki/Indonesia) |
 | **GitHub** | Kode, data, dan situs web ini | [github.com/osgeoid](https://github.com/osgeoid) |
 | **Twitter/X** | Berita dan pengumuman acara | [@osgeoid](https://twitter.com/osgeoid) |
-| **Lowongan GIS** | Lowongan kerja GIS dan penginderaan jauh | [t.me/gis_id_jobs](https://t.me/gis_id_jobs) |
+| **Lowongan GIS** | Lowongan kerja GIS dan penginderaan jauh ([terbaru](jobs.qmd)) | [t.me/gis_id_jobs](https://t.me/gis_id_jobs) |
 
 Milis dikelola di infrastruktur milik OSGeo dan menjadi kanal resmi untuk urusan komunitas.
 Anggota baru disarankan berlangganan di sana terlebih dahulu.
 
-## Lowongan GIS
+## Lowongan dan komunitas terkait
 
-Lowongan kerja di bidang GIS, penginderaan jauh, dan bidang terkait di Indonesia dibagikan di kanal Telegram yang dikelola anggota komunitas, Benny Istanto. Lowongan terbaru ada di bawah ini, dan daftarnya diperbarui setiap hari.
-
-<!-- Ditulis oleh tools/jobs.py dari kanal; lihat README.md, "GIS jobs list". -->
-{{< include _jobs.md >}}
-
-## Komunitas terkait
-
-Komunitas lain di Indonesia yang bekerja dengan perangkat lunak geospasial sumber terbuka. Klik sebuah baris untuk melihat rinciannya. Untuk mengusulkan komunitas lain, [hubungi kami](about/contact.qmd).
-
-<!-- Baris dari related-communities.yml (templat assets/listing/community-list.ejs). -->
-::: {#communities}
-:::
+- [Lowongan GIS](jobs.qmd): lowongan terbaru di bidang GIS dan penginderaan jauh di Indonesia, diperbarui setiap hari.
+- [Komunitas terkait](communities.qmd): QGIS Indonesia, OpenStreetMap Indonesia, PostGIS Indonesia, dan lainnya.
 
 ## Tempat kami berkumpul
 
-Sejauh ini, kegiatan OSGeo Indonesia diadakan di Jakarta (meetup 2019), Semarang (lokakarya Mergin Maps 2026), dan secara daring (QGIS ID Virtual Meetup 2021). Milis dan grup Telegram terbuka bagi siapa saja, di mana pun berada. Jika Anda ingin ada kegiatan di kota atau institusi Anda, [hubungi kami](about/contact.qmd).
+Sejauh ini, kegiatan OSGeo Indonesia diadakan di Jakarta (meetup 2019), Semarang (kuliah tamu dan FOSS4G Meetup 2023 di Universitas Diponegoro, serta lokakarya Mergin Maps 2026), dan secara daring (QGIS ID Virtual Meetup 2021). Milis dan grup Telegram terbuka bagi siapa saja, di mana pun berada. Jika Anda ingin ada kegiatan di kota atau institusi Anda, [hubungi kami](contact.qmd).
 
 ## Universitas
 
 Mitra akademik yang memajukan pendidikan dan penelitian geospasial sumber terbuka di seluruh Indonesia:
 
-- **Departemen Teknik Geodesi, Universitas Diponegoro**: Semarang
+- **Departemen Teknik Geodesi, Universitas Diponegoro**: Semarang\
   Narahubung: Dr. Firman Hadi, S.Si., M.T.
+- **Departemen Teknik Geodesi, Universitas Gadjah Mada**: Yogyakarta\
+  Narahubung: Dr. Dany Laksono
 
 ## Inisiatif OSGeo
 

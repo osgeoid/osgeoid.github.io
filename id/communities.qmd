@@ -1,0 +1,28 @@
+---
+title: "Komunitas terkait"
+pagetitle: "Komunitas terkait"
+description: "Komunitas lain di Indonesia yang bekerja dengan perangkat lunak geospasial sumber terbuka, beserta tautan dan jumlah anggotanya."
+listing:
+  id: communities
+  contents: related-communities.yml
+  template: ../assets/listing/community-list.ejs
+  # Urutan mengikuti related-communities.yml.
+  sort: false
+---
+
+::: {.page-header}
+# Komunitas terkait
+Komunitas lain di Indonesia yang bekerja dengan perangkat lunak geospasial sumber terbuka
+:::
+
+::: {.section-block}
+::: {.content-container}
+
+Setiap komunitas ini punya fokusnya sendiri, yang tertulis di bawah namanya. Klik sebuah baris untuk melihat rinciannya. Untuk mengusulkan komunitas lain, [hubungi kami](contact.qmd).
+
+<!-- Baris dari related-communities.yml (templat assets/listing/community-list.ejs). -->
+::: {#communities}
+:::
+
+:::
+:::

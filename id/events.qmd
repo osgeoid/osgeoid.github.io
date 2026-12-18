@@ -19,80 +19,61 @@ Lokakarya, pertemuan, dan konferensi di seluruh Indonesia
   dan diurutkan dari yang paling dekat, dihitung di peramban pembaca
   (lihat assets/html/events-filter.html).
 
+  Proses ini berjalan di peramban karena situs hanya dibangun ulang sekali
+  sehari, sehingga keputusan saat render akan membuat acara tetap tampil
+  hingga sehari setelah selesai.
+
   Untuk acara satu hari, data-end adalah hari itu sendiri. Untuk acara beberapa
   hari, gunakan hari terakhir agar tetap tampil selama masih berlangsung. Acara
   tanpa data-end akan selalu ditampilkan.
 
-  Untuk menambah acara, salin salah satu blok. Tidak perlu menghapus apa pun
-  saat acara lewat; pindahkan ke Kegiatan Sebelumnya kapan pun sempat.
+  Untuk menambah acara, salin blok ini ke atas pesan no-upcoming-events dan
+  hapus spasi di awal baris:
+
+  ::: {.event-item data-end="2027-01-30"}
+  ::: {.event-date}
+  [JAN]{.month}
+  [30]{.day}
+  :::
+  ::: {.event-info}
+  #### Judul acara, ditautkan ke pos pengumumannya jika ada
+  **Lokasi:** Kota, Indonesia
+  **Tanggal:** Sabtu, 30 Januari 2027
+
+  Satu atau dua kalimat tentang acara ini dan untuk siapa.
+  :::
+  :::
+
+  Tidak perlu menghapus apa pun saat acara lewat; pindahkan ke Kegiatan
+  Sebelumnya, dan masukkan ke laporan tahunan, kapan pun sempat. Cantumkan
+  hanya acara yang sudah pasti, dan hapus acara yang dibatalkan.
 -->
-
-::: {.event-item data-end="2026-10-27"}
-::: {.event-date}
-[OKT]{.month}
-[27]{.day}
-:::
-::: {.event-info}
-#### [Workshop: Mergin Maps oleh OSGeo.ID](posts/2026-10-24-workshop-mergin-maps/index.qmd)
-**Lokasi:** Semarang, Indonesia
-**Tanggal:** Selasa, 27 Oktober 2026, pukul 13.00 WIB – selesai
-
-Pemetaan lapangan kolaboratif dengan Mergin Maps dan QGIS. Bagian dari
-FIT ISI & GEODETA 2026 - gratis untuk peserta.
-:::
-:::
-
-::: {.event-item data-end="2026-11-21"}
-::: {.event-date}
-[NOV]{.month}
-[21]{.day}
-:::
-::: {.event-info}
-#### Lokakarya QGIS - Semarang
-**Lokasi:** Semarang, Indonesia
-**Tanggal:** Sabtu, 21 November 2026
-
-Lokakarya QGIS praktik langsung yang diselenggarakan pada pekan PostGIS Day,
-bersamaan dengan perayaan [GIS Day](https://www.gisday.com/) (18 November) dan
-[PostGIS Day](https://postgisday.org/) (19 November) global. Cocok untuk pemula
-maupun siapa pun yang ingin beralih dari GIS berbayar ke sumber terbuka.
-
-Informasi pendaftaran akan diumumkan melalui
-[milis](https://lists.osgeo.org/mailman/listinfo/indonesia) dan
-[grup Telegram](https://t.me/osgeoid) kami.
-:::
-:::
 
 ::: {#no-upcoming-events .no-events style="display: none;"}
 Belum ada acara yang dijadwalkan saat ini. Lokakarya dan pertemuan baru
 diumumkan melalui [milis](https://lists.osgeo.org/mailman/listinfo/indonesia)
 dan [grup Telegram](https://t.me/osgeoid) kami - dan jika Anda ingin menjadi
-tuan rumah, [hubungi kami](about/contact.qmd).
+tuan rumah, [hubungi kami](contact.qmd).
 :::
 
 ## Kegiatan Sebelumnya
 
 ### 2026
 
-- **[FOSS4G Hiroshima 2026](posts/2026-10-24-foss4g-2026-hiroshima/index.qmd)**: Hiroshima, Jepang, 30 Agustus – 3 September (delegasi OSGeo Indonesia)
-- **Mapathon OpenStreetMap**: Daring / Berbagai Lokasi, 25 Agustus
-- **FOSS4G Asia 2026**: Juni
-- **Pertemuan OSGeo Indonesia**: Bandung, Mei
-- **Lokakarya QGIS**: Jakarta, April
+- **[Workshop: Mergin Maps oleh OSGeo.ID](blog/2026-10-24-workshop-mergin-maps/index.qmd)**: Semarang, 27 Oktober, bagian dari FIT ISI & GEODETA 2026
+- **[FOSS4G Hiroshima 2026](blog/2026-10-24-foss4g-2026-hiroshima/index.qmd)**: Hiroshima, Jepang, 30 Agustus - 3 September (delegasi OSGeo Indonesia)
 
-### 2025
+### 2023
 
-- **FOSS4G 2025**: Auckland, Selandia Baru (delegasi OSGeo Indonesia)
-- **Seri Lokakarya QGIS**: Jakarta, Bandung, Surabaya
-- **Pertemuan Tahunan OSGeo Indonesia**: Yogyakarta
-- **Mapathon OpenStreetMap Kemanusiaan**: Daring, partisipasi nasional
+- **Kuliah Tamu dan FOSS4G Meetup**: Universitas Diponegoro, Semarang, 4 September 2023
 
-### 2024
+### 2021
 
-- **FOSS4G Asia 2024**: Partisipasi komunitas
-- **Lokakarya Pelatihan GeoNode**: Jakarta
-- **Hari Data Terbuka Indonesia**: Berbagai kota
-- **Perayaan Hari GIS Universitas**: Universitas mitra di seluruh Indonesia
+- **QGIS ID Virtual Meetup**: Daring, 20 Maret 2021
+
+### 2020
+
+- **QGIS ID Meetup**: 29 Februari 2020
 
 ### 2019
 
@@ -107,7 +88,7 @@ Tertarik menyelenggarakan acara OSGeo Indonesia di kota atau institusi Anda? Kam
 - Promosi melalui kanal komunitas kami
 - Branding dan dukungan OSGeo
 
-[Hubungi kami](about/contact.qmd) untuk mendiskusikan penyelenggaraan acara.
+[Hubungi kami](contact.qmd) untuk mendiskusikan penyelenggaraan acara.
 
 :::
 :::

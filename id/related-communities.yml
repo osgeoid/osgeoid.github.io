@@ -1,4 +1,4 @@
-# Komunitas terkait di halaman Komunitas (id/community.qmd), tampil sebagai baris yang terbuka saat diklik.
+# Halaman Komunitas terkait (id/communities.qmd), tampil sebagai baris yang terbuka saat diklik.
 # Daftar berbahasa Inggris ada di en/related-communities.yml: tambahkan setiap komunitas ke keduanya,
 # dengan `id` yang sama.
 #
@@ -45,4 +45,21 @@
   members: 674
   members-where: "Grup Telegram"
   members-checked: 2026-12-17
+  lang: id
+
+- id: postgis-id
+  title: "PostGIS Indonesia (PostGIS ID)"
+  initials: "PGID"
+  logo: postgis-id.png
+  focus: "Pengguna PostGIS"
+  coverage: "Indonesia"
+  description: >
+    Kelompok pengguna PostGIS di Indonesia, untuk bertanya dan berdiskusi tentang PostGIS, ekstensi
+    spasial untuk basis data PostgreSQL.
+  links:
+    - name: "Grup Telegram"
+      url: https://t.me/postgisid
+  members: 173
+  members-where: "Grup Telegram"
+  members-checked: 2026-12-18
   lang: id

@@ -8,9 +8,9 @@
     <div class="lb-who">
       <a class="lb-name" href="https://github.com/bennyistanto">Benny Istanto</a>
       <ul class="lb-badges"><li class="lb-badge"><i class="bi bi-mortarboard" aria-hidden="true"></i> Penulis tutorial</li><li class="lb-badge"><i class="bi bi-code-slash" aria-hidden="true"></i> Kontributor kode</li></ul>
-      <p class="lb-detail">8 tutorial · 1 pull request · 64 commit</p>
+      <p class="lb-detail">9 tutorial · 1 pull request · 64 commit</p>
     </div>
-    <span class="lb-points"><strong>146</strong> poin</span>
+    <span class="lb-points"><strong>156</strong> poin</span>
   </li>
   <li class="lb-row lb-rank-2">
     <span class="lb-rank"><span class="visually-hidden">Peringkat 2</span><span aria-hidden="true">2</span></span>
@@ -40,8 +40,8 @@
 
 | Kontribusi | Poin | Dihitung dari |
 |---|---:|---|
-| Satu tutorial di [halaman Belajar](learn/tutorials.qmd) | 10 | `maintainer` pada kartunya |
-| Satu tulisan [blog](blog.qmd) | 5 | nama penulis pada tulisan |
+| Satu tutorial di [halaman Belajar](tutorials.qmd) | 10 | `maintainer` pada kartunya |
+| Satu tulisan [blog](blog/index.qmd) | 5 | nama penulis pada tulisan |
 | Satu tulisan yang terbit dalam dua bahasa | 3 | `translator`-nya, atau penulis yang tercantum di kedua versi |
 | Satu pull request yang digabung | 2 | repositori mana pun di [github.com/osgeoid](https://github.com/osgeoid) |
 | Satu commit | 1 | repositori yang sama, sejak 1 September 2026 |

@@ -9,10 +9,10 @@ For each page this filter works out its counterpart in the other language:
      project root), that file is the counterpart. It must exist and must point
      back with its own `translation:` key, or the render stops with an error.
      Posts need this, because each language uses its own slug.
-  2. Otherwise the mirrored path is tried: en/about/osgeoid.qmd <-> id/about/osgeoid.qmd.
+  2. Otherwise the mirrored path is tried: en/about.qmd <-> id/about.qmd.
   3. If neither exists, the page has no counterpart. The language toggle then
-     goes to the other language's section index (posts -> blog, learn/x ->
-     learn/tutorials) or, failing that, its home page.
+     goes to the other language's section index (a post -> blog) or, failing
+     that, its home page.
 
 The result is written into the page head:
 
@@ -64,10 +64,9 @@ local function declared_translation(path)
 end
 
 -- Section indexes used as the fallback target when a page has no counterpart.
+-- Pages sit directly in en/ and id/; only the blog is a folder (blog/index.qmd lists blog/<post>/).
 local section_index = {
-  posts = "blog.qmd",
-  learn = "learn/tutorials.qmd",
-  about = "about/osgeoid.qmd",
+  blog = "blog/index.qmd",
 }
 
 function Meta(meta)

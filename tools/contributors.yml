@@ -10,7 +10,7 @@ since: 2026-09-01
 # Points for each kind of contribution. The table on the Contributors page is written
 # from these numbers.
 points:
-  tutorial: 10       # a published card in learn/tutorials-list.yml, to its `maintainer`
+  tutorial: 10       # a published card in tutorials-list.yml, to its `maintainer`
   post: 5            # a blog post, to each name in its `author` (both languages count once)
   translation: 3     # a post in both languages, to its `translator`, or to its authors
   pull_request: 2    # a merged pull request in any repository of the organisation

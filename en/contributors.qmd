@@ -24,7 +24,7 @@ Everything on this site is made by volunteers. This board is our way of saying t
 
 - **Write a post.** News, an event report, a tip or a map you are proud of: see [how to contribute](https://github.com/osgeoid/osgeoid.github.io/blob/master/CONTRIBUTING.md). You do not need git; send it to the [mailing list](https://lists.osgeo.org/mailman/listinfo/indonesia) or the [Telegram group](https://t.me/osgeoid) and your byline still earns the points.
 - **Translate a post** into the other language.
-- **Publish a tutorial.** See [Add a tutorial](learn/contribute.qmd).
+- **Publish a tutorial.** See [Add a tutorial](contribute.qmd).
 - **Fix or improve something.** Every page has an *Edit this page* link, and every tutorial has its own repository under [github.com/osgeoid](https://github.com/osgeoid).
 
 Points are a thank-you, not a measure of anyone's worth: answering questions, teaching a workshop and mapping are not counted here and matter just as much. If you would rather not be listed, or something is credited to the wrong name, tell us on [Telegram](https://t.me/osgeoid) or [open an issue](https://github.com/osgeoid/osgeoid.github.io/issues).

@@ -1,0 +1,164 @@
+# Tutorial cards for the Learn hub (en/tutorials.qmd) and the home page.
+# The home page shows only the tutorials named under `include` in en/index.qmd.
+# One entry per tutorial. The Indonesian list is id/tutorials-list.yml:
+# add every tutorial to both, with text in that language.
+# Field reference: en/contribute.qmd, "The card". tools/tutorials.py checks both lists.
+
+- title: "Drought and rainy-season analysis with GRASS and Python"
+  description: >
+    End-to-end climate analysis in GRASS driven from Python with pygrass:
+    reference evapotranspiration (ASCE) from AgERA5, checked against
+    AgERA5's own FAO-56 ET0, then the Evaporative Demand Drought Index (EDDI)
+    and the start of the rainy season by BMKG's rule.
+  tools: [GRASS, Python, pygrass, Jupyter]
+  categories: [GRASS, Python, Climate]
+  level: Intermediate
+  languages: "English, Bahasa Indonesia"
+  # time: left out until the maintainer gives an estimate for a first run.
+  maintainer: "Benny Istanto"
+  path: https://osgeo.id/pygrass-climate-analysis/en/
+  repo: https://github.com/osgeoid/pygrass-climate-analysis
+  status: "Published"
+  lang: en
+
+- title: "Crop index insurance with PostGIS"
+  description: >
+    An index insurance contract for rice in Java, built step by step in
+    PostgreSQL and PostGIS from Python: daily rainfall rasters and paddy fields
+    in one database, a drought index per kabupaten/kota, trigger, exit and
+    payout, a back-test since 1981, basis risk against reported crop damage,
+    and payouts served as a web map.
+  tools: [PostGIS, PostgreSQL, Python, SQL, Jupyter]
+  categories: [PostGIS, Python, Climate, Agriculture]
+  level: Intermediate
+  languages: "English, Bahasa Indonesia"
+  # time: left out until the maintainer gives an estimate for a first run.
+  maintainer: "Benny Istanto"
+  path: https://osgeo.id/postgis-crop-insurance/en/
+  repo: https://github.com/osgeoid/postgis-crop-insurance
+  status: "Published"
+  lang: en
+
+- title: "Traveling Salesman Problem"
+  description: >
+    Find the best loop through fifteen cafes in Bandung with one SQL query,
+    solve it again on real streets with pgRouting and GRASS, and measure how
+    good each answer is. The last chapter plans a working day for a technician
+    who visits twenty puskesmas (community health centres).
+  tools: [PostGIS, pgRouting, GRASS, Python, SQL, Jupyter]
+  categories: [PostGIS, GRASS, Python, Routing]
+  level: Intermediate
+  languages: "English, Bahasa Indonesia"
+  # time: left out until the maintainer gives an estimate for a first run.
+  maintainer: "Benny Istanto"
+  path: https://osgeo.id/traveling-salesman-problem/en/
+  repo: https://github.com/osgeoid/traveling-salesman-problem
+  status: "Published"
+  lang: en
+
+- title: "One Line, One Map"
+  description: >
+    Make maps with GDAL and OGR from the command line, with one line where GDAL
+    allows it: storm tracks, the relief of Java drawn with lines, the night sky,
+    walking times to safety in a tsunami, and a complete map sheet for printing.
+    It starts with one command and one file, and has 166 everyday cases for
+    raster and vector data.
+  tools: [GDAL, OGR, PROJ, SpatiaLite, SQL, Jupyter]
+  categories: [GDAL, SQL, Cartography]
+  level: Beginner to Intermediate
+  languages: "English, Bahasa Indonesia"
+  # time: left out until the maintainer gives an estimate for a first run.
+  maintainer: "Benny Istanto"
+  path: https://osgeo.id/gdal-oneliners/en/
+  repo: https://github.com/osgeoid/gdal-oneliners
+  status: "Published"
+  lang: en
+
+- title: "Ship detection with Sentinel-1"
+  description: >
+    Find ships in Sentinel-1 radar images of the Strait of Malacca with GDAL
+    and Python, test machine learning against a simple threshold, measure how
+    good the points are, run the same steps every day on GitHub Actions, and
+    publish the result as a web map.
+  tools: [GDAL, Python, NumPy, SciPy, scikit-learn, MapLibre, GitHub Actions, Jupyter]
+  categories: [GDAL, Python, Remote sensing, Machine learning]
+  level: Intermediate
+  languages: "English, Bahasa Indonesia"
+  # time: left out until the maintainer gives an estimate for a first run.
+  maintainer: "Benny Istanto"
+  path: https://osgeo.id/sentinel1-ship-detection/en/
+  repo: https://github.com/osgeoid/sentinel1-ship-detection
+  status: "Published"
+  lang: en
+
+- title: "Open Elevation Data: River and Landform Mapping"
+  description: >
+    Find old river channels in Indonesia with open elevation data, mostly in
+    QGIS: follow the Taritatu in Papua and the Bengawan Solo from a height file
+    to a map of where the river ran before, check the heights against ICESat-2,
+    use the same data for a dry valley, two volcanoes and the bottom of the
+    Java Sea, and finish with one printed infographic page.
+  tools: [QGIS, GRASS, GDAL, Python, Inkscape, Jupyter]
+  categories: [QGIS, GRASS, Python, Elevation, Cartography]
+  level: Beginner to Intermediate
+  languages: "English, Bahasa Indonesia"
+  time: "About 11 hours"   # sum of the 15 chapters' own estimates (650 minutes)
+  maintainer: "Benny Istanto"
+  path: https://osgeo.id/open-elevation/en/
+  repo: https://github.com/osgeoid/open-elevation
+  status: "Published"
+  lang: en
+
+- title: "QGIS Basics: Mapping a Kabupaten"
+  description: >
+    A first course in GIS with QGIS, with the mouse and without programming:
+    install QGIS, find data for Indonesia, put coordinates in order, join BPS
+    tables, style and label maps, place a map of 1944, digitize, analyse
+    vectors and terrain, and print an atlas of Kabupaten Sleman with one page
+    for each of its 17 kecamatan.
+  tools: [QGIS, GDAL]
+  categories: [QGIS, Cartography]
+  level: Beginner
+  languages: "English, Bahasa Indonesia"
+  time: "About 12 hours"   # sum of the 15 chapters' own estimates (735 minutes), plus the download in Chapter 1
+  maintainer: "Benny Istanto"
+  path: https://osgeo.id/basic-atlas/en/
+  repo: https://github.com/osgeoid/basic-atlas
+  status: "Published"
+  lang: en
+
+- title: "Expressions in QGIS: Earthquakes in Indonesia"
+  description: >
+    The expression language of QGIS from start to finish, on one dataset: the
+    USGS catalogue of earthquakes around Indonesia since 1900. Filters, dates
+    and time zones, data-defined styles, labels, geometry generators,
+    aggregates, variables, forms and the print layout, ending with an
+    earthquake explorer and a function of your own in Python.
+  tools: [QGIS, Python]
+  categories: [QGIS, Cartography, Earthquakes]
+  level: Beginner to Intermediate
+  languages: "English, Bahasa Indonesia"
+  time: "About 13 hours"   # sum of the 15 chapters' own estimates (770 minutes)
+  maintainer: "Benny Istanto"
+  path: https://osgeo.id/earthquake-expressions/en/
+  repo: https://github.com/osgeoid/earthquake-expressions
+  status: "Published"
+  lang: en
+
+- title: "QGIS Intermediate: Health Accessibility"
+  description: >
+    An intermediate QGIS course on one real question: how long it takes to
+    reach a puskesmas or a hospital from every village of Sumba, in the dry
+    and the rainy season. Roads, walking off road, rivers and population; who
+    is out of reach and how sure we are; a model that finds where one more
+    puskesmas helps most and which loss hurts most; maps and an atlas.
+  tools: [QGIS, GRASS, GDAL]
+  categories: [QGIS, GRASS, Routing, Health]
+  level: Intermediate
+  languages: "English, Bahasa Indonesia"
+  time: "About 22 hours"   # sum of the 16 chapters' own estimates (1,300 minutes)
+  maintainer: "Benny Istanto"
+  path: https://osgeo.id/health-accessibility/en/
+  repo: https://github.com/osgeoid/health-accessibility
+  status: "Published"
+  lang: en

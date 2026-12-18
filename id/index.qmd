@@ -4,7 +4,7 @@ pagetitle: "OSGeo Indonesia: komunitas geospasial sumber terbuka"
 description: "Komunitas Indonesia untuk perangkat lunak geospasial sumber terbuka, data terbuka, dan pendidikan terbuka."
 listing:
   - id: home-tutorials
-    contents: learn/tutorials-list.yml
+    contents: tutorials-list.yml
     template: ../assets/listing/tutorial-card.ejs
     # Beranda hanya menampilkan tutorial ini; halaman Belajar memuat semuanya.
     include:
@@ -12,7 +12,7 @@ listing:
         - https://github.com/osgeoid/pygrass-climate-analysis
         - https://github.com/osgeoid/traveling-salesman-problem
   - id: home-news
-    contents: posts
+    contents: "blog/*/index.qmd"
     type: grid
     sort: "date desc"
     max-items: 3
@@ -34,7 +34,7 @@ Kompas geospasial sumber terbuka Anda di Indonesia
 
 Komunitas di seluruh Nusantara yang memakai, mengajarkan, dan mengembangkan perangkat lunak geospasial sumber terbuka: QGIS, GRASS, PostGIS, GDAL, dan lainnya.
 
-[Mulai belajar](learn/tutorials.qmd){.btn-hero}
+[Mulai belajar](tutorials.qmd){.btn-hero}
 [Gabung komunitas](community.qmd){.btn-hero-outline}
 
 
@@ -64,7 +64,7 @@ OSGeo Indonesia menghadirkan program [Open Source Geospatial Foundation](osgeo.q
 :::
 
 ### Belajar bersama
-Tutorial dan materi lokakarya yang ditulis anggota, mulai dari langkah pertama di QGIS sampai analisis berbasis skrip dengan GRASS dan Python. [Lihat tutorial](learn/tutorials.qmd).
+Tutorial dan materi lokakarya yang ditulis anggota, mulai dari langkah pertama di QGIS sampai analisis berbasis skrip dengan GRASS dan Python. [Lihat tutorial](tutorials.qmd).
 :::
 
 ::: {.feature-card}
@@ -82,7 +82,7 @@ Lokakarya, meetup, dan laporan konferensi yang diselenggarakan relawan di berbag
 :::
 
 ### Terbuka sejak awal
-Semua yang kami buat terbuka: situs ini, tutorialnya, dan kodenya. Siapa pun boleh mengusulkan perubahan atau [menambahkan tutorial](learn/contribute.qmd).
+Semua yang kami buat terbuka: situs ini, tutorialnya, dan kodenya. Siapa pun boleh mengusulkan perubahan atau [menambahkan tutorial](contribute.qmd).
 :::
 
 :::
@@ -95,7 +95,7 @@ Semua yang kami buat terbuka: situs ini, tutorialnya, dan kodenya. Siapa pun bol
 ::: {.content-container}
 
 <!-- Sumber: 2007 dan 2019 dari osgeoid/README.md (repositori organisasi);
-     2026 dari tulisan id/posts/2026-10-24-foss4g-2026-hiroshima.
+     2026 dari tulisan id/blog/2026-10-24-foss4g-2026-hiroshima.
      Blok statistik lama (34 provinsi, 500+ anggota, 5+ lokakarya,
      3+ mitra universitas) dikeluarkan karena tidak ada sumbernya;
      tampilkan lagi angka hanya jika sumbernya ada. -->
@@ -138,7 +138,7 @@ Tutorial mandiri, masing-masing dikelola seorang anggota komunitas di repositori
 :::
 
 ::: {.section-actions}
-[Semua tutorial](learn/tutorials.qmd){.btn-brand-outline}
+[Semua tutorial](tutorials.qmd){.btn-brand-outline}
 :::
 
 :::
@@ -182,7 +182,7 @@ Dari blog
 :::
 
 ::: {.section-actions}
-[Semua tulisan](blog.qmd){.btn-brand-outline}
+[Semua tulisan](blog/index.qmd){.btn-brand-outline}
 :::
 
 :::
@@ -219,6 +219,6 @@ Anggota memperoleh poin untuk setiap tutorial, tulisan blog, terjemahan, dan per
 Pengembang, peneliti, mahasiswa, pengajar, atau penggemar peta: ada tempat untuk Anda di OSGeo Indonesia.
 
 [Gabung komunitas](community.qmd){.btn-hero}
-[Hubungi kami](about/contact.qmd){.btn-hero-outline}
+[Hubungi kami](contact.qmd){.btn-hero-outline}
 
 :::

@@ -21,7 +21,7 @@ publishes the site with [`.github/workflows/publish.yml`](.github/workflows/publ
 
 - on every push to `master`;
 - once a day, so the contributors board picks up work in the other `osgeoid`
-  repositories, and the Community page picks up new posts in the GIS jobs channel;
+  repositories, and the GIS jobs page picks up new posts in the GIS jobs channel;
 - by hand, from Actions > Publish site > Run workflow.
 
 Pull requests are built and checked but not published. The rendered site is not
@@ -32,34 +32,37 @@ repository, and any push turns it back on.
 
 ```
 index.qmd            root page: sends visitors to id/ or en/ by browser language
-en/                  English: index, community, contributors, events, blog, osgeo, privacy
-en/about/            osgeoid (OSGeo Indonesia), brand, contact. The About menu also
-                     holds community and contributors, which stay in en/ for their addresses
-en/learn/            Learn menu: tutorials (cards from tutorials-list.yml), software, contribute
-en/posts/            English blog posts
-en/<tutorial>/       one forwarding page per tutorial, written by tools/tutorials.py
+404.qmd              shown for any address with no page, in both languages
+en/                  English. Every page sits directly here, whatever menu it is in:
+                     about, brand, contact (About); community, jobs, communities,
+                     contributors (Community); tutorials, software, open-data,
+                     contribute (Learn); blog, events (News); osgeo; privacy; index.
+                     Lists beside them: tutorials-list.yml, open-data-list.yml,
+                     related-communities.yml.
+en/blog/             the blog: index.qmd lists the posts, one folder per post. The only folder of pages
 id/                  Bahasa Indonesia, mirroring en/ path for path
 _quarto.yml          site config, bilingual navbar, footer
 assets/css/          theme (custom.scss: brand colours, compass-point banners) and fonts.css
 assets/fonts/        Miriam Libre and Sintony web fonts, with their OFL licences
 assets/i18n.lua      render-time language pairing (fails the render on a broken pair)
+assets/post-nav.lua  render-time older / newer post links at the bottom of each blog post
+                     (drafts left out; order by date, then folder name)
 assets/listing/      card template for the tutorial listings
 assets/brand/logo/   all OSGeo Indonesia and OSGeo logos (copied from osgeoid/branding)
 assets/symbols/      OSGeo project symbols for the Software and OSGeo pages
 assets/hero/         home page background (Sentinel-2 composite) and the scripts that
                      made it; its README holds the source and licence
 assets/photos/       photos used on pages (the 2019 meetup on About)
-tools/tutorials.py   runs before every render: checks the tutorial lists, writes the
-                     forwarding pages
+tools/tutorials.py   runs before every render: checks the tutorial lists
 tools/hosts.py       run by hand: lists the outside hosts every published page loads
                      from and checks the privacy pages name them
 tools/contributors.py  runs before every render: scores contributions and writes the
                      contributors board (settings in contributors.yml, GitHub activity
                      in contributors-github.json)
 tools/opendata.py    runs before every render: checks the Open data lists
-                     (en/learn/open-data-list.yml, id/learn/open-data-list.yml)
+                     (en/open-data-list.yml, id/open-data-list.yml)
 tools/jobs.py        runs before every render: lists recent posts from the GIS jobs
-                     Telegram channel on the Community page (snapshot in
+                     Telegram channel on the GIS jobs page (snapshot in
                      jobs-telegram.json)
 assets/html/         lang-switcher.html (EN/ID toggle, language hint), events-filter.html
                      (hides past events) and consent.html, which loads assets/js/consent.js
@@ -74,12 +77,13 @@ _site/               local render output, not committed
 ### Languages
 
 English pages live under `en/` and Indonesian pages under `id/` at the same
-path (`en/about/osgeoid.qmd` and `id/about/osgeoid.qmd`). Pages in a navbar
-dropdown sit in a folder named after the menu (`about/`, `learn/`), each file
-named after its menu item; the folder address (`/en/learn/`) redirects to the
-first item. Addresses that existed before the move (`/about.html`,
-`/news.html`, `/posts/...`) redirect to their new place through `aliases:` in
-each page's front matter. The navbar's EN/ID toggle goes to the
+path (`en/about.qmd` and `id/about.qmd`). Every page sits directly in `en/` or
+`id/`, named after what it is, never after the menu it appears in, so the menu can
+be regrouped in `_quarto.yml` without moving a file. Only the blog has a folder
+(`blog/`, whose `index.qmd` is the list at `/en/blog/`). Pages are not redirected when they move or go: any address with no
+page gets [`404.qmd`](404.qmd), which shows English or Indonesian by the address
+(`/id/...` is Indonesian) and links to the main sections. So choose a page's name
+once and keep it. The navbar's EN/ID toggle goes to the
 counterpart of the page being read. `assets/i18n.lua` finds it at render time:
 
 - the mirrored path, if it exists; or
@@ -87,7 +91,7 @@ counterpart of the page being read. `assets/i18n.lua` finds it at render time:
   differ (posts use their own slug per language). Both files must name each
   other, or the render stops with an error;
 - with no counterpart, the toggle goes to the other language's section index
-  (posts to Blog, `learn/...` to Tutorials) or home page.
+  (posts to Blog) or home page.
 
 Navbar labels need no translation script: each label is written in both
 languages in `_quarto.yml` and CSS shows the one matching the page language.
@@ -96,25 +100,23 @@ languages in `_quarto.yml` and CSS shows the one matching the page language.
 
 Each tutorial is its own repository in the `osgeoid` organisation and is served
 at `https://osgeo.id/<repo>/`. The Learn page only lists them, from
-`en/learn/tutorials-list.yml` and `id/learn/tutorials-list.yml`. See
-[`en/learn/contribute.qmd`](en/learn/contribute.qmd). New tutorials can start from
+`en/tutorials-list.yml` and `id/tutorials-list.yml`. See
+[`en/contribute.qmd`](en/contribute.qmd). New tutorials can start from
 [`osgeoid/tutorial-template`](https://github.com/osgeoid/tutorial-template)
 ([live example](https://osgeo.id/tutorial-template/)); if its setup steps change, update
 the "Start from the template" section in both `contribute.qmd` files.
 
-To list a tutorial, add an entry to `en/learn/tutorials-list.yml` and one to
-`id/learn/tutorials-list.yml`, each in its own language (fields: "The card" in
+To list a tutorial, add an entry to `en/tutorials-list.yml` and one to
+`id/tutorials-list.yml`, each in its own language (fields: "The card" in
 `contribute.qmd`), then render. Nothing else is needed.
 
 Rendering runs [`tools/tutorials.py`](tools/tutorials.py) first (`pre-render` in
-`_quarto.yml`). For every card with a `path` it writes a forwarding page at
-`en/<repo>/index.qmd` and `id/<repo>/index.qmd`, so readers who guess the site's
-language-first pattern (`osgeo.id/en/<repo>/`) are sent to `osgeo.id/<repo>/en/`
-instead of a 404. It removes them again when a card goes. Do not edit those pages: edit
-the card. Commit the pages it writes along with the card.
+`_quarto.yml`). It writes nothing: the cards link straight to `osgeo.id/<repo>/en/`
+and `/id/`, and a guessed address such as `osgeo.id/en/<repo>/` gets the 404 page.
 
-If the two lists disagree, a `path` is malformed, or a tutorial's name clashes with a
-folder of this site, it prints a `WARNING` and leaves the forwarding pages as they were.
+If the two lists disagree, a `path` or `level` is malformed, or a tutorial's name clashes
+with a folder or file at the top of this repository (both are served at the root of
+osgeo.id), it prints a `WARNING`.
 A local render only warns, because a failed pre-render step leaves no output folder at
 all (Quarto 1.11.9). The GitHub build runs the same check with `--check` and stops on a
 problem, so a broken list never goes live. To check before you push:
@@ -148,7 +150,7 @@ change a privacy page, update the "Last run" note at its top and the review date
 
 ### Contributors board
 
-The Contributors page (`en/contributors.qmd`, `id/contributors.qmd`, in the About
+The Contributors page (`en/contributors.qmd`, `id/contributors.qmd`, in the Community
 menu) ranks people by points, and the home page shows the top three. Rendering runs
 [`tools/contributors.py`](tools/contributors.py) after `tutorials.py`. It counts:
 
@@ -181,8 +183,8 @@ avatars, so it adds no outside host for the privacy pages.
 
 ### Open data list
 
-The Open data page (`en/learn/open-data.qmd`, `id/learn/open-data.qmd`, in the Learn menu)
-lists datasets from `learn/open-data-list.yml` in `en/` and `id/`, one entry per dataset in
+The Open data page (`en/open-data.qmd`, `id/open-data.qmd`, in the Learn menu)
+lists datasets from `open-data-list.yml` in `en/` and `id/`, one entry per dataset in
 each, with the same `id`. The rows are grouped by `openness`: `open`, `conditions` or
 `restricted`, judged against the [Open Definition](https://opendefinition.org/od/2.1/en/).
 Read the licence on the provider's own site, link it in `licence-url`, and write the day
@@ -193,7 +195,7 @@ by hand.
 
 ### Related communities
 
-The "Related communities" rows on the Community page come from `related-communities.yml` in
+The Related communities page (`communities.qmd`) shows rows from `related-communities.yml` in
 `en/` and `id/` (same `id` in both), drawn by `assets/listing/community-list.ejs`. Each entry
 has a name, a short `focus`, a description, `links` (the first is the main page), and
 optionally a member count with where and when you read it. A row shows the community's logo
@@ -202,7 +204,7 @@ if `logo` names a file in `assets/logos/` (square PNG or SVG, about 128 px), and
 
 ### GIS jobs list
 
-The Community page lists recent posts from the
+The GIS jobs page (`jobs.qmd`) lists recent posts from the
 [GIS/RS Jobs - Indonesia](https://t.me/gis_id_jobs) Telegram channel. Rendering runs
 [`tools/jobs.py`](tools/jobs.py) after `contributors.py`. It shows posts from the last
 60 days (at most 10): the date, the first line of text, and links to the post and to the
@@ -210,7 +212,7 @@ first web page it links to. A post that is only an image shows as "Job poster (i
 so give each poster a one-line caption (role, employer, deadline) when you post it.
 Contact details in a first line are left out.
 
-It writes `en/_jobs.md` and `id/_jobs.md`, which the Community pages include. Do not
+It writes `en/_jobs.md` and `id/_jobs.md`, which the GIS jobs pages include. Do not
 edit them. The GitHub build reads the channel again before every render, from its public
 page `t.me/s/gis_id_jobs`; if Telegram does not answer, it publishes with the snapshot
 `tools/jobs-telegram.json`. A local render reads only the snapshot. To update it:
@@ -236,7 +238,7 @@ adds no outside host for the privacy pages.
    git add -A && git commit -m ":ok_hand: IMPROVE: ..." && git push
    ```
 
-Commit the files the render writes outside `_site/` (the forwarding pages, the
+Commit the files the render writes outside `_site/` (the
 contributors board and the job list), as they are part of the sources.
 
 ### Custom domain

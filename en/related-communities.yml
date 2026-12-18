@@ -1,4 +1,4 @@
-# Related communities on the Community page (en/community.qmd), shown as rows that open on click.
+# Related communities page (en/communities.qmd), shown as rows that open on click.
 # The Indonesian list is id/related-communities.yml: add every community to both, with the same `id`.
 #
 # initials: letters for the tile shown until there is a logo.
@@ -44,4 +44,21 @@
   members: 674
   members-where: "Telegram group"
   members-checked: 2026-12-17
+  lang: en
+
+- id: postgis-id
+  title: "PostGIS Indonesia (PostGIS ID)"
+  initials: "PGID"
+  logo: postgis-id.png
+  focus: "PostGIS users"
+  coverage: "Indonesia"
+  description: >
+    The PostGIS users group in Indonesia, for questions and discussion about PostGIS, the spatial
+    extension of the PostgreSQL database.
+  links:
+    - name: "Telegram group"
+      url: https://t.me/postgisid
+  members: 173
+  members-where: "Telegram group"
+  members-checked: 2026-12-18
   lang: en

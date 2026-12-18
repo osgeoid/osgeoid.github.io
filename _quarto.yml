@@ -4,13 +4,12 @@ project:
   # writes to _site/, which git ignores.
   output-dir: _site
   # Before every render (both need Python with PyYAML):
-  # - tutorials.py checks the two tutorial lists and writes the forwarding pages
-  #   en/<repo>/ and id/<repo>/ from them;
+  # - tutorials.py checks the two tutorial lists (en/ and id/tutorials-list.yml);
   # - contributors.py scores contributions and writes the contributors board that
   #   contributors.qmd and index.qmd include (_contributors-*.md);
-  # - opendata.py checks the Open data lists (learn/open-data-list.yml);
+  # - opendata.py checks the Open data lists (open-data-list.yml);
   # - jobs.py writes the list of recent posts from the GIS jobs Telegram channel
-  #   that community.qmd includes (_jobs.md).
+  #   that jobs.qmd includes (_jobs.md).
   pre-render:
     - tools/tutorials.py
     - tools/opendata.py
@@ -19,6 +18,8 @@ project:
   # CONTRIBUTING.md and README.md are for GitHub, not pages on the site.
   render:
     - "index.qmd"
+    # Shown by GitHub Pages for any address with no page (pages are not redirected when they move).
+    - "404.qmd"
     - "en/**/*.qmd"
     - "id/**/*.qmd"
   # Copied into _site/ on every render. Publishing with GitHub Actions ignores CNAME (the
@@ -30,7 +31,7 @@ project:
     - assets/fonts/
     - assets/brand/
     - assets/symbols/
-    # Logos of related communities (Community page, related-communities.yml).
+    # Logos of related communities (communities.qmd, related-communities.yml).
     - assets/logos/
     # Served at osgeo.id/assets/js/consent.js and loaded by every tutorial: keep the path.
     - assets/js/
@@ -42,6 +43,8 @@ project:
 lang: en
 filters:
   - assets/i18n.lua
+  # Older / newer post links at the bottom of each blog post.
+  - assets/post-nav.lua
 # Used by assets/i18n.lua for hreflang links. Keep equal to website.site-url.
 osgeoid:
   site-url: https://osgeo.id/
@@ -82,67 +85,95 @@ website:
       - href: id/index.qmd
         text: '<span class="id-only">Beranda</span>'
 
-      # Community and Contributors sit in About, but their pages stay beside the home page,
-      # not in about/: community.html is an address people already link to.
+      # Menubar, same order in both languages: Home, About (who we are), Community (how to take
+      # part), Learn (resources), News (blog and events), OSGeo. Grouped like osgeo.org's menu.
+      # Every menu item is its own page, except the OSGeo menu (sections of one overview page).
+      # Pages keep their addresses beside the home page; the folders do not follow the menu.
       - text: '<span class="en-only">About</span>'
         menu:
-          - href: en/about/osgeoid.qmd
+          - href: en/about.qmd
             text: OSGeo Indonesia
-          - href: en/community.qmd
-            text: Community
-          - href: en/contributors.qmd
-            text: Contributors
+          - href: en/about.qmd#annual-reports
+            text: Annual reports
           - text: "---"
-          - href: en/about/brand.qmd
+          - href: en/brand.qmd
             text: Logo & brand
-          - href: en/about/contact.qmd
+          - href: en/contact.qmd
             text: Contact
       - text: '<span class="id-only">Tentang</span>'
         menu:
-          - href: id/about/osgeoid.qmd
+          - href: id/about.qmd
             text: OSGeo Indonesia
+          - href: id/about.qmd#laporan-tahunan
+            text: Laporan tahunan
+          - text: "---"
+          - href: id/brand.qmd
+            text: Logo & branding
+          - href: id/contact.qmd
+            text: Kontak
+
+      - text: '<span class="en-only">Community</span>'
+        menu:
+          - href: en/community.qmd
+            text: Get involved
+          - href: en/jobs.qmd
+            text: GIS jobs
+          - href: en/communities.qmd
+            text: Related communities
+          - href: en/contributors.qmd
+            text: Contributors
+          - text: "---"
+          - href: https://www.osgeo.org/code_of_conduct/
+            text: Code of Conduct
+      - text: '<span class="id-only">Komunitas</span>'
+        menu:
           - href: id/community.qmd
-            text: Komunitas
+            text: Cara bergabung
+          - href: id/jobs.qmd
+            text: Lowongan GIS
+          - href: id/communities.qmd
+            text: Komunitas terkait
           - href: id/contributors.qmd
             text: Kontributor
           - text: "---"
-          - href: id/about/brand.qmd
-            text: Logo & branding
-          - href: id/about/contact.qmd
-            text: Kontak
-
-      - href: en/blog.qmd
-        text: '<span class="en-only">Blog</span>'
-      - href: id/blog.qmd
-        text: '<span class="id-only">Blog</span>'
-
-      - href: en/events.qmd
-        text: '<span class="en-only">Events</span>'
-      - href: id/events.qmd
-        text: '<span class="id-only">Kegiatan</span>'
+          - href: https://www.osgeo.org/code_of_conduct/
+            text: Kode etik
 
       - text: '<span class="en-only">Learn</span>'
         menu:
-          - href: en/learn/tutorials.qmd
+          - href: en/tutorials.qmd
             text: Tutorials
-          - href: en/learn/software.qmd
+          - href: en/software.qmd
             text: Software
-          - href: en/learn/open-data.qmd
+          - href: en/open-data.qmd
             text: Open data
           - text: "---"
-          - href: en/learn/contribute.qmd
+          - href: en/contribute.qmd
             text: Add a tutorial
       - text: '<span class="id-only">Belajar</span>'
         menu:
-          - href: id/learn/tutorials.qmd
+          - href: id/tutorials.qmd
             text: Tutorial
-          - href: id/learn/software.qmd
+          - href: id/software.qmd
             text: Perangkat lunak
-          - href: id/learn/open-data.qmd
+          - href: id/open-data.qmd
             text: Data terbuka
           - text: "---"
-          - href: id/learn/contribute.qmd
+          - href: id/contribute.qmd
             text: Menambahkan tutorial
+
+      - text: '<span class="en-only">News</span>'
+        menu:
+          - href: en/blog/index.qmd
+            text: Blog
+          - href: en/events.qmd
+            text: Events
+      - text: '<span class="id-only">Berita</span>'
+        menu:
+          - href: id/blog/index.qmd
+            text: Blog
+          - href: id/events.qmd
+            text: Kegiatan
 
       - text: '<span class="en-only">OSGeo</span>'
         menu:
