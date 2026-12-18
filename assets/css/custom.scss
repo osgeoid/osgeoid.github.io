@@ -778,6 +778,287 @@ main.content.column-page > :not(.hero-banner):not(.page-header):not(.section-blo
   font-size: 0.95rem;
 }
 
+/* ---------- Open data list (learn/open-data.qmd, assets/listing/dataset-list.ejs) ----------
+   One row per dataset (name, provider and themes, licence); a click opens the details.
+   The Related communities list on the Community pages (assets/listing/community-list.ejs)
+   uses the same classes. */
+.dataset-openness.openness-conditions {
+  background: #f3d98b;
+}
+
+.dataset-openness.openness-restricted {
+  background: #e9c4c0;
+}
+
+.dataset-list .tutorial-level-heading {
+  margin-bottom: 0.5rem;
+}
+
+.dataset-list .tutorial-level-heading:not(.first) {
+  margin-top: 1.5rem;
+  padding-top: 1.5rem;
+}
+
+.dataset-row {
+  border-bottom: 1px solid #dfe5e5;
+}
+
+.dataset-row > summary {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 9.5rem 1rem;
+  gap: 0.25rem 1rem;
+  align-items: center;
+  padding: 0.45rem 0.25rem;
+  cursor: pointer;
+  list-style: none;
+}
+
+.dataset-row > summary::-webkit-details-marker {
+  display: none;
+}
+
+/* Chevron at the end of the row: right when closed, down when open. */
+.dataset-row > summary::after {
+  content: "";
+  width: 0.5rem;
+  height: 0.5rem;
+  border-right: 2px solid $osgeo-dark;
+  border-bottom: 2px solid $osgeo-dark;
+  transform: rotate(-45deg);
+  transition: transform 0.15s;
+  justify-self: center;
+}
+
+.dataset-row[open] > summary::after {
+  transform: rotate(45deg);
+}
+
+.dataset-row > summary:hover,
+.dataset-row[open] > summary {
+  background: $osgeo-grey-light;
+}
+
+.dataset-row > summary:focus-visible {
+  outline: 2px solid $osgeo-green;
+  outline-offset: -2px;
+}
+
+.dataset-name {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.dataset-name .listing-title {
+  font-weight: 700;
+  color: $osgeo-dark;
+}
+
+.dataset-name .listing-title {
+  line-height: 1.3;
+}
+
+/* Provider, then themes after a dot, on one small line; cut with an ellipsis when too long
+   (the details repeat both in full). */
+.dataset-sub {
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  font-size: 0.8rem;
+  line-height: 1.3;
+  color: #5b6466;
+}
+
+.dataset-themes::before {
+  content: " \00B7  ";
+}
+
+/* Licence label, coloured by group so the group still shows under a search or a theme. */
+.dataset-licence {
+  justify-self: start;
+  padding: 0.05rem 0.5rem;
+  border-radius: 3px;
+  background: $osgeo-green-tint;
+  border-left: 4px solid $osgeo-green;
+  font-size: 0.8rem;
+  line-height: 1.35;
+}
+
+/* Related communities: logo or initials tile at the start of the row. */
+.community-list .dataset-row > summary {
+  grid-template-columns: 2.5rem minmax(0, 1fr) 9.5rem 1rem;
+}
+
+.community-logo {
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: 6px;
+  object-fit: contain;
+  background: #fff;
+}
+
+.community-initials {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: $osgeo-dark;
+  color: #fff;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+
+@media (max-width: 575.98px) {
+  .community-list .dataset-row > summary {
+    grid-template-columns: 2.5rem minmax(0, 1fr) 1rem;
+  }
+
+  .community-list .community-logo {
+    grid-row: 1 / 3;
+  }
+
+  .community-list .dataset-licence {
+    grid-column: 2;
+  }
+
+  .community-list .dataset-row > summary::after {
+    grid-column: 3;
+  }
+}
+
+.dataset-licence:empty {
+  visibility: hidden;
+}
+
+.dataset-licence.openness-conditions {
+  background: #fbf1d2;
+  border-left-color: #d9a91c;
+}
+
+.dataset-licence.openness-restricted {
+  background: #f6e2e0;
+  border-left-color: #b5473d;
+}
+
+.dataset-detail {
+  padding: 0.25rem 0.25rem 1rem;
+}
+
+.dataset-detail p {
+  margin-bottom: 0.5rem;
+}
+
+.dataset-meta {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  gap: 0.15rem 1rem;
+  margin-bottom: 0.75rem;
+  font-size: 0.9rem;
+}
+
+.dataset-meta dt {
+  font-weight: 700;
+}
+
+.dataset-meta dd {
+  margin: 0;
+}
+
+.dataset-meta .dataset-openness {
+  margin: 0 0 0 0.35rem;
+}
+
+/* Phones: the licence goes under the name. */
+@media (max-width: 575.98px) {
+  .dataset-row > summary {
+    grid-template-columns: minmax(0, 1fr) 1rem;
+  }
+
+  .dataset-licence {
+    grid-column: 1;
+    grid-row: 2;
+  }
+
+  .dataset-row > summary::after {
+    grid-column: 2;
+    grid-row: 1 / 3;
+  }
+}
+
+/* ---------- GIS jobs list (Community page, written by tools/jobs.py) ---------- */
+.job-channel {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+}
+
+.job-count {
+  color: $osgeo-grey;
+  font-size: 0.95rem;
+}
+
+.job-list {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 0.75rem;
+  border: 1px solid #dfe5e5;
+  border-radius: 6px;
+  background: #ffffff;
+}
+
+.job-item {
+  display: flex;
+  gap: 1rem;
+  align-items: flex-start;
+  padding: 0.75rem 1rem;
+}
+
+.job-item + .job-item {
+  border-top: 1px solid #dfe5e5;
+}
+
+.job-date {
+  flex: 0 0 3.25rem;
+  text-align: center;
+  font-family: $headings-font-family;
+  color: $osgeo-dark;
+  line-height: 1.1;
+}
+
+.job-date .day {
+  display: block;
+  font-size: 1.35rem;
+  font-weight: 700;
+}
+
+.job-date .month {
+  display: block;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.job-info p {
+  margin: 0;
+}
+
+.job-title {
+  font-weight: 600;
+  color: $osgeo-dark;
+  overflow-wrap: anywhere;
+}
+
+.job-links {
+  font-size: 0.9rem;
+}
+
+.job-note {
+  font-size: 0.9rem;
+  color: $osgeo-grey;
+}
+
 /* ---------- Learn hub: tutorial cards (learn/tutorial-card.ejs) ---------- */
 .tutorial-grid {
   display: grid;
