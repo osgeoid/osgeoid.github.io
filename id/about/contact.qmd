@@ -74,7 +74,7 @@ Berbincang dengan komunitas sehari-hari:
 ### Wiki
 Dokumentasi komunitas di wiki OSGeo:
 
-**[wiki.osgeo.org/wiki/OSGeoID](https://wiki.osgeo.org/wiki/OSGeoID)**
+**[wiki.osgeo.org/wiki/Indonesia](https://wiki.osgeo.org/wiki/Indonesia)**
 :::
 
 ::: {.feature-card}

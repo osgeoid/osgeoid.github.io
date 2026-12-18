@@ -74,7 +74,7 @@ Chat with the community day to day:
 ### Wiki
 Chapter documentation on the OSGeo wiki:
 
-**[wiki.osgeo.org/wiki/OSGeoID](https://wiki.osgeo.org/wiki/OSGeoID)**
+**[wiki.osgeo.org/wiki/Indonesia](https://wiki.osgeo.org/wiki/Indonesia)**
 :::
 
 ::: {.feature-card}
