@@ -148,3 +148,22 @@
   repo: https://github.com/osgeoid/earthquake-expressions
   status: "Terbit"
   lang: id
+
+- title: "QGIS Menengah: Aksesibilitas Kesehatan"
+  description: >
+    Kursus QGIS tingkat menengah tentang satu pertanyaan nyata: berapa lama
+    waktu tempuh ke puskesmas atau rumah sakit dari setiap desa di Sumba,
+    pada musim kemarau dan musim hujan. Jalan, berjalan kaki, sungai, dan
+    penduduk; siapa yang tidak terjangkau dan seberapa yakin kita; model yang
+    mencari di mana satu puskesmas tambahan paling membantu dan kehilangan
+    mana yang paling merugikan; peta dan atlas.
+  tools: [QGIS, GRASS, GDAL]
+  categories: [QGIS, GRASS, Analisis rute, Kesehatan]
+  level: Menengah
+  languages: "Inggris, Bahasa Indonesia"
+  time: "Sekitar 22 jam"   # jumlah perkiraan waktu dari ke-16 bab (1.300 menit)
+  maintainer: "Benny Istanto"
+  path: https://osgeo.id/health-accessibility/id/
+  repo: https://github.com/osgeoid/health-accessibility
+  status: "Terbit"
+  lang: id

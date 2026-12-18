@@ -146,3 +146,21 @@
   repo: https://github.com/osgeoid/earthquake-expressions
   status: "Published"
   lang: en
+
+- title: "QGIS Intermediate: Health Accessibility"
+  description: >
+    An intermediate QGIS course on one real question: how long it takes to
+    reach a puskesmas or a hospital from every village of Sumba, in the dry
+    and the rainy season. Roads, walking off road, rivers and population; who
+    is out of reach and how sure we are; a model that finds where one more
+    puskesmas helps most and which loss hurts most; maps and an atlas.
+  tools: [QGIS, GRASS, GDAL]
+  categories: [QGIS, GRASS, Routing, Health]
+  level: Intermediate
+  languages: "English, Bahasa Indonesia"
+  time: "About 22 hours"   # sum of the 16 chapters' own estimates (1,300 minutes)
+  maintainer: "Benny Istanto"
+  path: https://osgeo.id/health-accessibility/en/
+  repo: https://github.com/osgeoid/health-accessibility
+  status: "Published"
+  lang: en

@@ -1,0 +1,26 @@
+---
+# Written by tools/tutorials.py from learn/tutorials-list.yml. Do not edit: edit the card.
+# Meneruskan osgeo.id/id/health-accessibility/ ke situs tutorial itu sendiri, dibangun dari osgeoid/health-accessibility.
+title: "QGIS Menengah: Aksesibilitas Kesehatan"
+pagetitle: "QGIS Menengah: Aksesibilitas Kesehatan"
+description: "Tutorial ini punya situs sendiri di osgeo.id/health-accessibility/id/."
+search: false
+include-in-header:
+  - text: |
+      <meta http-equiv="refresh" content="0; url=https://osgeo.id/health-accessibility/id/">
+      <link rel="canonical" href="https://osgeo.id/health-accessibility/id/">
+      <meta name="robots" content="noindex">
+---
+
+::: {.page-header}
+# QGIS Menengah: Aksesibilitas Kesehatan
+Tutorial ini punya situs sendiri.
+:::
+
+::: {.section-block}
+::: {.content-container}
+
+Sedang membuka tutorial. Jika tidak terjadi apa-apa, buka [osgeo.id/health-accessibility/id/](https://osgeo.id/health-accessibility/id/).
+
+:::
+:::
