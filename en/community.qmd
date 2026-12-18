@@ -4,6 +4,12 @@ pagetitle: "Community"
 # Old address before English moved to en/ (2026-11); keeps shared links working.
 aliases:
   - ../community.html
+listing:
+  id: communities
+  contents: related-communities.yml
+  template: ../assets/listing/community-list.ejs
+  # Keep the order of related-communities.yml.
+  sort: false
 ---
 
 ::: {.page-header}
@@ -86,24 +92,32 @@ Everything the chapter runs on is open and public - pick whichever suits you:
 |---|---|---|
 | **Mailing list** | Official announcements and longer discussions | [lists.osgeo.org/mailman/listinfo/indonesia](https://lists.osgeo.org/mailman/listinfo/indonesia) |
 | **Telegram** | Day-to-day questions and quick help | [t.me/osgeoid](https://t.me/osgeoid) |
-| **Wiki** | Chapter documentation, meeting notes, and history | [wiki.osgeo.org/wiki/OSGeoID](https://wiki.osgeo.org/wiki/OSGeoID) |
+| **Wiki** | Chapter status, activities, and history | [wiki.osgeo.org/wiki/Indonesia](https://wiki.osgeo.org/wiki/Indonesia) |
 | **GitHub** | Code, data, and this website | [github.com/osgeoid](https://github.com/osgeoid) |
 | **Twitter/X** | News and event announcements | [@osgeoid](https://twitter.com/osgeoid) |
+| **GIS jobs** | Vacancies in GIS and remote sensing | [t.me/gis_id_jobs](https://t.me/gis_id_jobs) |
 
 The mailing list is hosted on OSGeo's own infrastructure and is the channel of record for
 chapter business. New members are encouraged to subscribe there first.
 
-## Regional Communities
+## GIS jobs
 
-Indonesia's geospatial open source community spans the entire archipelago. We have active members and contributors in major cities including:
+Vacancies in GIS, remote sensing and related fields in Indonesia are shared in a Telegram channel run by community member Benny Istanto. The latest are below, and the list is updated every day.
 
-- **Jakarta**: Government agencies, NGOs, and the private sector
-- **Bandung**: University research groups and tech communities
-- **Yogyakarta**: Academic institutions and mapping communities
-- **Surabaya**: Regional government and development organizations
-- **Makassar**: Eastern Indonesia geospatial hub
-- **Denpasar**: Tourism and environmental mapping
-- **Medan**: Sumatra regional community
+<!-- Written by tools/jobs.py from the channel; see README.md, "GIS jobs list". -->
+{{< include _jobs.md >}}
+
+## Related communities
+
+Other communities in Indonesia that work with open source geospatial software. Click a row for details. To suggest one, [get in touch](about/contact.qmd).
+
+<!-- Rows from related-communities.yml (template assets/listing/community-list.ejs). -->
+::: {#communities}
+:::
+
+## Where we meet
+
+So far, OSGeo Indonesia events have been held in Jakarta (the 2019 meetup) and Semarang (the 2026 Mergin Maps workshop), and online (the 2021 QGIS ID Virtual Meetup). The mailing list and Telegram group are open to anyone, wherever they are. If you would like an event in your city or institution, [get in touch](about/contact.qmd).
 
 ## Universities
 

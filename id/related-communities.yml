@@ -1,0 +1,48 @@
+# Komunitas terkait di halaman Komunitas (id/community.qmd), tampil sebagai baris yang terbuka saat diklik.
+# Daftar berbahasa Inggris ada di en/related-communities.yml: tambahkan setiap komunitas ke keduanya,
+# dengan `id` yang sama.
+#
+# initials: huruf untuk ubin pengganti selama belum ada logo.
+# logo: opsional, nama berkas di assets/logos/ (PNG atau SVG persegi, sekitar 128 px), misalnya qgis-id.png.
+# focus: beberapa kata untuk baris kecil di bawah nama.
+# links: halaman milik komunitas itu sendiri; yang pertama adalah halaman utama (tombol di rincian).
+# members, members-where, members-checked: jumlah anggota yang Anda baca sendiri, di mana, dan tanggalnya.
+#   Kosongkan ketiganya bila tidak ada jumlah yang terbuka untuk umum.
+- id: qgis-id
+  title: "QGIS Indonesia (QGIS ID)"
+  initials: "QID"
+  logo: qgis-id.png
+  focus: "Pengguna QGIS"
+  coverage: "Indonesia"
+  description: >
+    Komunitas pengguna QGIS di Indonesia, yang membuka kesempatan bagi pengguna di Indonesia
+    untuk berkontribusi pada pengembangan proyek QGIS.
+  links:
+    - name: "Situs web"
+      url: https://qgis-id.github.io/
+    - name: "Grup Telegram"
+      url: https://t.me/qgisindonesia
+  members: 2201
+  members-where: "Grup Telegram"
+  members-checked: 2026-12-17
+  lang: id
+
+- id: poi
+  title: "Perkumpulan OpenStreetMap Indonesia (POI)"
+  initials: "POI"
+  logo: poi.png
+  focus: "OpenStreetMap dan pemetaan terbuka"
+  coverage: "Indonesia"
+  description: >
+    Organisasi nirlaba yang memasyarakatkan data geospasial terbuka melalui OpenStreetMap, dengan
+    kegiatan pengembangan kapasitas, pengembangan komunitas, inisiatif pemuda, dan pemetaan
+    terbuka untuk penanggulangan bencana, ketahanan iklim, dan pembangunan berkelanjutan.
+  links:
+    - name: "Situs web"
+      url: https://openstreetmap.or.id/
+    - name: "Grup Telegram (OpenStreetMap Indonesia)"
+      url: https://t.me/osmindonesia
+  members: 674
+  members-where: "Grup Telegram"
+  members-checked: 2026-12-17
+  lang: id

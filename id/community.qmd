@@ -1,6 +1,12 @@
 ---
 title: "Komunitas"
 pagetitle: "Komunitas"
+listing:
+  id: communities
+  contents: related-communities.yml
+  template: ../assets/listing/community-list.ejs
+  # Urutan mengikuti related-communities.yml.
+  sort: false
 ---
 
 ::: {.page-header}
@@ -83,24 +89,32 @@ Semua kanal yang digunakan komunitas ini bersifat terbuka dan publik - pilih yan
 |---|---|---|
 | **Milis** | Pengumuman resmi dan diskusi panjang | [lists.osgeo.org/mailman/listinfo/indonesia](https://lists.osgeo.org/mailman/listinfo/indonesia) |
 | **Telegram** | Tanya jawab harian dan bantuan cepat | [t.me/osgeoid](https://t.me/osgeoid) |
-| **Wiki** | Dokumentasi komunitas, notulen, dan riwayat | [wiki.osgeo.org/wiki/OSGeoID](https://wiki.osgeo.org/wiki/OSGeoID) |
+| **Wiki** | Status chapter, kegiatan, dan riwayat | [wiki.osgeo.org/wiki/Indonesia](https://wiki.osgeo.org/wiki/Indonesia) |
 | **GitHub** | Kode, data, dan situs web ini | [github.com/osgeoid](https://github.com/osgeoid) |
 | **Twitter/X** | Berita dan pengumuman acara | [@osgeoid](https://twitter.com/osgeoid) |
+| **Lowongan GIS** | Lowongan kerja GIS dan penginderaan jauh | [t.me/gis_id_jobs](https://t.me/gis_id_jobs) |
 
 Milis dikelola di infrastruktur milik OSGeo dan menjadi kanal resmi untuk urusan komunitas.
 Anggota baru disarankan berlangganan di sana terlebih dahulu.
 
-## Komunitas Regional
+## Lowongan GIS
 
-Komunitas geospasial sumber terbuka Indonesia tersebar di seluruh Nusantara. Kami memiliki anggota dan kontributor aktif di kota-kota besar termasuk:
+Lowongan kerja di bidang GIS, penginderaan jauh, dan bidang terkait di Indonesia dibagikan di kanal Telegram yang dikelola anggota komunitas, Benny Istanto. Lowongan terbaru ada di bawah ini, dan daftarnya diperbarui setiap hari.
 
-- **Jakarta**: Instansi pemerintah, LSM, dan sektor swasta
-- **Bandung**: Kelompok penelitian universitas dan komunitas teknologi
-- **Yogyakarta**: Institusi akademik dan komunitas pemetaan
-- **Surabaya**: Pemerintah daerah dan organisasi pembangunan
-- **Makassar**: Pusat geospasial Indonesia Timur
-- **Denpasar**: Pemetaan pariwisata dan lingkungan
-- **Medan**: Komunitas regional Sumatra
+<!-- Ditulis oleh tools/jobs.py dari kanal; lihat README.md, "GIS jobs list". -->
+{{< include _jobs.md >}}
+
+## Komunitas terkait
+
+Komunitas lain di Indonesia yang bekerja dengan perangkat lunak geospasial sumber terbuka. Klik sebuah baris untuk melihat rinciannya. Untuk mengusulkan komunitas lain, [hubungi kami](about/contact.qmd).
+
+<!-- Baris dari related-communities.yml (templat assets/listing/community-list.ejs). -->
+::: {#communities}
+:::
+
+## Tempat kami berkumpul
+
+Sejauh ini, kegiatan OSGeo Indonesia diadakan di Jakarta (meetup 2019), Semarang (lokakarya Mergin Maps 2026), dan secara daring (QGIS ID Virtual Meetup 2021). Milis dan grup Telegram terbuka bagi siapa saja, di mana pun berada. Jika Anda ingin ada kegiatan di kota atau institusi Anda, [hubungi kami](about/contact.qmd).
 
 ## Universitas
 

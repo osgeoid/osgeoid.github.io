@@ -1,0 +1,47 @@
+# Related communities on the Community page (en/community.qmd), shown as rows that open on click.
+# The Indonesian list is id/related-communities.yml: add every community to both, with the same `id`.
+#
+# initials: letters for the tile shown until there is a logo.
+# logo: optional, a file name in assets/logos/ (square PNG or SVG, about 128 px), e.g. qgis-id.png.
+# focus: a few words for the small line under the name.
+# links: the community's own pages; the first is the main one (the button in the details).
+# members, members-where, members-checked: a count you read yourself, where, and the day you read it.
+#   Leave all three out if there is no public count.
+- id: qgis-id
+  title: "QGIS Indonesia (QGIS ID)"
+  initials: "QID"
+  logo: qgis-id.png
+  focus: "QGIS users"
+  coverage: "Indonesia"
+  description: >
+    The community of QGIS users in Indonesia, which opens the way for Indonesian users to
+    contribute to the QGIS project.
+  links:
+    - name: "Website"
+      url: https://qgis-id.github.io/
+    - name: "Telegram group"
+      url: https://t.me/qgisindonesia
+  members: 2201
+  members-where: "Telegram group"
+  members-checked: 2026-12-17
+  lang: en
+
+- id: poi
+  title: "Perkumpulan OpenStreetMap Indonesia (POI)"
+  initials: "POI"
+  logo: poi.png
+  focus: "OpenStreetMap and open mapping"
+  coverage: "Indonesia"
+  description: >
+    A non-profit organisation that promotes open geospatial data through OpenStreetMap, with work
+    on capacity building, community development, youth initiatives and open mapping for disaster
+    management, climate resilience and sustainable development.
+  links:
+    - name: "Website"
+      url: https://openstreetmap.or.id/
+    - name: "Telegram group (OpenStreetMap Indonesia)"
+      url: https://t.me/osmindonesia
+  members: 674
+  members-where: "Telegram group"
+  members-checked: 2026-12-17
+  lang: en

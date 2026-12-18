@@ -1,0 +1,52 @@
+```{=html}
+<%
+// Related communities on the Community pages (related-communities.yml in en/ and id/).
+// Same look as the Open data list (assets/listing/dataset-list.ejs), and it reuses its
+// .dataset-* styles: one row per community with name, focus and coverage, and the member count
+// on the right. A click on the row opens the details: description, links, members and the day
+// the count was read. Labels follow each entry's `lang` field.
+//
+// Each row starts with the community's logo when `logo` names a file in assets/logos/, or else
+// a tile with its `initials` as a stand-in. Logos are served from this site, so the page loads
+// nothing from the community's own servers.
+const L = {
+  en: { members: (n) => `${n} members`, where: "Members", links: "Links", coverage: "Where",
+        visit: "Visit", as_of: "as of", sep: "," },
+  id: { members: (n) => `${n} anggota`, where: "Anggota", links: "Tautan", coverage: "Wilayah",
+        visit: "Kunjungi", as_of: "per", sep: "." }
+};
+const MONTHS = {
+  en: "January February March April May June July August September October November December".split(" "),
+  id: "Januari Februari Maret April Mei Juni Juli Agustus September Oktober November Desember".split(" ")
+};
+const month = (value, lang) => {                         // 2026-12-17 -> December 2026
+  const m = /^(\d{4})-(\d{2})/.exec(value instanceof Date ? value.toISOString() : String(value || ""));
+  return m ? `${(MONTHS[lang] || MONTHS.en)[Number(m[2]) - 1]} ${m[1]}` : "";
+};
+const count = (n, sep) => String(n).replace(/\B(?=(\d{3})+(?!\d))/g, sep);   // 2201 -> 2,201 or 2.201
+const list = (v) => (Array.isArray(v) ? v : v ? [v] : []);
+%>
+<div class="list dataset-list community-list">
+<% for (const item of items) { const t = L[item.lang] || L.en; const links = list(item.links); const has = item.members !== undefined && item.members !== null; %>
+<details class="dataset-row" <%= metadataAttrs(item) %>>
+  <summary>
+    <% if (item.logo) { %><img class="community-logo" src="../assets/logos/<%- item.logo %>" alt="" loading="lazy"><% } else { %><span class="community-logo community-initials" aria-hidden="true"><%= item.initials || String(item.title || "").slice(0, 2) %></span><% } %>
+    <span class="dataset-name">
+      <span class="listing-title"><%= item.title %></span>
+      <span class="dataset-sub"><%= [item.focus, item.coverage].filter(Boolean).join(" · ") %></span>
+    </span>
+    <span class="dataset-licence"><%= has ? t.members(count(item.members, t.sep)) : "" %></span>
+  </summary>
+  <div class="dataset-detail">
+    <% if (item.description) { %><p><%= item.description %></p><% } %>
+    <dl class="dataset-meta">
+      <% if (item.coverage) { %><dt><%= t.coverage %></dt><dd><%= item.coverage %></dd><% } %>
+      <% if (links.length) { %><dt><%= t.links %></dt><dd><% links.forEach((l, i) => { %><%= i ? ", " : "" %><a href="<%- l.url %>"><%= l.name %></a><% }) %></dd><% } %>
+      <% if (has) { %><dt><%= t.where %></dt><dd><%= count(item.members, t.sep) %><%= item["members-where"] ? ` (${item["members-where"]})` : "" %><%= item["members-checked"] ? `, ${t.as_of} ${month(item["members-checked"], item.lang)}` : "" %></dd><% } %>
+    </dl>
+    <% if (links.length) { %><a class="btn-brand dataset-go" href="<%- links[0].url %>"><%= t.visit %> <%= item.title %></a><% } %>
+  </div>
+</details>
+<% } %>
+</div>
+```
