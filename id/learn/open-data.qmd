@@ -1,0 +1,50 @@
+---
+title: "Data terbuka"
+pagetitle: "Data terbuka"
+description: "Data geospasial untuk Indonesia, dikelompokkan menurut seberapa terbuka lisensinya, lengkap dengan lisensi dan tanggal kami memeriksanya."
+listing:
+  id: datasets
+  contents: open-data-list.yml
+  template: ../../assets/listing/dataset-list.ejs
+  filter-ui: true
+  # Semua data dalam satu halaman: templatnya mengelompokkan data menurut keterbukaan.
+  page-size: 200
+  # Daftar tema di samping daftar, dari `categories` setiap entri (diperiksa oleh tools/opendata.py).
+  categories: true
+---
+
+::: {.page-header}
+# Data terbuka
+Data geospasial untuk Indonesia, dan seberapa terbuka setiap data sebenarnya
+:::
+
+::: {.section-block}
+::: {.content-container}
+
+## Mengapa keterbukaan penting
+
+Data yang bisa diunduh gratis belum tentu data yang bebas dipakai. Lisensilah yang menentukan apakah Anda boleh memakainya untuk pekerjaan, membagikannya ke rekan kerja, menerbitkan peta yang dibuat darinya, atau memasukkannya ke dalam produk. Data terbuka memungkinkan siapa saja, dari mahasiswa hingga instansi pemerintah, melakukan semua itu, cukup dengan menyebut sumbernya. OSGeo Indonesia [memperjuangkan](../about/osgeoid.qmd#yang-kami-perjuangkan) akses terbuka ke data geospasial di Indonesia, dan halaman ini bagian dari upaya itu: daftar data yang berguna, masing-masing dengan apa yang benar-benar diizinkan lisensinya.
+
+## Cara kami mengelompokkan data
+
+Kami membaca setiap lisensi di situs penyedianya sendiri, menautkannya di rincian data, dan mencatat tanggal kami membacanya. Lalu kami menempatkan data itu di salah satu dari tiga kelompok, dengan [Open Definition](https://opendefinition.org/od/2.1/en/) sebagai tolok ukur:
+
+- **Terbuka**: siapa saja boleh memakai, mengubah, dan membagikannya untuk tujuan apa pun, paling banyak dengan menyebut sumbernya dan membagikan perubahan dengan syarat yang sama. Contohnya CC0, CC BY, CC BY-SA, ODbL, data domain publik, serta ketentuan khusus penyedia bila yang diminta hanya menyebut sumber, seperti lisensi Copernicus.
+- **Gratis, dengan syarat**: gratis untuk didapat, tetapi dengan syarat yang tidak terbuka, misalnya hanya untuk penggunaan nonkomersial, tidak boleh disebarkan ulang, atau batasan lain dalam ketentuan penyedianya. Data yang diterbitkan tanpa lisensi sama sekali juga masuk ke sini, karena tidak ada yang bisa yakin apa yang boleh dilakukan dengan data itu.
+- **Terbatas**: berbayar, atau hanya tersedia untuk pengguna tertentu.
+
+Ini panduan, bukan nasihat hukum. Lisensi bisa berubah: sebelum mengandalkan suatu data, bacalah ketentuannya sendiri.
+
+## Daftar data
+
+Pakai tema di sebelah kanan untuk menyaring, atau cari berdasarkan nama, penyedia, lisensi, atau format.
+
+::: {#datasets}
+:::
+
+## Usulkan data
+
+Tahu data yang layak masuk ke sini, atau lisensi yang sudah berubah? Tambahkan ke [`id/learn/open-data-list.yml` dan `en/learn/open-data-list.yml`](https://github.com/osgeoid/osgeoid.github.io/tree/master/id/learn) lewat pull request, atau bagikan di [kanal data GIS ID di Telegram](https://t.me/gis_id_data), tempat banyak data ini pertama kali dibagikan. Sertakan tautan ke halaman lisensi penyedianya, agar bisa kami periksa.
+
+:::
+:::

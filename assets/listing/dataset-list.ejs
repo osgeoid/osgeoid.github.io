@@ -1,0 +1,77 @@
+```{=html}
+<%
+// Compact list for the Open data pages (learn/open-data-list.yml in en/ and id/).
+// Labels follow each entry's `lang` field. `path` is the dataset's own page.
+//
+// One row per dataset: name, then provider and themes in small type, and the licence. A click on the row opens the
+// details (description, coverage, formats, sign-up, the day we checked the licence, tutorials,
+// and the link to the data). Rows stay one line high, so the page stays short as the list grows.
+//
+// Rows are grouped by `openness`, with a heading per group: open, then conditions, then
+// restricted. A group with no row gets no heading. As on the Tutorials pages, the headings sit
+// inside the list without searchable values, so a search or a theme hides them; each row's
+// licence label keeps the group's colour.
+//
+// The filter box searches only elements with a listing-<field> class, so every searchable value
+// carries one, including those inside the closed details. The theme list beside the rows reads
+// data-categories, which metadataAttrs(item) writes. tools/opendata.py checks every entry; keep
+// OPENNESS here and there the same.
+const L = {
+  en: { provider: "Provider", themes: "Themes", licence: "Licence", coverage: "Coverage", formats: "Format",
+        registration: "Sign-up", needed: "Needed to download", none: "Not needed",
+        checked: "Licence checked", used: "Used in", open: "Go to the data",
+        groups: { open: "Open", conditions: "Free, with conditions", restricted: "Restricted" } },
+  id: { provider: "Penyedia", themes: "Tema", licence: "Lisensi", coverage: "Cakupan", formats: "Format",
+        registration: "Pendaftaran", needed: "Wajib untuk mengunduh", none: "Tidak perlu",
+        checked: "Lisensi diperiksa", used: "Dipakai di", open: "Buka datanya",
+        groups: { open: "Terbuka", conditions: "Gratis, dengan syarat", restricted: "Terbatas" } }
+};
+const MONTHS = {
+  en: "January February March April May June July August September October November December".split(" "),
+  id: "Januari Februari Maret April Mei Juni Juli Agustus September Oktober November Desember".split(" ")
+};
+const OPENNESS = ["open", "conditions", "restricted"];
+const rank = (item) => {                                 // 0 to 2, or 3 for an unknown value
+  const i = OPENNESS.indexOf(String(item.openness || "").trim());
+  return i < 0 ? 3 : i;
+};
+const day = (value, lang) => {                           // 2026-12-17 -> 17 December 2026
+  const m = /^(\d{4})-(\d{2})-(\d{2})/.exec(value instanceof Date ? value.toISOString() : String(value || ""));
+  return m ? `${Number(m[3])} ${(MONTHS[lang] || MONTHS.en)[Number(m[2]) - 1]} ${m[1]}` : "";
+};
+const list = (v) => (Array.isArray(v) ? v : v ? [v] : []);
+// Array sort is stable, so rows in one group keep their order in open-data-list.yml.
+const rows = items.map((item) => item).sort((a, b) => rank(a) - rank(b));
+let last = -1;
+%>
+<div class="list dataset-list">
+<% for (const item of rows) { const t = L[item.lang] || L.en; const r = rank(item); const g = r < 3 ? OPENNESS[r] : "unknown"; %>
+<% if (r !== last && r < 3) { %>
+<h3 class="tutorial-level-heading<%= last === -1 ? " first" : "" %>"><%= t.groups[g] %></h3>
+<% } last = r; %>
+<details class="dataset-row" <%= metadataAttrs(item) %>>
+  <summary>
+    <span class="dataset-name">
+      <span class="listing-title"><%= item.title %></span>
+      <span class="dataset-sub"><span class="listing-provider"><%= item.provider %></span><span class="dataset-themes listing-categories"><%= list(item.categories).join(", ") %></span></span>
+    </span>
+    <span class="dataset-licence openness-<%= g %>" title="<%= r < 3 ? t.groups[g] : "" %>"><span class="listing-licence"><%= item.licence %></span></span>
+  </summary>
+  <div class="dataset-detail">
+    <% if (item.description) { %><p class="listing-description"><%= item.description %></p><% } %>
+    <dl class="dataset-meta">
+      <% if (item.provider) { %><dt><%= t.provider %></dt><dd><%= item.provider %></dd><% } %>
+      <% if (item.categories) { %><dt><%= t.themes %></dt><dd><%= list(item.categories).join(", ") %></dd><% } %>
+      <% if (item.licence) { %><dt><%= t.licence %></dt><dd><% if (item["licence-url"]) { %><a href="<%- item["licence-url"] %>"><%= item.licence %></a><% } else { %><%= item.licence %><% } %><% if (r < 3) { %> <span class="tutorial-status dataset-openness openness-<%= g %>"><%= t.groups[g] %></span><% } %></dd><% } %>
+      <% if (item.coverage) { %><dt><%= t.coverage %></dt><dd class="listing-coverage"><%= item.coverage %></dd><% } %>
+      <% if (item.formats) { %><dt><%= t.formats %></dt><dd class="listing-formats"><%= list(item.formats).join(", ") %></dd><% } %>
+      <% if (item.registration !== undefined) { %><dt><%= t.registration %></dt><dd><%= item.registration ? t.needed : t.none %></dd><% } %>
+      <% if (item.checked) { %><dt><%= t.checked %></dt><dd><%= day(item.checked, item.lang) %></dd><% } %>
+      <% if (item["used-in"] && item["used-in"].length) { %><dt><%= t.used %></dt><dd><% item["used-in"].forEach((u, i) => { %><%= i ? ", " : "" %><a href="<%- u.path %>"><%= u.title %></a><% }) %></dd><% } %>
+    </dl>
+    <a class="btn-brand dataset-go" href="<%- item.path %>"><%= t.open %></a>
+  </div>
+</details>
+<% } %>
+</div>
+```
