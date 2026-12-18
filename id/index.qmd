@@ -156,27 +156,8 @@ Kegiatan mendatang
 Lokakarya, meetup, dan konferensi di seluruh Indonesia.
 :::
 
-::: {.event-item data-end="2026-10-27"}
-::: {.event-date}
-[OKT]{.month}
-[27]{.day}
-:::
-::: {.event-info}
-#### [Workshop: Mergin Maps oleh OSGeo.ID](posts/2026-10-24-workshop-mergin-maps/index.qmd)
-Pemetaan lapangan kolaboratif dengan Mergin Maps, bagian dari FIT ISI & GEODETA 2026 di Semarang. Gratis untuk peserta.
-:::
-:::
-
-::: {.event-item data-end="2026-11-21"}
-::: {.event-date}
-[NOV]{.month}
-[21]{.day}
-:::
-::: {.event-info}
-#### Lokakarya QGIS, Semarang
-Lokakarya QGIS praktik langsung pada pekan PostGIS Day, untuk pemula dan siapa pun yang ingin beralih dari GIS berbayar ke sumber terbuka.
-:::
-:::
+<!-- Kegiatan mendatang ditulis di sini, dengan format blok yang sama seperti
+     events.qmd (deskripsi satu baris). Cantumkan kegiatan di kedua halaman. -->
 
 ::: {#no-upcoming-events .no-events style="display: none;"}
 Belum ada kegiatan yang dijadwalkan. Lokakarya dan meetup baru diumumkan lewat [milis](https://lists.osgeo.org/mailman/listinfo/indonesia) dan [grup Telegram](https://t.me/osgeoid) kami.
