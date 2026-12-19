@@ -20,11 +20,11 @@ const L = {
         groups: ["Beginner", "Intermediate", "Advanced", "Other levels"] },
   id: { tools: "Perangkat", level: "Tingkat", languages: "Bahasa", time: "Waktu",
         maintainer: "Pengelola", open: "Buka tutorial", source: "Kode sumber",
-        groups: ["Pemula", "Menengah", "Mahir", "Tingkat lain"] }
+        groups: ["Pemula", "Menengah", "Lanjutan", "Tingkat lain"] }
 };
 const LEVELS = {
   en: ["Beginner", "Beginner to Intermediate", "Intermediate", "Intermediate to Advanced", "Advanced"],
-  id: ["Pemula", "Pemula sampai Menengah", "Menengah", "Menengah sampai Mahir", "Mahir"]
+  id: ["Pemula", "Pemula sampai Menengah", "Menengah", "Menengah sampai Lanjutan", "Lanjutan"]
 };
 const grouped = typeof templateParams !== "undefined" && templateParams && templateParams["group-by-level"];
 const rank = (item) => {                                 // 0 to 4, or 5 for a level not in LEVELS

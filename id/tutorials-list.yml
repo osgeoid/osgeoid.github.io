@@ -165,3 +165,22 @@
   repo: https://github.com/osgeoid/health-accessibility
   status: "Terbit"
   lang: id
+
+- title: "QGIS Tingkat Lanjut: Pemantauan Musim Kebakaran Otomatis"
+  description: >
+    Kursus QGIS tingkat lanjut tentang musim kebakaran 2019 di Kalimantan
+    Tengah: titik panas VIIRS dan MODIS selama setahun dalam skala besar,
+    dikelompokkan menjadi kejadian kebakaran, ditumpangkan pada gambut, bekas
+    terbakar dari Sentinel-2, asap diikuti searah angin ERA5, dan rantai yang
+    membuat buletin harian tanpa ada yang duduk di depan keyboard, tile untuk
+    web, serta tinjauan satu musim. Tanpa plugin.
+  tools: [QGIS, GDAL, Python, SQL]
+  categories: [QGIS, Python, Penginderaan jauh, Iklim, Kebakaran]
+  level: Lanjutan
+  languages: "Inggris, Bahasa Indonesia"
+  time: "Sekitar 26,5 jam"   # jumlah perkiraan waktu dari ke-18 bab (1.590 menit)
+  maintainer: "Benny Istanto"
+  path: https://osgeo.id/fire-season-monitoring/id/
+  repo: https://github.com/osgeoid/fire-season-monitoring
+  status: "Terbit"
+  lang: id

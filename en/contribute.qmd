@@ -105,7 +105,7 @@ Each entry in `en/tutorials-list.yml` (English) and `id/tutorials-list.yml` (Bah
 | `description` | yes | What the reader will be able to do. |
 | `tools` | yes | Software and packages, written as their projects write them. |
 | `categories` | recommended | Tools and subjects for the category list on the Tutorials page. Reuse the ones already there where they fit. |
-| `level` | yes | One of Beginner, Beginner to Intermediate, Intermediate, Intermediate to Advanced or Advanced (in the Indonesian list: Pemula, Pemula sampai Menengah, Menengah, Menengah sampai Mahir, Mahir). The Tutorials page groups the cards by the level a reader can start at: Beginner, Intermediate and Advanced. The check on your pull request fails on any other value. |
+| `level` | yes | One of Beginner, Beginner to Intermediate, Intermediate, Intermediate to Advanced or Advanced (in the Indonesian list: Pemula, Pemula sampai Menengah, Menengah, Menengah sampai Lanjutan, Lanjutan). The Tutorials page groups the cards by the level a reader can start at: Beginner, Intermediate and Advanced. The check on your pull request fails on any other value. |
 | `languages` | yes | Languages the tutorial is available in. |
 | `time` | recommended | Honest estimate for a first run through. |
 | `maintainer` | yes | Who answers issues. |

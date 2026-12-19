@@ -162,3 +162,21 @@
   repo: https://github.com/osgeoid/health-accessibility
   status: "Published"
   lang: en
+
+- title: "QGIS Advanced: Automated Fire Season Monitoring"
+  description: >
+    An advanced QGIS course on the 2019 fire season of Kalimantan Tengah:
+    a year of VIIRS and MODIS hotspots at scale, grouped into fire events,
+    laid over peat, burn scars from Sentinel-2, smoke followed downwind with
+    ERA5 wind, and a chain that makes a daily bulletin with no one at the
+    keyboard, tiles for the web, and a review of the season. No plugins.
+  tools: [QGIS, GDAL, Python, SQL]
+  categories: [QGIS, Python, Remote sensing, Climate, Fire]
+  level: Advanced
+  languages: "English, Bahasa Indonesia"
+  time: "About 26.5 hours"   # sum of the 18 chapters' own estimates (1,590 minutes)
+  maintainer: "Benny Istanto"
+  path: https://osgeo.id/fire-season-monitoring/en/
+  repo: https://github.com/osgeoid/fire-season-monitoring
+  status: "Published"
+  lang: en

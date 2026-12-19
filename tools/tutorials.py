@@ -34,7 +34,7 @@ PATH_RE = re.compile(r"^https://osgeo\.id/([a-z0-9][a-z0-9-]*)/(en|id)/$")
 # by them with the same lists: keep the two the same.
 LEVELS = {
     "en": ["Beginner", "Beginner to Intermediate", "Intermediate", "Intermediate to Advanced", "Advanced"],
-    "id": ["Pemula", "Pemula sampai Menengah", "Menengah", "Menengah sampai Mahir", "Mahir"],
+    "id": ["Pemula", "Pemula sampai Menengah", "Menengah", "Menengah sampai Lanjutan", "Lanjutan"],
 }
 
 # Names this site uses at the root of osgeo.id, besides the folders and files in the repository.

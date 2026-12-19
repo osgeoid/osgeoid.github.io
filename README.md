@@ -130,7 +130,7 @@ entry's `categories`), grouped by the level a reader can start at: Beginner (wit
 Beginner to Intermediate), Intermediate (with Intermediate to Advanced) and Advanced. A
 group with no tutorial gets no heading, and a search or a category shows the matches as
 one list. `level` must be one of those five values (Indonesian: Pemula, Pemula sampai
-Menengah, Menengah, Menengah sampai Mahir, Mahir); `tools/tutorials.py` warns, and the
+Menengah, Menengah, Menengah sampai Lanjutan, Lanjutan); `tools/tutorials.py` warns, and the
 GitHub build stops, on anything else. The home page shows only the tutorials named by `repo` under
 `include` in both `index.qmd` files: add a tutorial there to feature it on the home page.
 
