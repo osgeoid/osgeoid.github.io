@@ -111,7 +111,7 @@
   status: "Terbit"
   lang: id
 
-- title: "Dasar QGIS: Memetakan Kabupaten"
+- title: "QGIS Tingkat Dasar: Memetakan Kabupaten"
   description: >
     Kursus pertama SIG dengan QGIS, cukup dengan mouse dan tanpa pemrograman:
     memasang QGIS, mencari data untuk Indonesia, menata koordinat, melakukan
@@ -147,7 +147,7 @@
   status: "Terbit"
   lang: id
 
-- title: "QGIS Menengah: Aksesibilitas Kesehatan"
+- title: "QGIS Tingkat Menengah: Aksesibilitas Kesehatan"
   description: >
     Kursus QGIS tingkat menengah tentang satu pertanyaan nyata: berapa lama
     waktu tempuh ke puskesmas atau rumah sakit dari setiap desa di Sumba,
