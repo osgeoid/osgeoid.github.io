@@ -41,7 +41,7 @@
   path: https://tanahair.indonesia.go.id/portal-web/
   checked: 2026-12-17
   used-in:
-    - title: "Dasar QGIS: Memetakan Kabupaten"
+    - title: "QGIS Tingkat Dasar: Memetakan Kabupaten"
       path: https://osgeo.id/basic-atlas/id/
     - title: "Ekspresi di QGIS: Gempa Bumi di Indonesia"
       path: https://osgeo.id/earthquake-expressions/id/
@@ -66,7 +66,7 @@
   path: https://download.geofabrik.de/asia/indonesia.html
   checked: 2026-12-17
   used-in:
-    - title: "Dasar QGIS: Memetakan Kabupaten"
+    - title: "QGIS Tingkat Dasar: Memetakan Kabupaten"
       path: https://osgeo.id/basic-atlas/id/
     - title: "Traveling Salesman Problem"
       path: https://osgeo.id/traveling-salesman-problem/id/
@@ -106,7 +106,7 @@
   path: https://dataspace.copernicus.eu/explore-data/data-collections/copernicus-contributing-missions/collections-description/COP-DEM
   checked: 2026-12-17
   used-in:
-    - title: "Dasar QGIS: Memetakan Kabupaten"
+    - title: "QGIS Tingkat Dasar: Memetakan Kabupaten"
       path: https://osgeo.id/basic-atlas/id/
     - title: "Satu Baris, Satu Peta"
       path: https://osgeo.id/gdal-oneliners/id/
@@ -341,7 +341,7 @@
   path: https://esa-worldcover.org/en/data-access
   checked: 2026-12-17
   used-in:
-    - title: "Dasar QGIS: Memetakan Kabupaten"
+    - title: "QGIS Tingkat Dasar: Memetakan Kabupaten"
       path: https://osgeo.id/basic-atlas/id/
     - title: "Satu Baris, Satu Peta"
       path: https://osgeo.id/gdal-oneliners/id/
@@ -383,7 +383,7 @@
   path: https://hub.worldpop.org/geodata/summary?id=73823
   checked: 2026-12-17
   used-in:
-    - title: "Dasar QGIS: Memetakan Kabupaten"
+    - title: "QGIS Tingkat Dasar: Memetakan Kabupaten"
       path: https://osgeo.id/basic-atlas/id/
     - title: "Satu Baris, Satu Peta"
       path: https://osgeo.id/gdal-oneliners/id/
