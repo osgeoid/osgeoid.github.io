@@ -8,9 +8,9 @@
     <div class="lb-who">
       <a class="lb-name" href="https://github.com/bennyistanto">Benny Istanto</a>
       <ul class="lb-badges"><li class="lb-badge"><i class="bi bi-mortarboard" aria-hidden="true"></i> Tutorial author</li><li class="lb-badge"><i class="bi bi-code-slash" aria-hidden="true"></i> Code contributor</li></ul>
-      <p class="lb-detail">10 tutorials · 1 pull request · 64 commits</p>
+      <p class="lb-detail">11 tutorials · 1 pull request · 64 commits</p>
     </div>
-    <span class="lb-points"><strong>166</strong> points</span>
+    <span class="lb-points"><strong>176</strong> points</span>
   </li>
   <li class="lb-row lb-rank-2">
     <span class="lb-rank"><span class="visually-hidden">Rank 2</span><span aria-hidden="true">2</span></span>

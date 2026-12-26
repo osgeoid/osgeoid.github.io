@@ -180,3 +180,22 @@
   repo: https://github.com/osgeoid/fire-season-monitoring
   status: "Published"
   lang: en
+
+- title: "Scientific Figures with Python: Earth Science in Indonesia"
+  description: >
+    Make figures for journal papers with Python and Matplotlib, on real data
+    about Indonesia: the monsoon, ENSO and the Indian Ocean Dipole, the sea
+    south of Java, rivers, landslides, and the slab beneath Java. Maps,
+    sections, time series and distributions, each with the reasons for its
+    design and a check of the saved file, ending with the figures of one paper
+    made ready for a journal.
+  tools: [Python, Matplotlib, Cartopy, Xarray, NumPy, pandas, pyproj, Jupyter]
+  categories: [Python, Data visualization, Cartography, Climate]
+  level: Beginner to Intermediate
+  languages: "English, Bahasa Indonesia"
+  # time: left out until the maintainer gives an estimate for a first run (the chapters give only their run times).
+  maintainer: "Benny Istanto"
+  path: https://osgeo.id/scientific-figures/en/
+  repo: https://github.com/osgeoid/scientific-figures
+  status: "Published"
+  lang: en

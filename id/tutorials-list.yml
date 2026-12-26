@@ -184,3 +184,22 @@
   repo: https://github.com/osgeoid/fire-season-monitoring
   status: "Terbit"
   lang: id
+
+- title: "Grafik Ilmiah dengan Python: Ilmu Kebumian di Indonesia"
+  description: >
+    Membuat gambar untuk makalah jurnal dengan Python dan Matplotlib, memakai
+    data nyata tentang Indonesia: monsun, ENSO dan Indian Ocean Dipole, laut di
+    selatan Jawa, sungai, longsor, dan lempeng di bawah Jawa. Peta, penampang,
+    deret waktu, dan distribusi, masing-masing dengan alasan desainnya dan
+    pemeriksaan atas file yang disimpan, diakhiri dengan gambar-gambar satu
+    makalah yang disiapkan untuk jurnal.
+  tools: [Python, Matplotlib, Cartopy, Xarray, NumPy, pandas, pyproj, Jupyter]
+  categories: [Python, Visualisasi data, Kartografi, Iklim]
+  level: Pemula sampai Menengah
+  languages: "Inggris, Bahasa Indonesia"
+  # time: dikosongkan sampai pengelola memberi perkiraan waktu (bab-babnya hanya mencantumkan waktu eksekusi).
+  maintainer: "Benny Istanto"
+  path: https://osgeo.id/scientific-figures/id/
+  repo: https://github.com/osgeoid/scientific-figures
+  status: "Terbit"
+  lang: id
