@@ -203,3 +203,21 @@
   repo: https://github.com/osgeoid/scientific-figures
   status: "Terbit"
   lang: id
+
+- title: "Geospasial Cloud-Native: GeoParquet, COG, Zarr, dan STAC dengan DuckDB"
+  description: >
+    Membaca peta dan citra satelit langsung di tempat penyimpanannya, tanpa
+    mengunduh seluruh file. Data Yogyakarta dipindahkan ke GeoParquet, Cloud
+    Optimized GeoTIFF, Zarr, dan STAC; setiap format dibuka langsung dari
+    byte-nya, biaya setiap pilihan diukur, tabelnya diolah dengan DuckDB, dan
+    bagian terakhir menerbitkan peta daring tanpa server.
+  tools: [DuckDB, Python, GDAL, GeoPandas, Rasterio, Zarr, MapLibre, Jupyter]
+  categories: [Python, SQL, GDAL, Cloud-native]
+  level: Menengah
+  languages: "Inggris, Bahasa Indonesia"
+  # time: dikosongkan sampai pengelola memberi perkiraan waktu (bab-babnya hanya mencantumkan waktu eksekusi).
+  maintainer: "Benny Istanto"
+  path: https://osgeo.id/cloud-native-geospatial/id/
+  repo: https://github.com/osgeoid/cloud-native-geospatial
+  status: "Terbit"
+  lang: id

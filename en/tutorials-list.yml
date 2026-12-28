@@ -199,3 +199,21 @@
   repo: https://github.com/osgeoid/scientific-figures
   status: "Published"
   lang: en
+
+- title: "Cloud-Native Geospatial: GeoParquet, COG, Zarr and STAC with DuckDB"
+  description: >
+    Read maps and satellite images where they are stored, without downloading
+    whole files. Data about Yogyakarta goes into GeoParquet, Cloud Optimized
+    GeoTIFF, Zarr and STAC; each format is opened by hand, the cost of every
+    choice is measured, the tables are queried with DuckDB, and the last part
+    publishes a live web map with no server.
+  tools: [DuckDB, Python, GDAL, GeoPandas, Rasterio, Zarr, MapLibre, Jupyter]
+  categories: [Python, SQL, GDAL, Cloud-native]
+  level: Intermediate
+  languages: "English, Bahasa Indonesia"
+  # time: left out until the maintainer gives an estimate for a first run (the chapters give only their run times).
+  maintainer: "Benny Istanto"
+  path: https://osgeo.id/cloud-native-geospatial/en/
+  repo: https://github.com/osgeoid/cloud-native-geospatial
+  status: "Published"
+  lang: en
