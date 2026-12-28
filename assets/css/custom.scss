@@ -780,8 +780,8 @@ main.content.column-page > :not(.hero-banner):not(.page-header):not(.section-blo
 
 /* ---------- Open data list (open-data.qmd, assets/listing/dataset-list.ejs) ----------
    One row per dataset (name, provider and themes, licence); a click opens the details.
-   The Related communities list (communities.qmd, assets/listing/community-list.ejs)
-   uses the same classes. */
+   The Related communities list (communities.qmd, assets/listing/community-list.ejs) and
+   the Tutorials list (tutorials.qmd, assets/listing/tutorial-list.ejs) use the same classes. */
 .dataset-openness.openness-conditions {
   background: #f3d98b;
 }
@@ -882,6 +882,49 @@ main.content.column-page > :not(.hero-banner):not(.page-header):not(.section-blo
   border-left: 4px solid $osgeo-green;
   font-size: 0.8rem;
   line-height: 1.35;
+}
+
+/* Tutorials: a wider last column, so "Beginner to Intermediate" stays on one line. A long list
+   of tools is cut with an ellipsis; the time after it is always shown in full. */
+@media (min-width: 576px) {
+  .tutorial-list .dataset-row > summary {
+    grid-template-columns: minmax(0, 1fr) 12.5rem 1rem;
+  }
+}
+
+.tutorial-list .dataset-name {
+  line-height: 1.3;
+}
+
+.tutorial-list .dataset-sub {
+  display: flex;
+}
+
+.tutorial-list .dataset-sub .listing-tools {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.tutorial-time {
+  flex: none;
+}
+
+.tutorial-time::before {
+  content: "\00B7";
+  margin: 0 0.35rem;
+}
+
+.tutorial-list .dataset-name .tutorial-status {
+  margin: 0 0 0 0.35rem;
+}
+
+.tutorial-list .dataset-meta .tool-tag {
+  margin-bottom: 0.15rem;
+}
+
+.tutorial-list .dataset-go {
+  margin-right: 0.75rem;
 }
 
 /* Related communities: logo or initials tile at the start of the row. */
@@ -1065,17 +1108,16 @@ main.content.column-page > :not(.hero-banner):not(.page-header):not(.section-blo
   color: $osgeo-grey;
 }
 
-/* ---------- Learn hub: tutorial cards (assets/listing/tutorial-card.ejs) ---------- */
+/* ---------- Home page: tutorial cards (assets/listing/tutorial-card.ejs) ---------- */
 .tutorial-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr));
   gap: 1.5rem;
 }
 
-/* Level groups on the Tutorials pages (template-params group-by-level): the heading takes a
-   whole row, and a line separates it from the group before. */
+/* Group headings on the Tutorials and Open data pages: a line separates each group from the
+   one before. */
 .tutorial-level-heading {
-  grid-column: 1 / -1;
   margin: 0;
   font-size: 1.35rem;
   color: $osgeo-dark;

@@ -40,7 +40,7 @@
 
 | Contribution | Points | Counted from |
 |---|---:|---|
-| A tutorial on the [Learn page](tutorials.qmd) | 10 | the `maintainer` of its card |
+| A tutorial on the [Learn page](tutorials.qmd) | 10 | the `maintainer` of its entry |
 | A [blog](blog/index.qmd) post | 5 | the post's byline |
 | A post published in both languages | 3 | its `translator`, or the authors bylined on both versions |
 | A merged pull request | 2 | any repository in [github.com/osgeoid](https://github.com/osgeoid) |

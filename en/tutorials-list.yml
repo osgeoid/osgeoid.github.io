@@ -1,8 +1,8 @@
-# Tutorial cards for the Learn hub (en/tutorials.qmd) and the home page.
+# Tutorials for the Tutorials page (en/tutorials.qmd, a list) and the home page (cards).
 # The home page shows only the tutorials named under `include` in en/index.qmd.
 # One entry per tutorial. The Indonesian list is id/tutorials-list.yml:
 # add every tutorial to both, with text in that language.
-# Field reference: en/contribute.qmd, "The card". tools/tutorials.py checks both lists.
+# Field reference: en/contribute.qmd, "The entry". tools/tutorials.py checks both lists.
 
 - title: "Drought and rainy-season analysis with GRASS and Python"
   description: >

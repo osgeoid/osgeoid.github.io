@@ -7,7 +7,7 @@ _quarto.yml runs it as a pre-render step, after tools/tutorials.py. It can also 
     python tools/contributors.py --check     print the scores, write nothing
 
 Points come from three places (the numbers are in tools/contributors.yml):
-- tutorials: every published card in en/tutorials-list.yml and id/tutorials-list.yml
+- tutorials: every published entry in en/tutorials-list.yml and id/tutorials-list.yml
   (one with a `path`), to its `maintainer`. A tutorial in both lists counts once.
 - posts: every post under en/blog/ and id/blog/ (blog/<post>/index.qmd), to each name in `author`. The two language
   versions of one post (paired by `translation:`, or by having the same folder name) count once.
@@ -76,7 +76,7 @@ TEXT = {
         "rules_head": ("Contribution", "Points", "Counted from"),
         "rules": {
             "tutorial": ("A tutorial on the [Learn page](tutorials.qmd)",
-                         "the `maintainer` of its card"),
+                         "the `maintainer` of its entry"),
             "post": ("A [blog](blog/index.qmd) post", "the post's byline"),
             "translation": ("A post published in both languages",
                             "its `translator`, or the authors bylined on both versions"),
@@ -107,7 +107,7 @@ TEXT = {
         "rules_head": ("Kontribusi", "Poin", "Dihitung dari"),
         "rules": {
             "tutorial": ("Satu tutorial di [halaman Belajar](tutorials.qmd)",
-                         "`maintainer` pada kartunya"),
+                         "`maintainer` pada entrinya"),
             "post": ("Satu tulisan [blog](blog/index.qmd)", "nama penulis pada tulisan"),
             "translation": ("Satu tulisan yang terbit dalam dua bahasa",
                             "`translator`-nya, atau penulis yang tercantum di kedua versi"),

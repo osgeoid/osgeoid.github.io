@@ -1,8 +1,8 @@
-# Kartu tutorial untuk halaman Belajar (id/tutorials.qmd) dan beranda.
+# Tutorial untuk halaman Tutorial (id/tutorials.qmd, berupa daftar) dan beranda (berupa kartu).
 # Beranda hanya menampilkan tutorial yang disebut di bawah `include` dalam id/index.qmd.
 # Satu entri per tutorial. Daftar berbahasa Inggris ada di en/tutorials-list.yml:
 # tambahkan setiap tutorial ke keduanya, dengan teks dalam bahasa masing-masing.
-# Penjelasan setiap isian: id/contribute.qmd, bagian "Kartu tutorial". tools/tutorials.py memeriksa kedua daftar.
+# Penjelasan setiap isian: id/contribute.qmd, bagian "Entri tutorial". tools/tutorials.py memeriksa kedua daftar.
 
 - title: "Analisis kekeringan dan musim hujan dengan GRASS dan Python"
   description: >

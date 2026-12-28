@@ -19,7 +19,7 @@ Every tutorial lives in **its own repository** in the [`osgeoid` organisation on
 So a tutorial:
 
 - has its **own maintainer(s)**, issues and release pace;
-- needs **no change to this site's code** to go live, only a card on the [Learn page](tutorials.qmd);
+- needs **no change to this site's code** to go live, only an entry on the [Tutorials page](tutorials.qmd);
 - can use any tool that produces a static website. We recommend [Quarto](https://quarto.org/), which this site also uses and which renders Jupyter notebooks directly. Our [tutorial template](https://osgeo.id/tutorial-template/) is a ready-made Quarto site to [start from](#template).
 
 ## What we look for
@@ -38,9 +38,9 @@ English, Bahasa Indonesia, or both are all welcome. A tutorial in one language i
 2. **Get a repository.** An owner of the `osgeoid` organisation creates the repository and gives you write access, or you transfer an existing repository of yours into the organisation. Either way, it can be created from the [template](#template). The repository name becomes the address, so choose it with care (see [Naming](#naming)).
 3. **Write and publish.** With the template, follow [Start from the template](#template). With your own setup, build the site and turn on GitHub Pages in the repository settings (from a branch folder such as `docs/`, or with a GitHub Actions workflow); for Quarto, set `site-url: https://osgeo.id/<repo>/` in `_quarto.yml`.
 4. **Ask for a review.** Another member works through the tutorial from scratch and reports where they got stuck. Fix what they found.
-5. **Add the card.** Open a pull request on [`osgeoid.github.io`](https://github.com/osgeoid/osgeoid.github.io) that adds an entry to `en/tutorials-list.yml` and `id/tutorials-list.yml` (see [The card](#the-card)). GitHub checks the pull request, and the check fails if the two lists disagree. Once a maintainer merges it, the site is rebuilt within minutes, with the short addresses `osgeo.id/en/<repo>/` and `osgeo.id/id/<repo>/` that forward to the tutorial. Which tutorials appear on the home page is the maintainers' choice.
+5. **Add the entry.** Open a pull request on [`osgeoid.github.io`](https://github.com/osgeoid/osgeoid.github.io) that adds an entry to `en/tutorials-list.yml` and `id/tutorials-list.yml` (see [The entry](#the-card)). GitHub checks the pull request, and the check fails if the two lists disagree. Once a maintainer merges it, the site is rebuilt within minutes and the tutorial appears on the Tutorials page. Which tutorials appear on the home page is the maintainers' choice.
 
-A tutorial can be listed before it is finished: leave out `path` and set `status`, and the card shows it as in preparation.
+A tutorial can be listed before it is finished: leave out `path` and set `status`, and the list shows it as in preparation.
 
 ## Start from the template {#template}
 
@@ -79,15 +79,15 @@ The template's [README](https://github.com/osgeoid/tutorial-template#readme) des
 - Lowercase words joined by hyphens, in the language of the tutorial: `qgis-dasar`, `pygrass-climate-analysis`.
 - Do not reuse a name already used at the top of osgeo.id: `en`, `id`, `assets`, `site_libs`, or any other folder or file at the top of the [site repository](https://github.com/osgeoid/osgeoid.github.io). The tutorial is served at `osgeo.id/<repo>/`, so the two would share an address. The check on your pull request fails if a name clashes. GitHub's documentation does not say which wins when a project site and a folder of the organisation site share a path, so avoid the clash.
 
-## The card {#the-card}
+## The entry {#the-card}
 
-Each entry in `en/tutorials-list.yml` (English) and `id/tutorials-list.yml` (Bahasa Indonesia) becomes one card:
+Each entry in `en/tutorials-list.yml` (English) and `id/tutorials-list.yml` (Bahasa Indonesia) becomes one row on the [Tutorials page](tutorials.qmd). A click on the row opens the details. On the home page, a tutorial the maintainers feature shows as a card, from the same entry.
 
 ```yaml
 - title: "Drought and rainy-season analysis with GRASS and Python"
   description: >
     One or two sentences: what the reader will be able to do at the end.
-  tools: [GRASS, Python, pygrass]     # shown as tags
+  tools: [GRASS, Python, pygrass]     # shown under the title, main ones first
   categories: [GRASS, Python]         # shown in the category list
   level: Intermediate                 # one of the five values below
   languages: "English, Bahasa Indonesia"
@@ -95,7 +95,7 @@ Each entry in `en/tutorials-list.yml` (English) and `id/tutorials-list.yml` (Bah
   maintainer: "Your Name"
   path: https://osgeo.id/your-repo/en/  # leave out until it is published
   repo: https://github.com/osgeoid/your-repo
-  status: "In preparation"            # optional, shown as a badge
+  status: "In preparation"            # optional
   lang: en                            # en in en/tutorials-list.yml, id in id/
 ```
 
@@ -103,16 +103,16 @@ Each entry in `en/tutorials-list.yml` (English) and `id/tutorials-list.yml` (Bah
 |---|---|---|
 | `title` | yes | Name of the tutorial. |
 | `description` | yes | What the reader will be able to do. |
-| `tools` | yes | Software and packages, written as their projects write them. |
+| `tools` | yes | Software and packages, written as their projects write them. Put the main ones first: a long list is cut short until the row is opened. |
 | `categories` | recommended | Tools and subjects for the category list on the Tutorials page. Reuse the ones already there where they fit. |
-| `level` | yes | One of Beginner, Beginner to Intermediate, Intermediate, Intermediate to Advanced or Advanced (in the Indonesian list: Pemula, Pemula sampai Menengah, Menengah, Menengah sampai Lanjutan, Lanjutan). The Tutorials page groups the cards by the level a reader can start at: Beginner, Intermediate and Advanced. The check on your pull request fails on any other value. |
+| `level` | yes | One of Beginner, Beginner to Intermediate, Intermediate, Intermediate to Advanced or Advanced (in the Indonesian list: Pemula, Pemula sampai Menengah, Menengah, Menengah sampai Lanjutan, Lanjutan). The Tutorials page groups the tutorials by the level a reader can start at: Beginner, Intermediate and Advanced. The check on your pull request fails on any other value. |
 | `languages` | yes | Languages the tutorial is available in. |
 | `time` | recommended | Honest estimate for a first run through. |
 | `maintainer` | yes | Who answers issues. |
 | `path` | when live | Address of the tutorial's English pages, `https://osgeo.id/<repo>/en/` (`/id/` in the Indonesian list). Publish it in both lists at the same time. |
 | `repo` | recommended | Source repository. |
-| `status` | optional | For example "In preparation" or "Being updated". |
-| `lang` | yes | `en` or `id`: sets the card's labels. |
+| `status` | optional | For example "In preparation" or "Being updated". Shown beside the title until the tutorial has a `path`, and in the details after that. |
+| `lang` | yes | `en` or `id`: sets the language of the labels. |
 
 ## Inside the tutorial repository
 
@@ -124,7 +124,7 @@ A short checklist for the repository itself. The [template](#template) starts yo
 - Data: where each dataset comes from, under which licence, and how to download it. Do not commit large data files.
 - A link back to [osgeo.id](https://osgeo.id/) so readers can find the rest of the community.
 - The shared cookie banner: load `https://osgeo.id/assets/js/consent.js` on every page and put links to the [privacy page](privacy.qmd) and to Cookie settings (`<a href="#" class="consent-settings">`) in the footer. The template already does this. Visitor statistics are then counted, with the visitor's consent, together with the rest of osgeo.id.
-- Nothing loaded from other hosts (fonts, scripts, maps, videos) unless it is needed. If it is, say so in the pull request that adds the card, so the privacy page can name the host.
+- Nothing loaded from other hosts (fonts, scripts, maps, videos) unless it is needed. If it is, say so in the pull request that adds the entry, so the privacy page can name the host.
 
 Questions? Ask on the [mailing list](https://lists.osgeo.org/mailman/listinfo/indonesia) or in the [Telegram group](https://t.me/osgeoid).
 

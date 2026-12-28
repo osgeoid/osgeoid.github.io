@@ -47,7 +47,8 @@ assets/fonts/        Miriam Libre and Sintony web fonts, with their OFL licences
 assets/i18n.lua      render-time language pairing (fails the render on a broken pair)
 assets/post-nav.lua  render-time older / newer post links at the bottom of each blog post
                      (drafts left out; order by date, then folder name)
-assets/listing/      card template for the tutorial listings
+assets/listing/      listing templates: compact lists for the Tutorials, Open data and Related
+                     communities pages, and cards for the tutorials on the home page
 assets/brand/logo/   all OSGeo Indonesia and OSGeo logos (copied from osgeoid/branding)
 assets/symbols/      OSGeo project symbols for the Software and OSGeo pages
 assets/hero/         home page background (Sentinel-2 composite) and the scripts that
@@ -107,11 +108,11 @@ at `https://osgeo.id/<repo>/`. The Learn page only lists them, from
 the "Start from the template" section in both `contribute.qmd` files.
 
 To list a tutorial, add an entry to `en/tutorials-list.yml` and one to
-`id/tutorials-list.yml`, each in its own language (fields: "The card" in
+`id/tutorials-list.yml`, each in its own language (fields: "The entry" in
 `contribute.qmd`), then render. Nothing else is needed.
 
 Rendering runs [`tools/tutorials.py`](tools/tutorials.py) first (`pre-render` in
-`_quarto.yml`). It writes nothing: the cards link straight to `osgeo.id/<repo>/en/`
+`_quarto.yml`). It writes nothing: the lists link straight to `osgeo.id/<repo>/en/`
 and `/id/`, and a guessed address such as `osgeo.id/en/<repo>/` gets the 404 page.
 
 If the two lists disagree, a `path` or `level` is malformed, or a tutorial's name clashes
@@ -125,14 +126,16 @@ problem, so a broken list never goes live. To check before you push:
 python tools/tutorials.py --check
 ```
 
-The Tutorials page shows every entry, with a filter box and a category list (from each
+The Tutorials page shows every entry as a row that opens on a click
+(`assets/listing/tutorial-list.ejs`), with a filter box and a category list (from each
 entry's `categories`), grouped by the level a reader can start at: Beginner (with
 Beginner to Intermediate), Intermediate (with Intermediate to Advanced) and Advanced. A
 group with no tutorial gets no heading, and a search or a category shows the matches as
 one list. `level` must be one of those five values (Indonesian: Pemula, Pemula sampai
 Menengah, Menengah, Menengah sampai Lanjutan, Lanjutan); `tools/tutorials.py` warns, and the
 GitHub build stops, on anything else. The home page shows only the tutorials named by `repo` under
-`include` in both `index.qmd` files: add a tutorial there to feature it on the home page.
+`include` in both `index.qmd` files: add a tutorial there to feature it on the home page, where it
+shows as a card (`assets/listing/tutorial-card.ejs`).
 
 Every tutorial loads the consent banner and Analytics from this site
 (`assets/js/consent.js`). The privacy pages describe outside hosts, not tutorials, so a
@@ -265,7 +268,7 @@ See also [gitmoji](https://gitmoji.carloscuesta.me/).
 
 ## Licence
 
-Code (the Lua filter, styles, scripts, card layout, `tools/` and configuration) is under the
+Code (the Lua filter, styles, scripts, listing templates, `tools/` and configuration) is under the
 [Mozilla Public License 2.0](LICENSE), the same as the tutorials. Text, blog posts and
 figures are under [CC BY 4.0](LICENSE-CONTENT.md). Logos, fonts, the OSGeo project symbols
 and photos in which people can be recognised keep their own terms; `LICENSE-CONTENT.md` lists them.

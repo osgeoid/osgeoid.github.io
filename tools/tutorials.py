@@ -4,14 +4,14 @@ _quarto.yml runs it as a pre-render step, so `quarto render` and `quarto preview
 It can also be run on its own: python tools/tutorials.py
 
 Every published tutorial is its own site at osgeo.id/<repo>/en/ and osgeo.id/<repo>/id/, built from
-its own repository. The cards on the Tutorials pages link there directly. This site writes no
+its own repository. The Tutorials pages link there directly. This site writes no
 forwarding pages for them: a wrong address such as osgeo.id/en/<repo>/ gets the site's 404 page.
-The cards come from en/tutorials-list.yml and id/tutorials-list.yml.
+The entries come from en/tutorials-list.yml and id/tutorials-list.yml.
 
 It warns when:
-- a published card's `path` is not https://osgeo.id/<repo>/en/ (or /id/ in the Indonesian list);
+- a published entry's `path` is not https://osgeo.id/<repo>/en/ (or /id/ in the Indonesian list);
 - a tutorial is published in one list but not in the other;
-- a card's `level` is not one of LEVELS (the Tutorials pages group the cards by it);
+- an entry's `level` is not one of LEVELS (the Tutorials pages group the rows by it);
 - a tutorial's name is already used at the root of osgeo.id by this site (a folder or file of the
   repository, or a name in ROOT_NAMES), where the two sites would collide.
 It never fails the render on purpose: when a pre-render step fails, Quarto 1.11.9 leaves no output
@@ -19,7 +19,7 @@ folder at all (tested 2026-12-13). The GitHub build runs --check first instead, 
 build, so a broken list never goes live. `python tools/tutorials.py --check` exits 1 when something
 is wrong.
 
-A card without `path` is not published yet.
+An entry without `path` is not published yet.
 """
 import re
 import sys
@@ -30,7 +30,7 @@ CHECK_ONLY = "--check" in sys.argv[1:]
 ROOT = Path(__file__).resolve().parents[1]
 LANGS = ("en", "id")
 PATH_RE = re.compile(r"^https://osgeo\.id/([a-z0-9][a-z0-9-]*)/(en|id)/$")
-# The only values `level` may take, easiest first. assets/listing/tutorial-card.ejs groups the cards
+# The only values `level` may take, easiest first. assets/listing/tutorial-list.ejs groups the rows
 # by them with the same lists: keep the two the same.
 LEVELS = {
     "en": ["Beginner", "Beginner to Intermediate", "Intermediate", "Intermediate to Advanced", "Advanced"],
@@ -66,7 +66,7 @@ def main() -> int:
 
     for a, b in (("en", "id"), ("id", "en")):
         for slug in sorted(published[a].keys() - published[b].keys()):
-            problems.append(f"{slug} has a published card in {a}/tutorials-list.yml "
+            problems.append(f"{slug} has a published entry in {a}/tutorials-list.yml "
                             f"but not in {b}/tutorials-list.yml")
 
     taken = {p.name for p in ROOT.iterdir()} | ROOT_NAMES

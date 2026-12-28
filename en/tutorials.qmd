@@ -5,13 +5,11 @@ description: "Self-paced tutorials on open source geospatial software, written a
 listing:
   id: tutorials
   contents: tutorials-list.yml
-  template: ../assets/listing/tutorial-card.ejs
+  # One row per tutorial, grouped by level with a heading per group.
+  template: ../assets/listing/tutorial-list.ejs
   filter-ui: true
-  # Category list beside the cards, from each entry's `categories` (as on the Blog).
+  # Category list beside the rows, from each entry's `categories` (as on the Blog).
   categories: true
-  # Group the cards by level, with a heading per group (assets/listing/tutorial-card.ejs).
-  template-params:
-    group-by-level: true
 ---
 
 ::: {.page-header}
@@ -24,7 +22,7 @@ Self-paced tutorials on open source geospatial software, written and maintained 
 
 ## Tutorials
 
-Each tutorial is its own website with its own maintainer, published from a repository in the [`osgeoid` organisation on GitHub](https://github.com/osgeoid). This page lists them; the cards say what each one covers, which tools it uses, how long it takes and who looks after it.
+Each tutorial is its own website with its own maintainer, published from a repository in the [`osgeoid` organisation on GitHub](https://github.com/osgeoid). They are listed here by the level a reader can start at. Click a row for what the tutorial covers, the tools it uses, who looks after it, and the link to open it.
 
 ::: {#tutorials}
 :::

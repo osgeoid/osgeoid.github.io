@@ -1,0 +1,72 @@
+```{=html}
+<%
+// Compact list for the Tutorials pages (tutorials-list.yml in en/ and id/). The home page shows
+// its few featured tutorials as cards instead: assets/listing/tutorial-card.ejs.
+// Labels follow each entry's `lang` field. `path` is the tutorial's own site; an entry without it
+// is not published yet, has no button, and shows its `status` beside the title.
+//
+// Same look as the Open data list (assets/listing/dataset-list.ejs), and it reuses its .dataset-*
+// styles: one row per tutorial with title, tools and time, and the level on the right. A click on
+// the row opens the details: description, tools, languages, time, maintainer and the links.
+//
+// Rows are sorted by level and each group gets a heading: Beginner and Beginner to Intermediate,
+// then Intermediate and Intermediate to Advanced, then Advanced. A group with no row gets no
+// heading. The headings sit inside the list as items without searchable values, so a search or a
+// category hides them and the matches show as one plain list. tools/tutorials.py checks that every
+// `level` is one of the values in LEVELS; keep the two lists the same.
+//
+// The filter box searches only elements with a listing-<field> class, so every searchable value
+// carries one, including those inside the closed details. The category list beside the rows reads
+// data-categories, which metadataAttrs(item) writes. Keep both when changing the layout.
+const L = {
+  en: { tools: "Tools", level: "Level", languages: "Languages", time: "Time",
+        maintainer: "Maintainer", status: "Status", open: "Open the tutorial", source: "Source",
+        groups: ["Beginner", "Intermediate", "Advanced", "Other levels"] },
+  id: { tools: "Perangkat", level: "Tingkat", languages: "Bahasa", time: "Waktu",
+        maintainer: "Pengelola", status: "Status", open: "Buka tutorial", source: "Kode sumber",
+        groups: ["Pemula", "Menengah", "Lanjutan", "Tingkat lain"] }
+};
+const LEVELS = {
+  en: ["Beginner", "Beginner to Intermediate", "Intermediate", "Intermediate to Advanced", "Advanced"],
+  id: ["Pemula", "Pemula sampai Menengah", "Menengah", "Menengah sampai Lanjutan", "Lanjutan"]
+};
+const rank = (item) => {                                 // 0 to 4, or 5 for a level not in LEVELS
+  const i = (LEVELS[item.lang] || LEVELS.en).indexOf(String(item.level || "").trim());
+  return i < 0 ? 5 : i;
+};
+const group = (item) => [0, 0, 1, 1, 2, 3][rank(item)];
+const list = (v) => (Array.isArray(v) ? v : v ? [v] : []);
+// Array sort is stable, so rows of one level keep their order in tutorials-list.yml.
+const rows = items.map((item) => item).sort((a, b) => rank(a) - rank(b));
+let last = -1;
+%>
+<div class="list dataset-list tutorial-list">
+<% for (const item of rows) { const t = L[item.lang] || L.en; const g = group(item); const tools = list(item.tools); %>
+<% if (g !== last) { %>
+<h3 class="tutorial-level-heading<%= last === -1 ? " first" : "" %>"><%= t.groups[g] %></h3>
+<% } last = g; %>
+<details class="dataset-row" <%= metadataAttrs(item) %>>
+  <summary>
+    <span class="dataset-name">
+      <span><span class="listing-title"><%= item.title %></span><% if (!item.path && item.status) { %> <span class="tutorial-status"><%= item.status %></span><% } %></span>
+      <span class="dataset-sub"><span class="listing-tools"><%= tools.join(", ") %></span><% if (item.time) { %><span class="tutorial-time listing-time"><%= item.time %></span><% } %></span>
+    </span>
+    <span class="dataset-licence listing-level"><%= item.level || "" %></span>
+  </summary>
+  <div class="dataset-detail">
+    <% if (item.description) { %><p class="listing-description"><%= item.description %></p><% } %>
+    <dl class="dataset-meta">
+      <% if (tools.length) { %><dt><%= t.tools %></dt><dd><% for (const tool of tools) { %><span class="tool-tag"><%= tool %></span> <% } %></dd><% } %>
+      <% if (item.level) { %><dt><%= t.level %></dt><dd><%= item.level %></dd><% } %>
+      <% if (item.languages) { %><dt><%= t.languages %></dt><dd class="listing-languages"><%= item.languages %></dd><% } %>
+      <% if (item.time) { %><dt><%= t.time %></dt><dd><%= item.time %></dd><% } %>
+      <% if (item.maintainer) { %><dt><%= t.maintainer %></dt><dd class="listing-maintainer"><%= item.maintainer %></dd><% } %>
+      <% if (item.status) { %><dt><%= t.status %></dt><dd class="listing-status"><%= item.status %></dd><% } %>
+    </dl>
+    <% if (item.path) { %><a class="btn-brand dataset-go" href="<%- item.path %>"><%= t.open %></a><% } %>
+    <% if (item.repo) { %><a href="<%- item.repo %>"><%= t.source %></a><% } %>
+  </div>
+</details>
+<% } %>
+</div>
+```

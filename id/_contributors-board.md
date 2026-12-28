@@ -40,7 +40,7 @@
 
 | Kontribusi | Poin | Dihitung dari |
 |---|---:|---|
-| Satu tutorial di [halaman Belajar](tutorials.qmd) | 10 | `maintainer` pada kartunya |
+| Satu tutorial di [halaman Belajar](tutorials.qmd) | 10 | `maintainer` pada entrinya |
 | Satu tulisan [blog](blog/index.qmd) | 5 | nama penulis pada tulisan |
 | Satu tulisan yang terbit dalam dua bahasa | 3 | `translator`-nya, atau penulis yang tercantum di kedua versi |
 | Satu pull request yang digabung | 2 | repositori mana pun di [github.com/osgeoid](https://github.com/osgeoid) |
