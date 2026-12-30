@@ -61,7 +61,7 @@
     Make maps with GDAL and OGR from the command line, with one line where GDAL
     allows it: storm tracks, the relief of Java drawn with lines, the night sky,
     walking times to safety in a tsunami, and a complete map sheet for printing.
-    It starts with one command and one file, and has 166 everyday cases for
+    It starts with one command and one file, and has 172 everyday cases for
     raster and vector data.
   tools: [GDAL, OGR, PROJ, SpatiaLite, SQL, Jupyter]
   categories: [GDAL, SQL, Cartography]
