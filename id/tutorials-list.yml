@@ -63,7 +63,7 @@
     GDAL memungkinkan: lintasan badai, relief Jawa yang digambar dengan garis,
     langit malam, waktu berjalan ke tempat aman saat tsunami, dan lembar peta
     yang lengkap untuk dicetak. Tutorial ini dimulai dengan satu perintah dan
-    satu file, dan berisi 166 kasus sehari-hari untuk data raster dan vektor.
+    satu file, dan berisi 172 kasus sehari-hari untuk data raster dan vektor.
   tools: [GDAL, OGR, PROJ, SpatiaLite, SQL, Jupyter]
   categories: [GDAL, SQL, Kartografi]
   level: Pemula sampai Menengah
